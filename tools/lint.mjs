@@ -1,0 +1,4 @@
+import {readdir,readFile} from 'node:fs/promises';import {spawnSync} from 'node:child_process';import assert from 'node:assert/strict';import {join} from 'node:path';
+let n=0;
+for(const dir of ['src','tests','tools'])for(const f of await readdir(dir,{withFileTypes:true})){if(!f.isFile()||!f.name.endsWith('.mjs'))continue;const path=join(dir,f.name);const out=spawnSync(process.execPath,['--check',path],{encoding:'utf8'});assert.equal(out.status,0,out.stderr);const src=await readFile(path,'utf8');if(dir==='src'){assert(!/\beval\s*\(|\bnew Function\s*\(/.test(src),path+' dynamic code execution');assert(!/from\s+['"]https?:\/\//.test(src),path+' remote runtime import');}n++;}
+console.log(n+' module syntax and targeted static policy checks passed. Not a general-purpose linter.');

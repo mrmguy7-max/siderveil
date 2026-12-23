@@ -1,0 +1,6 @@
+# Canonical deterministic text checkout; vendor byte pin is an exact binary artifact.
+* text=auto eol=lf
+vendor/phaser.min.js -text
+*.png -text
+*.webp -text
+*.mp3 -text

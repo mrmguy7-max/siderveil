@@ -1,0 +1,73 @@
+{
+  "provenance": "Original approved SIDERVEIL premium art used as base; deterministic original procedural cloud textures, peripheral spectral caustic/wavefronts/corona and palette grading. No new source from external game/art.",
+  "files": [
+    {
+      "path": "runtime/void-sector-2-landscape.webp",
+      "size": 15006,
+      "sha256": "cd85ebd9a39c9eaadab7e569bb43aaa3dd98b19213651cbfe899420f3ea4b615",
+      "width": 1080,
+      "height": 608,
+      "centerLumaMean": 0.061228053156234884,
+      "centerLumaP95": 0.08244235601574183,
+      "sourceSha256": "257d29bc71afcee24167512e46c5e107ea05a848941ca4854cfd5ab19e153d26",
+      "sourceFullResolutionSha256": "b93c0d76e471986e83dac82982ddc9a4f4fe38341e8cead85ac442fe32a139f1"
+    },
+    {
+      "path": "runtime/void-sector-2-portrait.webp",
+      "size": 14654,
+      "sha256": "d492eb1d062332062f1db0ed5d547ecf4b9b2c840583aa0c3cfcb2ff7ac51849",
+      "width": 608,
+      "height": 1080,
+      "centerLumaMean": 0.06614735273517035,
+      "centerLumaP95": 0.08634353225380183,
+      "sourceSha256": "d34e1b50db233ca6b2039e87b4d50c83d237bac3e63107a64a3ece01eb73f68e",
+      "sourceFullResolutionSha256": "104e170a16659e3a32200134ae818b8ae3a592658dea9713e6edeec8777b709b"
+    },
+    {
+      "path": "runtime/void-sector-3-landscape.webp",
+      "size": 14824,
+      "sha256": "c6cabedfad4db77c3cde30d379e264c95e34deb5b04cac1f35b87a6bf9575b8d",
+      "width": 1080,
+      "height": 608,
+      "centerLumaMean": 0.06323773778452786,
+      "centerLumaP95": 0.0857568656221032,
+      "sourceSha256": "257d29bc71afcee24167512e46c5e107ea05a848941ca4854cfd5ab19e153d26",
+      "sourceFullResolutionSha256": "0a2d3c53d8f3d9b8f41abb6961a59873dfef0b82a65c18ca6396f8c61a057f0c"
+    },
+    {
+      "path": "runtime/void-sector-3-portrait.webp",
+      "size": 14272,
+      "sha256": "21724bb0d07b364a4c6a43da306c3abd4109f208d0bc94bbbfe7aa39959af0a6",
+      "width": 608,
+      "height": 1080,
+      "centerLumaMean": 0.06804792290024635,
+      "centerLumaP95": 0.09107843393236399,
+      "sourceSha256": "d34e1b50db233ca6b2039e87b4d50c83d237bac3e63107a64a3ece01eb73f68e",
+      "sourceFullResolutionSha256": "d899b03521b6ae19b50295be86d2859b6c9c96744076bfa32a9b4ede91bd9d18"
+    },
+    {
+      "path": "runtime/void-sector-4-landscape.webp",
+      "size": 11962,
+      "sha256": "99cd43d2ccd5c49e3cb7e597001485980f6d22285212452e7de5c4dea2115a22",
+      "width": 1080,
+      "height": 608,
+      "centerLumaMean": 0.051630379764824486,
+      "centerLumaP95": 0.06925725876241923,
+      "sourceSha256": "257d29bc71afcee24167512e46c5e107ea05a848941ca4854cfd5ab19e153d26",
+      "sourceFullResolutionSha256": "0b36af750eb54769445bb15d55df57d4369fdfd52478070f2f5e54d093cbe772"
+    },
+    {
+      "path": "runtime/void-sector-4-portrait.webp",
+      "size": 11836,
+      "sha256": "2ffcc7bc7df1a389b4e321f280a90ebd3e3a5d0e96dd9ed48a8cc77e6858dd90",
+      "width": 608,
+      "height": 1080,
+      "centerLumaMean": 0.055390473493656854,
+      "centerLumaP95": 0.07401255259662866,
+      "sourceSha256": "d34e1b50db233ca6b2039e87b4d50c83d237bac3e63107a64a3ece01eb73f68e",
+      "sourceFullResolutionSha256": "8be581eac0f1c5f6c5a9448ff2ee0ccabad14b1d9e6e4e7c05ad35038b58d293"
+    }
+  ],
+  "totalRuntimeBytes": 82554,
+  "runtimeOptimization": "1080x608 or 608x1080 WebP Q86; original 1440 renders retained separately for reproducibility; 6 texture peak RGBA footprint 15.8MB vs 28MB at full resolution."
+}

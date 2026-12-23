@@ -1,0 +1,34 @@
+{
+  "provenance": "Original procedurally authored SVG gradient, ellipse and faceted glass forms. Rasterized alpha on Chromium. No copied visual source. Four roles/variants remain unchanged.",
+  "files": [
+    {
+      "path": "runtime/vault-neutral.png",
+      "size": 43151,
+      "sha256": "0d2050920651dbc8cb046b078d13eec544b7715ddee0cefe67942ea79ed22fe6",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "runtime/vault-teal.png",
+      "size": 44047,
+      "sha256": "009451220bc481bc5372db1783789afd55dffa693cb86d63cac2990957f1f06f",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "runtime/vault-copper.png",
+      "size": 43768,
+      "sha256": "eec372ccc3326a42adce214d55220d40c5e95b46218291188d093d045344a039",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "runtime/vault-violet.png",
+      "size": 43822,
+      "sha256": "7536b69904ddf9e10e27d65d19b728f2e13fec0c4ab515f5c0d4c6d6c7d3cfe4",
+      "width": 256,
+      "height": 256
+    }
+  ],
+  "totalRuntimeBytes": 174788
+}

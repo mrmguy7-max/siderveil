@@ -1,0 +1,5 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {spawnSync} from 'node:child_process';
+const check=s=>spawnSync(process.execPath,['--input-type=module','--check'],{input:s,encoding:'utf8'});
+const remote=s=>/from\s+['"]https?:\/\//.test(s);
+test('duplicate lexical declaration is caught by actual JS parser',()=>{const baseline='const n=1; export const result=n;';assert.equal(check(baseline).status,0);const mutation='const n=1; const n=2; export const result=n;';const result=check(mutation);assert.notEqual(result.status,0);assert.match(result.stderr,/already been declared/);});
+test('benign computed references remain valid; remote import is flagged by policy',()=>{const dynamic='const id="relay"; const icons={relay:"◆"}; export const icon=icons[id];';assert.equal(check(dynamic).status,0);assert.equal(remote(dynamic),false);const mutation='import thing from "https://example.invalid/thing.mjs"; export {thing};';assert.equal(check(mutation).status,0);assert.equal(remote(mutation),true);});

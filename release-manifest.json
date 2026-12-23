@@ -1,0 +1,462 @@
+{
+  "version": "eb6cbf708de04da2",
+  "files": [
+    {
+      "name": "assets/art-manifest.json",
+      "size": 17394,
+      "sha256": "7212f1fe02967495fb16a27d4df1395fbdbff21c827864c0d4670246dc540bbf"
+    },
+    {
+      "name": "assets/audio-manifest.json",
+      "size": 5741,
+      "sha256": "d0119a50c8ba3213d5499fac758ac5a516186740bd9d8b894d674dea28b0d0e6"
+    },
+    {
+      "name": "assets/audio/arrival.mp3",
+      "size": 4747,
+      "sha256": "5730d36ae65943a29f5fb7a681b2f63e0a97ca6acb4b607b772cb4fda7835a2a"
+    },
+    {
+      "name": "assets/audio/capture.mp3",
+      "size": 11016,
+      "sha256": "d578363aff062631f6ba14cccd2f52474167e90ed5f9da2e40910382344ce0ce"
+    },
+    {
+      "name": "assets/audio/dispatch.mp3",
+      "size": 6314,
+      "sha256": "9b21176efb2353662bbe906cbfe96761ecfdb158ad34f341d3ef6fb312944dd0"
+    },
+    {
+      "name": "assets/audio/lost.mp3",
+      "size": 9449,
+      "sha256": "a470d9479161e1916d059c76e051055cef1509b2444933bdbc00d330205fea96"
+    },
+    {
+      "name": "assets/audio/music-crossing.mp3",
+      "size": 784971,
+      "sha256": "735a18fb64412699d9e4881457f98c05d4901f7da56882f63ec0c35a64dcadac"
+    },
+    {
+      "name": "assets/audio/music-veil.mp3",
+      "size": 1041180,
+      "sha256": "358a75263b932472f9b36d6345fa565731f73971b77a48516ff05a9d8f9b5b7d"
+    },
+    {
+      "name": "assets/audio/select.mp3",
+      "size": 4120,
+      "sha256": "3980939c19b48a850f2eb87d8ed4c8864dfc48f24bf14e96189f542deb0353a5"
+    },
+    {
+      "name": "assets/audio/supply-cut.mp3",
+      "size": 6627,
+      "sha256": "82b51bbf905694dd6e4d4d8798682475bab65a0194bbb0f32d0f6f4a9ea7945b"
+    },
+    {
+      "name": "assets/audio/supply-restore.mp3",
+      "size": 9135,
+      "sha256": "cc62cffc5397bf0be034c2a233f2bc616edeb7955fc8b221fdef7a98ef03232c"
+    },
+    {
+      "name": "assets/bastion-copper.png",
+      "size": 92834,
+      "sha256": "2c960dc1da6373573ec9ba8fa42dbb208a2734bc4ab889c59e7b1039254345f4"
+    },
+    {
+      "name": "assets/bastion-neutral.png",
+      "size": 92569,
+      "sha256": "10834c3dfd8371137994338907d42fd515774e2bf6ae3aba50ff94c143caf7a7"
+    },
+    {
+      "name": "assets/bastion-teal.png",
+      "size": 95329,
+      "sha256": "70d152005af6568447b1cd3b99cc0e3018cedde14ed69ec3a95e8462440ad9e4"
+    },
+    {
+      "name": "assets/bastion-violet.png",
+      "size": 94872,
+      "sha256": "72cdfa0df7484f2bfa9ee858500f46ac0300949a7cb4e1f06e505022f38abb14"
+    },
+    {
+      "name": "assets/capture-iris.png",
+      "size": 5194,
+      "sha256": "d946347768245ea6d8c7d10538928178e63ad5813c3ee18d75833311bdd4d232"
+    },
+    {
+      "name": "assets/class-shield.png",
+      "size": 5804,
+      "sha256": "e9adb0d7e992bb71b41d38a80c6822625d2540dfcc459cfe355d0bb91fc428f8"
+    },
+    {
+      "name": "assets/core-copper.png",
+      "size": 71554,
+      "sha256": "d8dcaea9a3f3e21c202876ee86b21fc222171cf673bae1f578fc50251620b84c"
+    },
+    {
+      "name": "assets/core-neutral.png",
+      "size": 71911,
+      "sha256": "6c81eed9e61837432b3f4cd28f00c2d3b72b0d088e74dc8122dde8f1b9756c86"
+    },
+    {
+      "name": "assets/core-teal.png",
+      "size": 72581,
+      "sha256": "4ed93cba319044df7136768c6ce119c1e1caf80ca65472dcf4bfdf5e4ecd388e"
+    },
+    {
+      "name": "assets/core-violet.png",
+      "size": 72418,
+      "sha256": "09d6110aedc0ca7238756583d9d71b85982c0d4eb17dc47a1a2c575202009992"
+    },
+    {
+      "name": "assets/forge-copper.png",
+      "size": 55260,
+      "sha256": "9ad93582cd1e0d216430ddfd410ac7a0368eac4ef865b10697224fdf16fb8f91"
+    },
+    {
+      "name": "assets/forge-neutral.png",
+      "size": 54746,
+      "sha256": "5bc625090f073205a6820370232670ea008383b73cdaddbf2372ad5c8d5b83a4"
+    },
+    {
+      "name": "assets/forge-teal.png",
+      "size": 55905,
+      "sha256": "69abb03153cd4dd3fc7e88bf05b43ec64b6cff54a6edbfb9863472ae4edc1c1e"
+    },
+    {
+      "name": "assets/forge-violet.png",
+      "size": 55828,
+      "sha256": "596dba0ad2b6c37b8acc93f859e283906b7da9751023f4aefa9169bbafd7bbe0"
+    },
+    {
+      "name": "assets/icon-192.png",
+      "size": 30343,
+      "sha256": "5c8f7553534359dfa3204c64e57c81f32fecb7ff791669de91643f13e8fd647d"
+    },
+    {
+      "name": "assets/icon-512.png",
+      "size": 135318,
+      "sha256": "3f08fe6c53c39a30f9ed809fc48f47e7d3745132da68a667b54fab1c4c8869a7"
+    },
+    {
+      "name": "assets/impact.png",
+      "size": 4071,
+      "sha256": "b0d106317cdba3e97af1b35dfe036a957fa447467ef2b9139f03014626b15bea"
+    },
+    {
+      "name": "assets/owner-copper.svg",
+      "size": 156,
+      "sha256": "b0daa53609af722f621d8ea1abc568b9009a24b7f2d67de74d642df0a603d18f"
+    },
+    {
+      "name": "assets/owner-neutral.png",
+      "size": 4543,
+      "sha256": "ce8b6efa433ef437cb27aa02c1ae40e922b44995261659c660278cdfc9f3b37d"
+    },
+    {
+      "name": "assets/owner-neutral.svg",
+      "size": 180,
+      "sha256": "a240e225a5a6f283a2acca5b56da19e40780b8d3f804369344877e94b2b1c282"
+    },
+    {
+      "name": "assets/owner-teal.svg",
+      "size": 206,
+      "sha256": "03f519754296cf72a4176db57b3b1534f643faa5e9b1e3f05fc985451d39a425"
+    },
+    {
+      "name": "assets/owner-violet.svg",
+      "size": 325,
+      "sha256": "8fbe85400630043484e3a20ccfd3a8feb5b40e0fa647371dc623366275d9c6f3"
+    },
+    {
+      "name": "assets/relay-copper.png",
+      "size": 67204,
+      "sha256": "f05a0b213384258c6d329845a0e57f8af018460a3201673e05cb96ecb1b3624e"
+    },
+    {
+      "name": "assets/relay-neutral.png",
+      "size": 67284,
+      "sha256": "671eca15a0c889b87aa57a70553c3e6de366520913ad38de29351eb91e0a9839"
+    },
+    {
+      "name": "assets/relay-teal.png",
+      "size": 68204,
+      "sha256": "338017b82abb61fa6e03fa15e2663a0f1f6a2ae1423c3d7b4c2aba9fb6027ebb"
+    },
+    {
+      "name": "assets/relay-violet.png",
+      "size": 68103,
+      "sha256": "3bc212c6d6e3aad757c60cbe3a53dd1635bde47937bc144a6b6f6c4753470ea3"
+    },
+    {
+      "name": "assets/sector-manifest.json",
+      "size": 3439,
+      "sha256": "d370fae26fa5afc4d15a1fef6d240d469267ebd310af6e4a17a30e7069a2e59e"
+    },
+    {
+      "name": "assets/shield-flare.png",
+      "size": 3037,
+      "sha256": "7754354e899e43b008edaaaf78834a43bd88121bdd128f814901efa4e2425782"
+    },
+    {
+      "name": "assets/supply-cut.png",
+      "size": 5407,
+      "sha256": "f8596c5861e0709e0602baf890665ec0f5bec0d654bcbe2d39045736c452f52e"
+    },
+    {
+      "name": "assets/supply-cut.svg",
+      "size": 169,
+      "sha256": "d35b9cfe979dd4e95583bef5c28008460ebc5e16d5839fadd8ae1694bd78fe3b"
+    },
+    {
+      "name": "assets/swarm-copper.png",
+      "size": 4154,
+      "sha256": "c04ce90b1009d6268cfd7fce6e96888912c198808da1ebeca9de992a8caa3140"
+    },
+    {
+      "name": "assets/swarm-teal.png",
+      "size": 5341,
+      "sha256": "9f21de0966ff3eec638c59234c033735dcb22d1fb4280a661407a21933b34b92"
+    },
+    {
+      "name": "assets/swarm-violet.png",
+      "size": 5192,
+      "sha256": "e8f68fbe9041c07ebbcf91f36fb107d9f18049d849ba46fdbff89fe36d0ab7de"
+    },
+    {
+      "name": "assets/target-preview.svg",
+      "size": 195,
+      "sha256": "83c539059a6f1f98d721316d30172986710695bc0e0bdcd27af55b633ef1fb71"
+    },
+    {
+      "name": "assets/vault-copper.png",
+      "size": 43768,
+      "sha256": "eec372ccc3326a42adce214d55220d40c5e95b46218291188d093d045344a039"
+    },
+    {
+      "name": "assets/vault-manifest.json",
+      "size": 1039,
+      "sha256": "6e02ed505aca642a4f552265f2599d99e72c4e975ec35051c1b93e69f227449d"
+    },
+    {
+      "name": "assets/vault-neutral.png",
+      "size": 43151,
+      "sha256": "0d2050920651dbc8cb046b078d13eec544b7715ddee0cefe67942ea79ed22fe6"
+    },
+    {
+      "name": "assets/vault-teal.png",
+      "size": 44047,
+      "sha256": "009451220bc481bc5372db1783789afd55dffa693cb86d63cac2990957f1f06f"
+    },
+    {
+      "name": "assets/vault-violet.png",
+      "size": 43822,
+      "sha256": "7536b69904ddf9e10e27d65d19b728f2e13fec0c4ab515f5c0d4c6d6c7d3cfe4"
+    },
+    {
+      "name": "assets/void-landscape.webp",
+      "size": 29618,
+      "sha256": "257d29bc71afcee24167512e46c5e107ea05a848941ca4854cfd5ab19e153d26"
+    },
+    {
+      "name": "assets/void-portrait.webp",
+      "size": 29182,
+      "sha256": "d34e1b50db233ca6b2039e87b4d50c83d237bac3e63107a64a3ece01eb73f68e"
+    },
+    {
+      "name": "assets/void-sector-2-landscape.webp",
+      "size": 15006,
+      "sha256": "cd85ebd9a39c9eaadab7e569bb43aaa3dd98b19213651cbfe899420f3ea4b615"
+    },
+    {
+      "name": "assets/void-sector-2-portrait.webp",
+      "size": 14654,
+      "sha256": "d492eb1d062332062f1db0ed5d547ecf4b9b2c840583aa0c3cfcb2ff7ac51849"
+    },
+    {
+      "name": "assets/void-sector-3-landscape.webp",
+      "size": 14824,
+      "sha256": "c6cabedfad4db77c3cde30d379e264c95e34deb5b04cac1f35b87a6bf9575b8d"
+    },
+    {
+      "name": "assets/void-sector-3-portrait.webp",
+      "size": 14272,
+      "sha256": "21724bb0d07b364a4c6a43da306c3abd4109f208d0bc94bbbfe7aa39959af0a6"
+    },
+    {
+      "name": "assets/void-sector-4-landscape.webp",
+      "size": 11962,
+      "sha256": "99cd43d2ccd5c49e3cb7e597001485980f6d22285212452e7de5c4dea2115a22"
+    },
+    {
+      "name": "assets/void-sector-4-portrait.webp",
+      "size": 11836,
+      "sha256": "2ffcc7bc7df1a389b4e321f280a90ebd3e3a5d0e96dd9ed48a8cc77e6858dd90"
+    },
+    {
+      "name": "index.html",
+      "size": 619,
+      "sha256": "24b5ef181125eb40e385bc695fb777d8c0273e8a009f92792e8d0c249685d2a2"
+    },
+    {
+      "name": "manifest.webmanifest",
+      "size": 418,
+      "sha256": "67a2ffaf8daab642ff21dced7a06240d539aceb56021d8eb73cb4d3e121e4cf5"
+    },
+    {
+      "name": "src/ai.mjs",
+      "size": 10381,
+      "sha256": "63d31ca8d5ca59b533d5f491dcfddca43f79c2d9b0f8d33437918e88904fcb7b"
+    },
+    {
+      "name": "src/app.mjs",
+      "size": 875,
+      "sha256": "00aecbf6548db1360ab764af0bfc119d075746dc12cba982993f501af2a275ca"
+    },
+    {
+      "name": "src/audio.mjs",
+      "size": 2234,
+      "sha256": "868f18c14493fcdbab88076e92b1610eae821e702a5a239c56d888dc38651b0e"
+    },
+    {
+      "name": "src/campaign.mjs",
+      "size": 9177,
+      "sha256": "51c61023b8ae51fb54d39cd624b77ef28193b25188d94a413d1cc8d6c64ba6ab"
+    },
+    {
+      "name": "src/clock.mjs",
+      "size": 665,
+      "sha256": "ecb88f986cd547f4aa6470d1148b2ae2c454fe9df8334a33aac537ac8cc6b43d"
+    },
+    {
+      "name": "src/cloud-advection.mjs",
+      "size": 3997,
+      "sha256": "77b498b53b801d64c7834be0c1e9663aa0ac189b6b273d574096f121461deb9d"
+    },
+    {
+      "name": "src/controller.mjs",
+      "size": 33116,
+      "sha256": "d3949d6eda2772885b5e76ce1d7df84e9362c461533778979545b36087cc8cc9"
+    },
+    {
+      "name": "src/core.mjs",
+      "size": 21472,
+      "sha256": "91cfcd49a715bbacab30cbad87d26e89369848850cdffcd3770980bf522cabe8"
+    },
+    {
+      "name": "src/doctrines.mjs",
+      "size": 2078,
+      "sha256": "0a3adbd1f3914b6d539ee87974d4b44d6d1b6f2c3d341acd7f0ba2af6ff293e5"
+    },
+    {
+      "name": "src/echo-lab.mjs",
+      "size": 8363,
+      "sha256": "dff3a596190f91f6ed9551f79e33e2a69e1c1ff2fc21840226fbed120359bd0e"
+    },
+    {
+      "name": "src/late-campaign.mjs",
+      "size": 15155,
+      "sha256": "95ff2545cb37609cb469fa7837fdf9c852eca45b0c8cc9098ab7504badb747a2"
+    },
+    {
+      "name": "src/living-nebula.mjs",
+      "size": 4308,
+      "sha256": "5806749161df9159aaad586566a6789dade12cd298e13d2b991d695e12e4bc4a"
+    },
+    {
+      "name": "src/living-veil.mjs",
+      "size": 10792,
+      "sha256": "fb773bf03c45e6e3794aa8b6a36403e19222ee0109223fabbc49c3e3945746b2"
+    },
+    {
+      "name": "src/maps.mjs",
+      "size": 2354,
+      "sha256": "e2e4133ab185e29f28a16c82872a79e41a518e9da0ca2484ac3e9be6b13998c7"
+    },
+    {
+      "name": "src/node-labels.mjs",
+      "size": 3806,
+      "sha256": "eda1a829281344b09f97ea02376d3390c8820af68a0d89fbb9974406c939c14d"
+    },
+    {
+      "name": "src/order-offer.mjs",
+      "size": 457,
+      "sha256": "ad619dd697799be51f300fcddd6238ddef3a7fd8fb9e8051e8c20336c9acdbbb"
+    },
+    {
+      "name": "src/persistence-lock.mjs",
+      "size": 691,
+      "sha256": "612f6057a34ed867b5609ef552023250ef7a5347c4bf7542cd61af6f6d4f6439"
+    },
+    {
+      "name": "src/progression.css",
+      "size": 6077,
+      "sha256": "1a3e09190a3baea68696abaf8cdca614df2f25730da3a5b7cde52de75061021d"
+    },
+    {
+      "name": "src/progression.mjs",
+      "size": 10461,
+      "sha256": "e5f531684e71b8a3c0cad974b951205c21a68ab4a82101141beb3958a6723050"
+    },
+    {
+      "name": "src/pwa.mjs",
+      "size": 2486,
+      "sha256": "efee6be16644601b094a5b56254c01df6d636d9abf61578d6b71ac5df100752e"
+    },
+    {
+      "name": "src/render-layout.mjs",
+      "size": 7834,
+      "sha256": "04a541ae29e37ce1d6d04a6c255d75976fbbeb5572a1a5fd1c3534e3743e76e3"
+    },
+    {
+      "name": "src/renderer.css",
+      "size": 4672,
+      "sha256": "959f3f9df74dbfa4816c2a319d1d30751719aeb3165522d87df6fe41b95314dc"
+    },
+    {
+      "name": "src/renderer.mjs",
+      "size": 26961,
+      "sha256": "c9fac4d2778b64e08329baa147210e07faa74aafe4da2a78ca2c5f8c66e0848c"
+    },
+    {
+      "name": "src/reward-spec.mjs",
+      "size": 5453,
+      "sha256": "ae739ed5f26c62606b2e22f0cf072680b75eeec1c970b174bf3b0c3542ccb477"
+    },
+    {
+      "name": "src/reward-trace.mjs",
+      "size": 4825,
+      "sha256": "13fc5e9f588af537b1cfbce830826820cdd1a1eb11eefcd3fbd2775b6eda0d4b"
+    },
+    {
+      "name": "src/shell.css",
+      "size": 22684,
+      "sha256": "abf7fdc8a1d705226a17d26708e433bc23c2d24924bf55c698f5e06b2d484841"
+    },
+    {
+      "name": "src/shell.mjs",
+      "size": 28173,
+      "sha256": "cc52fa508bf052a557236987ab8adf5f2c063b4ac41cd461069b1198a047473f"
+    },
+    {
+      "name": "src/storage.mjs",
+      "size": 6863,
+      "sha256": "9280d1e6e3cf9a213604e6be1a07d5cae0ebcb5b4dfcb1c249fe3d1c3766cadf"
+    },
+    {
+      "name": "vendor/EVENTEMITTER3-LICENSE.md",
+      "size": 1082,
+      "sha256": "3aecc12b1cb28832b5f65ab64291de96568c3f236a74d646281b4491f7bcadbf"
+    },
+    {
+      "name": "vendor/PHASER-LICENSE.md",
+      "size": 1100,
+      "sha256": "c3a9ba7e38d4ef33dccf5fdd1046655c63df06714f84776118fe406f43db5cf2"
+    },
+    {
+      "name": "vendor/phaser.min.js",
+      "size": 1561258,
+      "sha256": "6b0258dbe3caae278134e43b08d69820a9723ab1ae82c4ac365d9b839ad3131c"
+    }
+  ],
+  "sw": "b0a25d0ceb61489f01e7ff21137f8c5daea757ff5637976c660cbb98bf1362aa",
+  "totalBytes": 5408438
+}

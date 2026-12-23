@@ -1,0 +1,119 @@
+name: SIDERVEIL release gates
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  package-model:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      SIDERVEIL_REQUIRE_INTEGRITY: '1'
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npm audit --audit-level=high
+      - name: Exact sanitized public source tree hygiene
+        run: node tools/source-hygiene.mjs .
+      - run: npm run lint && npm test
+      - name: Exact deterministic package
+        run: |
+          set -euo pipefail
+          node tools/build.mjs
+          node tools/release-check.mjs .
+          git diff --exit-code -- release-manifest.json
+          node tools/build.mjs
+          node tools/release-check.mjs .
+          git diff --exit-code -- release-manifest.json
+      - name: Disposable release mutation detection
+        run: node --test tests/release-mutations.mjs
+  native-browser:
+    needs: package-model
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [chromium, webkit]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    env:
+      SIDERVEIL_REQUIRE_INTEGRITY: '1'
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Install actual selected native engine and system dependencies
+        run: npx playwright install --with-deps ${{ matrix.engine }}
+      - name: Package exact commit and validate release
+        run: |
+          set -euo pipefail
+          git rev-parse HEAD
+          node --version
+          npx playwright --version
+          node tools/build.mjs
+          node tools/release-check.mjs .
+          git diff --exit-code -- release-manifest.json
+      - name: Actual browser release interaction, offline cache and update
+        env:
+          SIDERVEIL_REQUIRE_SCOPE: '1'
+          SIDERVEIL_REQUIRE_INTEGRITY: '1'
+        run: node tests/release-browser.mjs ${{ matrix.engine }}
+      - name: Actual PWA failure, MIME, Vary, nested scope and rollback
+        run: node tests/release-pwa-review.mjs ${{ matrix.engine }}
+      - name: Actual final campaign victory, ranked and Skirmish flow
+        run: node tests/release-victory.mjs ${{ matrix.engine }}
+      - name: Open every authored map and verify actual practice/ranked isolation
+        run: node tests/release-progression-browser.mjs ${{ matrix.engine }}
+      - name: Real timed route, Vault and doctrine selection
+        run: node tests/release-timed-vault-browser.mjs ${{ matrix.engine }}
+      - name: Actual atmospheric motion, reduced motion and fallback
+        run: node tests/release-atmosphere-browser.mjs ${{ matrix.engine }}
+      - name: Actual narrow layouts, late Crown and paid timed controls
+        run: |
+          node tests/release-residual-layout-browser.mjs ${{ matrix.engine }}
+          node tests/release-residual-timed-browser.mjs ${{ matrix.engine }}
+          node tests/release-residual-tides-browser.mjs ${{ matrix.engine }}
+          node tests/release-residual-crown-browser.mjs ${{ matrix.engine }}
+      - name: Actual captured-source recovery and rival hold timer
+        run: node tests/release-selection-recovery.mjs ${{ matrix.engine }}
+      - name: Actual live dispatch estimate, drag and click transaction
+        run: node tests/release-order-transaction-browser.mjs ${{ matrix.engine }}
+      - name: Actual live HUD pause and speed input
+        run: node tests/release-live-hud-transaction-browser.mjs ${{ matrix.engine }}
+      - name: Actual two-tab persistence, quota and recovery
+        run: node tests/release-persistence-browser.mjs ${{ matrix.engine }}
+      - name: Actual player elimination in ordinary and Echo play
+        run: node tests/release-player-elimination-browser.mjs ${{ matrix.engine }}
+      - name: Actual Echo exact-seed and checkpoint retry origins
+        run: node tests/release-echo-origin-browser.mjs ${{ matrix.engine }}
+      - name: Actual Echo Lab opt-in, fork, compare and persistence isolation
+        run: node tests/release-echo-browser.mjs ${{ matrix.engine }}
+      - name: Preserve compact private native test evidence
+        if: ${{ always() }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: siderveil-native-${{ matrix.engine }}
+          path: evidence/release-${{ matrix.engine }}/
+          retention-days: 3
+          if-no-files-found: error
+  verify:
+    if: ${{ always() }}
+    needs: [package-model, native-browser]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - env:
+          PACKAGE_STATUS: ${{ needs.package-model.result }}
+          NATIVE_STATUS: ${{ needs.native-browser.result }}
+        run: test "$PACKAGE_STATUS" = success && test "$NATIVE_STATUS" = success

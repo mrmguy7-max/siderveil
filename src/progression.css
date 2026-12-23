@@ -1,0 +1,51 @@
+/* Layout only. Theme materials remain in shell.css / premium visual pass. */
+.sv-sector{min-width:0}
+.sv-sector-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));gap:9px}
+.sv-sector-grid button{width:100%;text-align:left;overflow-wrap:anywhere}
+.sv-map-grid,.sv-doctrine-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:12px;min-width:0}
+.sv-map-card,.sv-doctrine-card{min-width:0;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+.sv-map-card button,.sv-doctrine-card button{width:100%;text-align:left;overflow-wrap:anywhere}
+.sv-map-card p,.sv-doctrine-card p,.sv-objective p{margin:.55rem 0;overflow-wrap:anywhere}
+.sv-record{font-size:.85rem;color:var(--muted)}
+.sv-objective{color:var(--ink)}
+.sv-objective p:first-of-type{font-weight:650}
+.sv-map-card:has(button[aria-pressed="true"]),.sv-doctrine-card:has(button[aria-pressed="true"]){border-color:var(--teal)}
+@media(max-width:480px){.sv-sector-grid{grid-template-columns:1fr}.sv-map-grid,.sv-doctrine-grid{grid-template-columns:1fr}}
+.sv-doctrine-tree{margin-top:1.5rem;--weave:#86e4d4;--bloom:#ffca89;--aegis:#c8a5ff}
+.sv-doctrine-root{display:flex;justify-content:center}.sv-doctrine-root .sv-doctrine-card{max-width:22rem;flex:1}
+.sv-tree-caption{text-align:center;color:var(--muted);margin:1rem auto;max-width:38rem}
+.sv-branch-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:start}
+.sv-doctrine-branch{min-width:0;padding:12px 10px 14px;border-top:2px solid var(--branch);border-radius:10px;background:color-mix(in srgb,var(--branch) 8%,transparent)}
+.sv-doctrine-branch[data-branch="weave"]{--branch:var(--weave)}.sv-doctrine-branch[data-branch="bloom"]{--branch:var(--bloom)}.sv-doctrine-branch[data-branch="aegis"]{--branch:var(--aegis)}
+.sv-doctrine-branch>h2{color:var(--branch);margin:.25rem 0}.sv-doctrine-branch>p{color:var(--muted);font-size:.8rem;margin:.35rem 0 .8rem}
+.sv-doctrine-slot .sv-doctrine-level{font-size:.78rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.sv-doctrine-slot .sv-benefit,.sv-doctrine-slot .sv-cost{font-size:.9rem}
+.sv-branch-link{height:22px;width:2px;background:var(--branch);opacity:.65;margin:0 auto}
+.sv-doctrine-slot:has(button[aria-pressed="true"]){box-shadow:0 0 0 2px var(--teal) inset}
+@media(max-width:760px){.sv-branch-grid{grid-template-columns:1fr}.sv-doctrine-branch{padding:12px}.sv-doctrine-root .sv-doctrine-card{max-width:none}}
+.sv-timed-route{font-size:.85rem;color:var(--muted);padding-top:6px;overflow-wrap:anywhere}.sv-timed-route strong{color:var(--teal)}
+.sv-map-brief summary{cursor:pointer;min-block-size:44px;display:flex;align-items:center;gap:8px;color:var(--muted);font-size:.86rem;margin-top:4px}
+.sv-map-brief summary::before{content:'▸';color:var(--teal)}.sv-map-brief[open] summary::before{content:'▾'}
+.sv-map-brief summary::-webkit-details-marker{display:none}.sv-map-brief summary:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.sv-map-card .sv-record{margin:.45rem 0 .2rem}
+.sv-map-launch{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.sv-map-launch button{width:auto;flex:1;min-width:120px;text-align:center}
+
+/* Compact navigation: a selected setup card and real info actions, not six tall forms. */
+.sv-back-bar{position:sticky;top:0;z-index:5;display:flex;align-items:center;margin:-8px 0 12px;padding:7px 0;background:var(--panel);border-bottom:1px solid var(--line)}
+.sv-back-bar button{min-height:44px;padding-inline:14px}
+.sv-sector-description{font-size:.9rem;color:var(--muted);margin:10px 0}
+.sv-selected-brief{padding:12px;margin:10px 0;border:1px solid var(--teal);background:var(--panel);border-radius:12px}
+.sv-selected-brief h3{margin:0 0 .35rem}.sv-selected-brief p{margin:.4rem 0}
+.sv-map-rows{display:grid;gap:6px}
+.sv-map-row{display:grid;grid-template-columns:minmax(0,1fr) auto 48px;gap:6px;align-items:center;border:1px solid var(--line);border-radius:10px;background:var(--panel);padding:4px}
+.sv-map-row>button:first-child{min-width:0;text-align:left;overflow-wrap:anywhere;padding:5px 8px}
+.sv-map-row>button:last-of-type{padding:3px;min-width:44px}
+.sv-map-status{font-size:.8rem;color:var(--muted);white-space:nowrap}
+.sv-map-detail{grid-column:1/-1;padding:2px 8px 6px}.sv-map-detail p{margin:.35rem 0}
+.sv-doctrine-tree .sv-doctrine-root{margin:8px 0 10px}.sv-doctrine-root .sv-doctrine-node{max-width:18rem;flex:1}
+.sv-doctrine-node{min-width:0;display:flex;flex-direction:column;align-items:stretch;gap:4px}.sv-doctrine-node button{width:100%;padding:6px;overflow-wrap:anywhere}
+.sv-node-status{text-align:center;color:var(--muted);font-size:.8rem}.sv-branch-nodes{display:grid;gap:3px;align-items:center}.sv-doctrine-branch h2 small{font-size:.72em;letter-spacing:0;font-weight:500;color:var(--muted)}
+.sv-doctrine-detail{border:1px solid var(--line);border-radius:12px;background:var(--panel);margin-top:12px;padding:12px}.sv-doctrine-detail h2{margin:.15rem 0;font-size:1.2rem}.sv-doctrine-detail p{margin:.45rem 0}
+@media(max-width:480px){.sv-sector-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.sv-sector-grid button{padding:6px;min-width:0;text-align:center;line-height:1.25}.sv-map-row{grid-template-columns:minmax(0,1fr) auto 44px;gap:3px;padding:3px}.sv-map-status{font-size:.78rem}.sv-map-launch button{min-width:100px}.sv-doctrine-branch{padding:6px 8px}.sv-branch-grid{gap:7px}.sv-doctrine-branch>h2{margin:0 0 5px}.sv-branch-nodes{grid-template-columns:minmax(0,1fr) 12px minmax(0,1fr)}.sv-branch-link{height:2px;width:12px}.sv-doctrine-tree{margin-top:.5rem}.sv-doctrine-detail{margin-top:8px}}
+.sv-reward-plan{padding:8px 0 5px;border-top:1px solid var(--line);font-size:.9rem;color:var(--muted)}.sv-reward-plan strong{color:var(--ink)}.sv-reward-plan p{margin:.25rem 0}
+.sv-reward-results{padding:8px 12px;background:var(--panel);border:1px solid var(--line);border-radius:10px}.sv-reward-results p{margin:.45rem 0}.sv-reward-met{color:var(--teal)}.sv-reward-unmet{color:var(--muted)}

@@ -1,0 +1,929 @@
+{
+  "version": 1,
+  "provenance": "original ImageGen outputs based on previously generated original SIDERVEIL concept; no reference-game artwork copied",
+  "sourceCrops": [
+    {
+      "cell": 0,
+      "highAlphaBox": [
+        97,
+        40,
+        585,
+        597
+      ],
+      "lowAlphaBox": [
+        94,
+        38,
+        588,
+        600
+      ],
+      "cellSize": [
+        627,
+        627
+      ],
+      "name": "core",
+      "source": "nodes.png",
+      "centeredSourceSide": 662,
+      "outputSize": 256
+    },
+    {
+      "cell": 1,
+      "highAlphaBox": [
+        116,
+        42,
+        475,
+        598
+      ],
+      "lowAlphaBox": [
+        113,
+        39,
+        478,
+        600
+      ],
+      "cellSize": [
+        627,
+        627
+      ],
+      "name": "forge",
+      "source": "nodes.png",
+      "centeredSourceSide": 660,
+      "outputSize": 256
+    },
+    {
+      "cell": 2,
+      "highAlphaBox": [
+        147,
+        61,
+        531,
+        572
+      ],
+      "lowAlphaBox": [
+        145,
+        58,
+        533,
+        575
+      ],
+      "cellSize": [
+        627,
+        627
+      ],
+      "name": "relay",
+      "source": "nodes.png",
+      "centeredSourceSide": 609,
+      "outputSize": 256
+    },
+    {
+      "cell": 3,
+      "highAlphaBox": [
+        47,
+        47,
+        529,
+        535
+      ],
+      "lowAlphaBox": [
+        44,
+        44,
+        532,
+        545
+      ],
+      "cellSize": [
+        627,
+        627
+      ],
+      "name": "bastion",
+      "source": "nodes.png",
+      "centeredSourceSide": 590,
+      "outputSize": 256
+    },
+    {
+      "cell": 0,
+      "highAlphaBox": [
+        92,
+        138,
+        382,
+        362
+      ],
+      "lowAlphaBox": [
+        49,
+        63,
+        421,
+        444
+      ],
+      "cellSize": [
+        444,
+        444
+      ],
+      "name": "swarm-teal",
+      "source": "markers.png",
+      "centeredSourceSide": 477,
+      "outputSize": 64
+    },
+    {
+      "cell": 1,
+      "highAlphaBox": [
+        93,
+        143,
+        372,
+        353
+      ],
+      "lowAlphaBox": [
+        15,
+        80,
+        413,
+        369
+      ],
+      "cellSize": [
+        443,
+        444
+      ],
+      "name": "swarm-copper",
+      "source": "markers.png",
+      "centeredSourceSide": 498,
+      "outputSize": 64
+    },
+    {
+      "cell": 2,
+      "highAlphaBox": [
+        112,
+        124,
+        351,
+        368
+      ],
+      "lowAlphaBox": [
+        47,
+        105,
+        399,
+        383
+      ],
+      "cellSize": [
+        443,
+        444
+      ],
+      "name": "owner-neutral",
+      "source": "markers.png",
+      "centeredSourceSide": 440,
+      "outputSize": 64
+    },
+    {
+      "cell": 3,
+      "highAlphaBox": [
+        115,
+        117,
+        332,
+        374
+      ],
+      "lowAlphaBox": [
+        76,
+        96,
+        406,
+        389
+      ],
+      "cellSize": [
+        444,
+        444
+      ],
+      "name": "class-shield",
+      "source": "markers.png",
+      "centeredSourceSide": 413,
+      "outputSize": 64
+    },
+    {
+      "cell": 4,
+      "highAlphaBox": [
+        113,
+        109,
+        334,
+        343
+      ],
+      "lowAlphaBox": [
+        65,
+        0,
+        383,
+        354
+      ],
+      "cellSize": [
+        444,
+        443
+      ],
+      "name": "impact",
+      "source": "markers.png",
+      "centeredSourceSide": 443,
+      "outputSize": 64
+    },
+    {
+      "cell": 5,
+      "highAlphaBox": [
+        99,
+        105,
+        344,
+        350
+      ],
+      "lowAlphaBox": [
+        8,
+        13,
+        427,
+        387
+      ],
+      "cellSize": [
+        443,
+        443
+      ],
+      "name": "capture-iris",
+      "source": "markers.png",
+      "centeredSourceSide": 524,
+      "outputSize": 64
+    },
+    {
+      "cell": 6,
+      "highAlphaBox": [
+        89,
+        167,
+        364,
+        277
+      ],
+      "lowAlphaBox": [
+        7,
+        19,
+        425,
+        292
+      ],
+      "cellSize": [
+        443,
+        443
+      ],
+      "name": "shield-flare",
+      "source": "markers.png",
+      "centeredSourceSide": 523,
+      "outputSize": 64
+    },
+    {
+      "cell": 7,
+      "highAlphaBox": [
+        121,
+        153,
+        317,
+        315
+      ],
+      "lowAlphaBox": [
+        100,
+        77,
+        349,
+        331
+      ],
+      "cellSize": [
+        444,
+        443
+      ],
+      "name": "supply-cut",
+      "source": "markers.png",
+      "centeredSourceSide": 318,
+      "outputSize": 64
+    },
+    {
+      "cell": 0,
+      "highAlphaBox": [
+        367,
+        243,
+        1243,
+        768
+      ],
+      "lowAlphaBox": [
+        365,
+        242,
+        1245,
+        768
+      ],
+      "cellSize": [
+        1536,
+        1024
+      ],
+      "name": "swarm-violet",
+      "source": "violet.png",
+      "centeredSourceSide": 1100,
+      "outputSize": 64
+    }
+  ],
+  "visualRules": {
+    "nodeArtSquare": 256,
+    "swarmIconSquare": 64,
+    "ownershipSeparate": true,
+    "levels": "add ring/facet overlays, no recolor-only progression",
+    "units": "integer packet counts authoritative; sprites sample density only",
+    "collision": "no mid-edge fighting; impact/capture only at valid arrival",
+    "supply": "connected edges dim; disconnected dashed+slash",
+    "background": "landscape and authored portrait crop"
+  },
+  "files": [
+    {
+      "path": "runtime/bastion-copper.png",
+      "size": 92834,
+      "sha256": "2c960dc1da6373573ec9ba8fa42dbb208a2734bc4ab889c59e7b1039254345f4",
+      "sizePx": [
+        256,
+        256
+      ],
+      "alphaBounds": [
+        23,
+        20,
+        233,
+        232
+      ],
+      "cornerAlpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": "runtime/bastion-neutral.png",
+      "size": 92569,
+      "sha256": "10834c3dfd8371137994338907d42fd515774e2bf6ae3aba50ff94c143caf7a7",
+      "sizePx": [
+        256,
+        256
+      ],
+      "alphaBounds": [
+        23,
+        20,
+        233,
+        232
+      ],
+      "cornerAlpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": "runtime/bastion-teal.png",
+      "size": 95329,
+      "sha256": "70d152005af6568447b1cd3b99cc0e3018cedde14ed69ec3a95e8462440ad9e4",
+      "sizePx": [
+        256,
+        256
+      ],
+      "alphaBounds": [
+        23,
+        20,
+        233,
+        232
+      ],
+      "cornerAlpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": "runtime/bastion-violet.png",
+      "size": 94872,
+      "sha256": "72cdfa0df7484f2bfa9ee858500f46ac0300949a7cb4e1f06e505022f38abb14",
+      "sizePx": [
+        256,
+        256
+      ],
+      "alphaBounds": [
+        23,
+        20,
+        233,
+        232
+      ],
+      "cornerAlpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": "runtime/capture-iris.png",
+      "size": 5194,
+      "sha256": "d946347768245ea6d8c7d10538928178e63ad5813c3ee18d75833311bdd4d232",
+      "sizePx": [
+        64,
+        64
+      ],
+      "alphaBounds": [
+        17,
+        20,
+        48,
+        51
+      ],
+      "cornerAlpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": "runtime/class-shield.png",
+      "size": 5804,
+      "sha256": "e9adb0d7e992bb71b41d38a80c6822625d2540dfcc459cfe355d0bb91fc428f8",
+      "sizePx": [
+        64,
+        64
+      ],
+      "alphaBounds": [
+        12,
+        12,
+        46,
+        53
+      ],
+      "cornerAlpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": "runtime/core-copper.png",
+      "size": 71554,
+      "sha256": "d8dcaea9a3f3e21c202876ee86b21fc222171cf673bae1f578fc50251620b84c",
+      "sizePx": [
+        256,
+        256
+      ],
+      "alphaBounds": [
+        33,
+        20,
+        223,
+        236
+      ],
+      "cornerAlpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": "runtime/core-neutral.png",
+      "size": 71911,
+      "sha256": "6c81eed9e61837432b3f4cd28f00c2d3b72b0d088e74dc8122dde8f1b9756c86",
+      "sizePx": [
+        256,
+        256
+      ],
+      "alphaBounds": [
+        33,
+        20,
+        223,
+        236
+      ],
+      "cornerAlpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": "runtime/core-teal.png",
+      "size": 72581,
+      "sha256": "4ed93cba319044df7136768c6ce119c1e1caf80ca65472dcf4bfdf5e4ecd388e",
+      "sizePx": [
+        256,
+        256
+      ],
+      "alphaBounds": [
+        33,
+        20,
+        223,
+        236
+      ],
+      "cornerAlpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": "runtime/core-violet.png",
+      "size": 72418,
+      "sha256": "09d6110aedc0ca7238756583d9d71b85982c0d4eb17dc47a1a2c575202009992",
+      "sizePx": [
+        256,
+        256
+      ],
+      "alphaBounds": [
+        33,
+        20,
+        223,
+        236
+      ],
+      "cornerAlpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": "runtime/forge-copper.png",
+      "size": 55260,
+      "sha256": "9ad93582cd1e0d216430ddfd410ac7a0368eac4ef865b10697224fdf16fb8f91",
+      "sizePx": [
+        256,
+        256
+      ],
+      "alphaBounds": [
+        58,
+        20,
+        198,
+        236
+      ],
+      "cornerAlpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": "runtime/forge-neutral.png",
+      "size": 54746,
+      "sha256": "5bc625090f073205a6820370232670ea008383b73cdaddbf2372ad5c8d5b83a4",
+      "sizePx": [
+        256,
+        256
+      ],
+      "alphaBounds": [
+        58,
+        20,
+        198,
+        236
+      ],
+      "cornerAlpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": "runtime/forge-teal.png",
+      "size": 55905,
+      "sha256": "69abb03153cd4dd3fc7e88bf05b43ec64b6cff54a6edbfb9863472ae4edc1c1e",
+      "sizePx": [
+        256,
+        256
+      ],
+      "alphaBounds": [
+        58,
+        20,
+        198,
+        236
+      ],
+      "cornerAlpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": "runtime/forge-violet.png",
+      "size": 55828,
+      "sha256": "596dba0ad2b6c37b8acc93f859e283906b7da9751023f4aefa9169bbafd7bbe0",
+      "sizePx": [
+        256,
+        256
+      ],
+      "alphaBounds": [
+        58,
+        20,
+        198,
+        236
+      ],
+      "cornerAlpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": "runtime/impact.png",
+      "size": 4071,
+      "sha256": "b0d106317cdba3e97af1b35dfe036a957fa447467ef2b9139f03014626b15bea",
+      "sizePx": [
+        64,
+        64
+      ],
+      "alphaBounds": [
+        16,
+        22,
+        48,
+        56
+      ],
+      "cornerAlpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": "runtime/owner-copper.svg",
+      "size": 156,
+      "sha256": "b0daa53609af722f621d8ea1abc568b9009a24b7f2d67de74d642df0a603d18f"
+    },
+    {
+      "path": "runtime/owner-neutral.png",
+      "size": 4543,
+      "sha256": "ce8b6efa433ef437cb27aa02c1ae40e922b44995261659c660278cdfc9f3b37d",
+      "sizePx": [
+        64,
+        64
+      ],
+      "alphaBounds": [
+        16,
+        15,
+        51,
+        50
+      ],
+      "cornerAlpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": "runtime/owner-neutral.svg",
+      "size": 180,
+      "sha256": "a240e225a5a6f283a2acca5b56da19e40780b8d3f804369344877e94b2b1c282"
+    },
+    {
+      "path": "runtime/owner-teal.svg",
+      "size": 206,
+      "sha256": "03f519754296cf72a4176db57b3b1534f643faa5e9b1e3f05fc985451d39a425"
+    },
+    {
+      "path": "runtime/owner-violet.svg",
+      "size": 325,
+      "sha256": "8fbe85400630043484e3a20ccfd3a8feb5b40e0fa647371dc623366275d9c6f3"
+    },
+    {
+      "path": "runtime/relay-copper.png",
+      "size": 67204,
+      "sha256": "f05a0b213384258c6d329845a0e57f8af018460a3201673e05cb96ecb1b3624e",
+      "sizePx": [
+        256,
+        256
+      ],
+      "alphaBounds": [
+        47,
+        20,
+        209,
+        236
+      ],
+      "cornerAlpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": "runtime/relay-neutral.png",
+      "size": 67284,
+      "sha256": "671eca15a0c889b87aa57a70553c3e6de366520913ad38de29351eb91e0a9839",
+      "sizePx": [
+        256,
+        256
+      ],
+      "alphaBounds": [
+        47,
+        20,
+        209,
+        236
+      ],
+      "cornerAlpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": "runtime/relay-teal.png",
+      "size": 68204,
+      "sha256": "338017b82abb61fa6e03fa15e2663a0f1f6a2ae1423c3d7b4c2aba9fb6027ebb",
+      "sizePx": [
+        256,
+        256
+      ],
+      "alphaBounds": [
+        47,
+        20,
+        209,
+        236
+      ],
+      "cornerAlpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": "runtime/relay-violet.png",
+      "size": 68103,
+      "sha256": "3bc212c6d6e3aad757c60cbe3a53dd1635bde47937bc144a6b6f6c4753470ea3",
+      "sizePx": [
+        256,
+        256
+      ],
+      "alphaBounds": [
+        47,
+        20,
+        209,
+        236
+      ],
+      "cornerAlpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": "runtime/shield-flare.png",
+      "size": 3037,
+      "sha256": "7754354e899e43b008edaaaf78834a43bd88121bdd128f814901efa4e2425782",
+      "sizePx": [
+        64,
+        64
+      ],
+      "alphaBounds": [
+        16,
+        33,
+        50,
+        47
+      ],
+      "cornerAlpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": "runtime/supply-cut.png",
+      "size": 5407,
+      "sha256": "f8596c5861e0709e0602baf890665ec0f5bec0d654bcbe2d39045736c452f52e",
+      "sizePx": [
+        64,
+        64
+      ],
+      "alphaBounds": [
+        11,
+        21,
+        51,
+        55
+      ],
+      "cornerAlpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": "runtime/supply-cut.svg",
+      "size": 169,
+      "sha256": "d35b9cfe979dd4e95583bef5c28008460ebc5e16d5839fadd8ae1694bd78fe3b"
+    },
+    {
+      "path": "runtime/swarm-copper.png",
+      "size": 4154,
+      "sha256": "c04ce90b1009d6268cfd7fce6e96888912c198808da1ebeca9de992a8caa3140",
+      "sizePx": [
+        64,
+        64
+      ],
+      "alphaBounds": [
+        17,
+        21,
+        52,
+        49
+      ],
+      "cornerAlpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": "runtime/swarm-teal.png",
+      "size": 5341,
+      "sha256": "9f21de0966ff3eec638c59234c033735dcb22d1fb4280a661407a21933b34b92",
+      "sizePx": [
+        64,
+        64
+      ],
+      "alphaBounds": [
+        13,
+        16,
+        52,
+        47
+      ],
+      "cornerAlpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": "runtime/swarm-violet.png",
+      "size": 5192,
+      "sha256": "e8f68fbe9041c07ebbcf91f36fb107d9f18049d849ba46fdbff89fe36d0ab7de",
+      "sizePx": [
+        64,
+        64
+      ],
+      "alphaBounds": [
+        6,
+        16,
+        57,
+        48
+      ],
+      "cornerAlpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "path": "runtime/target-preview.svg",
+      "size": 195,
+      "sha256": "83c539059a6f1f98d721316d30172986710695bc0e0bdcd27af55b633ef1fb71"
+    },
+    {
+      "path": "runtime/void-landscape.webp",
+      "size": 29618,
+      "sha256": "257d29bc71afcee24167512e46c5e107ea05a848941ca4854cfd5ab19e153d26"
+    },
+    {
+      "path": "runtime/void-portrait.webp",
+      "size": 29182,
+      "sha256": "d34e1b50db233ca6b2039e87b4d50c83d237bac3e63107a64a3ece01eb73f68e"
+    }
+  ],
+  "sources": [
+    {
+      "file": "background.png",
+      "size": 1102309,
+      "sha256": "50946fb9ec09fd4c6d92dbfbd4f3c58203b3a9014805465dbbbb222fa305769c"
+    },
+    {
+      "file": "markers.png",
+      "size": 1245339,
+      "sha256": "605f3d8b1afcc9a35c18e8ff8396a9f605595eee7f886fdbe970c9261563e59b"
+    },
+    {
+      "file": "nodes.png",
+      "size": 1372247,
+      "sha256": "7bcf5f9cd82a1ffaafcfbc9f8e91d1fae8568e8fc4a2376532b62cf4cacbf41f"
+    },
+    {
+      "file": "violet.png",
+      "size": 1198435,
+      "sha256": "3ef3985974644d47bd8b311f4ae7a74e546f9f07275a299864863a51f5080266"
+    },
+    {
+      "file": "premium-landscape.png",
+      "size": 1640167,
+      "sha256": "65998590ab59e425d84d503e78b73d81f55faafc297633146eafb5fa336c0f2a"
+    },
+    {
+      "file": "premium-portrait.png",
+      "size": 1639768,
+      "sha256": "03a1529311dddf6bfbb0e36e1107dd7d09f3f9d4e9b0977679a4c348f82ff2af"
+    }
+  ],
+  "totalRuntimeBytes": 1259376,
+  "premiumBackgroundRevision": {
+    "lineage": "original ImageGen landscape and separately composed portrait backgrounds derived from original SIDERVEIL hero concept; quiet peripheral nebula and gold filigree; no game paths or assets in background",
+    "priorFiles": {
+      "runtime/void-landscape.webp": {
+        "priorBytes": 7818,
+        "priorSha256": "d92ecac492745b203e3c708e0ae3ab6a51749cd9564c6f947b28639462e8eee5"
+      },
+      "runtime/void-portrait.webp": {
+        "priorBytes": 2296,
+        "priorSha256": "e2a6f8b2a22017a54f666c223e1d918ec4f94300676633996b50da31be33310c"
+      }
+    },
+    "compression": "WebP Q85 landscape 1440 wide / portrait 1440 high"
+  }
+}

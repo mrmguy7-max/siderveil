@@ -1,0 +1,35 @@
+.sv-renderer{position:relative;display:block;width:100%;height:100%;min-width:0;min-height:0;overflow:hidden;isolation:isolate;touch-action:none;background:#070c19}
+.sv-renderer>canvas{position:absolute;inset:0;width:100%!important;height:100%!important;margin:0!important;display:block;touch-action:none;pointer-events:none}
+.sv-render-overlay{position:absolute;inset:0;pointer-events:none;overflow:visible;touch-action:none}
+.sv-shell .sv-renderer .sv-node,.sv-renderer .sv-node{position:absolute;display:block;width:44px;height:44px;min-width:44px;min-height:44px;border:0!important;padding:0!important;margin:0;transform:translate(-50%,-50%);border-radius:50%;background:transparent!important;color:white!important;pointer-events:auto;touch-action:none;cursor:pointer;user-select:none;font:650 12px/1 system-ui!important;z-index:2}
+.sv-renderer .sv-node[aria-pressed=true]{z-index:5}
+.sv-renderer .sv-node:focus-visible{outline:2px solid #ffdf94;outline-offset:1px}
+.sv-node .sv-node-count{position:absolute;left:50%;bottom:3px;transform:translateX(-50%);background:#08111de8;padding:2px 5px;border-radius:7px;line-height:1;min-width:20px;text-align:center;color:#fff;font-size:12px;letter-spacing:.02em;box-shadow:0 1px 3px #000}
+.sv-node .sv-node-owner{width:17px;height:17px;position:absolute;top:0;left:0;object-fit:contain;filter:drop-shadow(0 0 2px #000)}
+.sv-node .sv-node-owner-fallback{position:absolute;left:1px;top:0;background:#07101f;border-radius:4px;padding:1px 3px;font-size:13px;color:white}
+.sv-node .sv-node-supply{position:absolute;left:50%;top:-12px;transform:translateX(-50%);white-space:nowrap;background:#080e18;color:#fff;border:1px dashed #ffca80;border-radius:4px;padding:2px 3px;font:750 9px/1 system-ui;box-shadow:0 1px 3px #000}
+.sv-node .sv-node-supply[hidden]{display:none!important}
+.sv-node .sv-node-goal{position:absolute;left:calc(100% + 1px);top:42%;white-space:nowrap;padding:2px 3px;border-radius:3px;background:#152236;color:#fff;border:1px solid #e6d394;font:750 9px/1 system-ui;pointer-events:none}
+.sv-node .sv-node-goal[hidden]{display:none!important}
+.sv-node .sv-node-owner,.sv-node .sv-node-owner-fallback,.sv-node .sv-node-count,.sv-node .sv-node-supply{pointer-events:none}
+.sv-renderer[data-contrast=high] .sv-node-count,.sv-renderer[data-contrast=high] .sv-node-supply{background:#000;color:#fff;border:1px solid #fff}
+.sv-renderer .sv-render-status{position:absolute;left:8px;top:8px;z-index:10;background:#08121de9;color:#fff;border:1px solid #526a84;border-radius:7px;padding:6px 9px;max-width:calc(100% - 16px);font:600 12px/1.3 system-ui;pointer-events:none}
+.sv-renderer .sv-render-status[hidden]{display:none!important}
+
+/* Isolated cosmetic polish only. Hit boxes and gameplay geometry remain unchanged. */
+.sv-node .sv-node-count{bottom:-1px;background:linear-gradient(160deg,#25243be8,#0d1024f5);padding:2px 5px;border-radius:5px;border:1px solid #b3a1834a;line-height:1;min-width:20px;text-align:center;font-size:12px;letter-spacing:.015em;box-shadow:0 2px 6px #070811c0;color:#fff6e8;font-variant-numeric:tabular-nums}
+.sv-node .sv-node-owner{top:-1px;left:-1px;filter:drop-shadow(0 1px 2px #000) drop-shadow(0 0 2px #d6def044)}
+.sv-renderer .sv-node[aria-pressed=true] .sv-node-count{border-color:#ffe6a9a6;color:#fff9e7}
+.sv-node .sv-node-goal{background:#1b1a32e8;border-color:#e4cc99;color:#fff3d4;box-shadow:0 0 8px #e6cf811c}
+.sv-node .sv-node-supply{background:#171329ed;border-color:#ffc992;box-shadow:0 2px 7px #000a}
+.sv-renderer .sv-render-status{background:#19192fe8;color:#f9f0e1;border-color:#b5a183}
+.sv-renderer[data-contrast=high] .sv-node-count,.sv-renderer[data-contrast=high] .sv-node-supply,.sv-renderer[data-contrast=high] .sv-node-goal{background:#000;color:#fff;border:1px solid #fff}
+/* Objective and isolated badges remain within their own node hit/label footprint.
+   Top row: ownership + goal; middle: supply condition; bottom: exact count. */
+.sv-renderer .sv-node .sv-node-owner{top:0;left:0;width:15px;height:15px;}
+.sv-renderer .sv-node .sv-node-owner-fallback{top:0;left:0;padding:0 1px;font-size:12px;}
+.sv-renderer .sv-node .sv-node-goal{left:auto;right:0;top:0;max-width:29px;padding:1px 2px;border-radius:3px;font:800 8.8px/1 system-ui;letter-spacing:0;white-space:nowrap;text-align:center;filter:none;}
+.sv-renderer .sv-node .sv-node-supply{left:50%;top:16px;max-width:44px;transform:translateX(-50%);padding:1px 2px;border-radius:3px;font:800 8.8px/1 system-ui;letter-spacing:0;white-space:nowrap;}
+.sv-renderer .sv-node .sv-node-count{bottom:0;min-width:20px;}
+.sv-renderer .sv-node .sv-node-supply{top:15px;}
+.sv-renderer .sv-node .sv-node-count{padding:1px 4px;}

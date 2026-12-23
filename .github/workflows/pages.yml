@@ -1,0 +1,86 @@
+name: SIDERVEIL manual Pages deployment
+on:
+  workflow_dispatch:
+    inputs:
+      expected_sha:
+        description: Full verified main commit SHA
+        required: true
+        type: string
+      verified_run_id:
+        description: Successful exact main release gate run ID
+        required: true
+        type: string
+permissions: {}
+concurrency:
+  group: siderveil-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      actions: read
+      pages: read
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '24'
+      - name: Verify exact main and successful CI through GitHub API
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EXPECTED_SHA: ${{ inputs.expected_sha }}
+          VERIFIED_RUN_ID: ${{ inputs.verified_run_id }}
+        run: node tools/pages-release-guard.mjs
+      - name: Build and verify exact scoped runtime artifact
+        env:
+          SIDERVEIL_REQUIRE_INTEGRITY: '1'
+        run: |
+          set -euo pipefail
+          node tools/source-hygiene.mjs .
+          node tools/build.mjs
+          node tools/release-check.mjs .
+          git diff --exit-code -- release-manifest.json
+      - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf
+        with:
+          path: dist/
+          include-hidden-files: true
+  deploy:
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Recheck current main immediately before deployment
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EXPECTED_SHA: ${{ inputs.expected_sha }}
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REPOSITORY" = mrmguy7-max/siderveil
+          test "$GITHUB_REF" = refs/heads/main
+          test "$GITHUB_EVENT_NAME" = workflow_dispatch
+          [[ "$EXPECTED_SHA" =~ ^[a-f0-9]{40}$ ]]
+          test "$GITHUB_SHA" = "$EXPECTED_SHA"
+          test "$(gh api --method GET repos/mrmguy7-max/siderveil/git/ref/heads/main --jq .object.sha)" = "$EXPECTED_SHA"
+      - name: Deploy verified Pages artifact
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346
+      - name: Report deployed commit and website
+        env:
+          PAGE_URL: ${{ steps.deployment.outputs.page_url }}
+          VERIFIED_RUN_ID: ${{ inputs.verified_run_id }}
+        run: |
+          test -n "$PAGE_URL"
+          printf 'Deployed commit: %s\nVerified CI run: %s\nPages URL: %s\n' "$GITHUB_SHA" "$VERIFIED_RUN_ID" "$PAGE_URL" >> "$GITHUB_STEP_SUMMARY"
