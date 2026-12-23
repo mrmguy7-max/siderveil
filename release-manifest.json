@@ -1,5 +1,5 @@
 {
-  "version": "5f597783860158f3",
+  "version": "4fcb54fbf6b6dfb2",
   "files": [
     {
       "name": "assets/art-manifest.json",
@@ -428,8 +428,8 @@
     },
     {
       "name": "src/shell.css",
-      "size": 22686,
-      "sha256": "a24a6f9a68ec5eb09fb03b71627fdd0784ac6a9828a142fcc09f1523e3638ff4"
+      "size": 22844,
+      "sha256": "338bf2e34a8da819db866fc08b02caa23ccdaed4eb85c3d306232cd921720aa1"
     },
     {
       "name": "src/shell.mjs",
@@ -457,6 +457,6 @@
       "sha256": "6b0258dbe3caae278134e43b08d69820a9723ab1ae82c4ac365d9b839ad3131c"
     }
   ],
-  "sw": "59cd771ff234a751de4d7a2e7d770bb9e0fcdfd12cccc582cda792580367952d",
-  "totalBytes": 5408440
+  "sw": "f3a99ab4efb2a11a86b980f2b2e80b6a874cd84f7b77466a277d9f0ce99cf07e",
+  "totalBytes": 5408598
 }
