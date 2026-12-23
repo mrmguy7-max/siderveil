@@ -56,6 +56,7 @@ jobs:
       - name: Install actual selected native engine and system dependencies
         run: npx playwright install --with-deps ${{ matrix.engine }}
       - name: Package exact commit and validate release
+        id: native_package
         run: |
           set -euo pipefail
           git rev-parse HEAD
@@ -65,39 +66,58 @@ jobs:
           node tools/release-check.mjs .
           git diff --exit-code -- release-manifest.json
       - name: Actual browser release interaction, offline cache and update
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
         env:
           SIDERVEIL_REQUIRE_SCOPE: '1'
           SIDERVEIL_REQUIRE_INTEGRITY: '1'
         run: node tests/release-browser.mjs ${{ matrix.engine }}
       - name: Actual PWA failure, MIME, Vary, nested scope and rollback
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
         run: node tests/release-pwa-review.mjs ${{ matrix.engine }}
       - name: Actual final campaign victory, ranked and Skirmish flow
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
         run: node tests/release-victory.mjs ${{ matrix.engine }}
       - name: Open every authored map and verify actual practice/ranked isolation
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
         run: node tests/release-progression-browser.mjs ${{ matrix.engine }}
       - name: Real timed route, Vault and doctrine selection
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
         run: node tests/release-timed-vault-browser.mjs ${{ matrix.engine }}
       - name: Actual atmospheric motion, reduced motion and fallback
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
         run: node tests/release-atmosphere-browser.mjs ${{ matrix.engine }}
-      - name: Actual narrow layouts, late Crown and paid timed controls
-        run: |
-          node tests/release-residual-layout-browser.mjs ${{ matrix.engine }}
-          node tests/release-residual-timed-browser.mjs ${{ matrix.engine }}
-          node tests/release-residual-tides-browser.mjs ${{ matrix.engine }}
-          node tests/release-residual-crown-browser.mjs ${{ matrix.engine }}
+      - name: Actual narrow layouts
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        run: node tests/release-residual-layout-browser.mjs ${{ matrix.engine }}
+      - name: Actual paid Veilstorm timed controls
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        run: node tests/release-residual-timed-browser.mjs ${{ matrix.engine }}
+      - name: Actual paid Tides timed controls
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        run: node tests/release-residual-tides-browser.mjs ${{ matrix.engine }}
+      - name: Actual late Crown controls
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        run: node tests/release-residual-crown-browser.mjs ${{ matrix.engine }}
       - name: Actual captured-source recovery and rival hold timer
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
         run: node tests/release-selection-recovery.mjs ${{ matrix.engine }}
       - name: Actual live dispatch estimate, drag and click transaction
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
         run: node tests/release-order-transaction-browser.mjs ${{ matrix.engine }}
       - name: Actual live HUD pause and speed input
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
         run: node tests/release-live-hud-transaction-browser.mjs ${{ matrix.engine }}
       - name: Actual two-tab persistence, quota and recovery
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
         run: node tests/release-persistence-browser.mjs ${{ matrix.engine }}
       - name: Actual player elimination in ordinary and Echo play
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
         run: node tests/release-player-elimination-browser.mjs ${{ matrix.engine }}
       - name: Actual Echo exact-seed and checkpoint retry origins
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
         run: node tests/release-echo-origin-browser.mjs ${{ matrix.engine }}
       - name: Actual Echo Lab opt-in, fork, compare and persistence isolation
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
         run: node tests/release-echo-browser.mjs ${{ matrix.engine }}
       - name: Preserve compact private native test evidence
         if: ${{ always() }}
