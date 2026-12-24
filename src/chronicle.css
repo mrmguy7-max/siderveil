@@ -12,3 +12,19 @@
 .progress{grid-template-columns:auto minmax(0,1fr)}
 @media(max-width:760px){.focus,.grid{grid-template-columns:minmax(0,1fr)}.side{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:360px){.side{grid-template-columns:minmax(0,1fr)}.tier button{padding-inline:8px}}
+
+/* Accessible reflow: expanded text can make previously fitting flex rows
+   intrinsically wider. Wrap whole controls and shrink text tracks, not text. */
+.top{flex-wrap:wrap}
+.top>div{flex:1 1 12rem;min-width:0;overflow-wrap:anywhere}
+.top>.action{flex:0 0 auto}
+.next,.side article,.earned-strip,.earned-strip li,.custom-strip>div{grid-template-columns:minmax(0,1fr)}
+button,.action{min-width:44px;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+main h1,main h2,main h3,main p,main footer>span,.earned-strip li,.act-badges>span{overflow-wrap:anywhere}
+.mode-head,.subprogress,.records li{flex-wrap:wrap}
+.mode-head>div{flex:1 1 8rem}
+.chip,.record-mark{min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.earned-strip li{min-width:min(124px,100%)}
+.mode-icon{width:max(42px,1.75rem);height:max(42px,1.75rem);flex-basis:max(42px,1.75rem)}
+@media(max-width:760px){.side{grid-template-columns:repeat(auto-fit,minmax(min(100%,10rem),1fr))}}
+@media(max-width:360px){.side{grid-template-columns:minmax(0,1fr)}.mode-icon{width:max(36px,1.75rem);height:max(36px,1.75rem);flex-basis:max(36px,1.75rem)}}

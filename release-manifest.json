@@ -1,5 +1,5 @@
 {
-  "version": "450b5d3e31c169b1",
+  "version": "8ac4034bb9097e92",
   "files": [
     {
       "name": "ascendant.html",
@@ -498,8 +498,8 @@
     },
     {
       "name": "src/chronicle.css",
-      "size": 6555,
-      "sha256": "cab6add4c42281b4131ea67a4b7a7a276371c11147544da384569ec346a9da44"
+      "size": 7681,
+      "sha256": "28aee54551ec6aba3fe660fa00225878460b08891409431a16a93d5cd7e11b8d"
     },
     {
       "name": "src/clock.mjs",
@@ -1312,6 +1312,6 @@
       "sha256": "6b0258dbe3caae278134e43b08d69820a9723ab1ae82c4ac365d9b839ad3131c"
     }
   ],
-  "sw": "e9e88f9a0bcde204027b1b6ebbc95de7d14c03a9ce1a5566d0c9c2a9c48863e8",
-  "totalBytes": 7872962
+  "sw": "fe559588fa743c1c91490cd0912aedc07176f2f5b521edf491f306dab1a33b16",
+  "totalBytes": 7874088
 }
