@@ -61,7 +61,8 @@ export const nativeReleasePlan=Object.freeze([
   {"shard":"a","name":"Actual living home artwork, centered fresh and returning controls","script":"tests/release-home-living-browser.mjs"},
   {"shard":"b","name":"Actual first-use campaign quick guide, launch and paid resume","script":"tests/release-first-use-campaign-browser.mjs"},
   {"shard":"c","name":"Actual ordinary browser Back, active custody and Accord home route","script":"tests/release-shell-history-browser.mjs"},
-  {"shard":"b","name":"Actual optional interactive tutorial paid capture and reinforcement","script":"tests/release-tutorial-browser.mjs"}
+  {"shard":"b","name":"Actual optional interactive tutorial paid capture and reinforcement","script":"tests/release-tutorial-browser.mjs"},
+  {"shard":"b","name":"Actual first-frame renderer geometry before art and resize","script":"tests/release-renderer-initial-browser.mjs"}
 ].map(Object.freeze));
 export const nativeEngines=Object.freeze(['chromium','webkit']);
 export const nativeShards=Object.freeze(['a','b','c']);

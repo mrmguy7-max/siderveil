@@ -1,5 +1,5 @@
 {
-  "version": "6aa20c5446ffb272",
+  "version": "3ff61e57403d74f6",
   "files": [
     {
       "name": "ascendant.html",
@@ -923,8 +923,8 @@
     },
     {
       "name": "src/renderer.mjs",
-      "size": 29024,
-      "sha256": "2d44556c755d8603c21299078372eef2df92f35224c795897c8967f1e53ee780"
+      "size": 29127,
+      "sha256": "953531ad573efb7634e23b277b76151fc3afd7ebb351757353feeffc965d4091"
     },
     {
       "name": "src/reward-spec.mjs",
@@ -943,8 +943,8 @@
     },
     {
       "name": "src/shell.css",
-      "size": 31004,
-      "sha256": "7a22ac7d452f1b388a8671a6b8acb8b8bd2ba1733cb40a0ada8a1ab349e6ba49"
+      "size": 31504,
+      "sha256": "f0cc7969bff509977df89b935fa4a7bd7c634dbf2d386ed29f6e063e572d3b14"
     },
     {
       "name": "src/shell.mjs",
@@ -1347,6 +1347,6 @@
       "sha256": "6b0258dbe3caae278134e43b08d69820a9723ab1ae82c4ac365d9b839ad3131c"
     }
   ],
-  "sw": "e5f9b164e979ee6850afdeca28eca0ad86121a8b47ea4f0c0b7fc304ba9c0c11",
-  "totalBytes": 7928336
+  "sw": "db4cface3dd03029a35d78b0c4cb142a524b21efeaaa53c13736017b1af7c429",
+  "totalBytes": 7928939
 }
