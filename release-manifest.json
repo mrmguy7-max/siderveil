@@ -1,5 +1,5 @@
 {
-  "version": "289d0d17e4bdded3",
+  "version": "dcd66508f3e12fdb",
   "files": [
     {
       "name": "ascendant.html",
@@ -1028,8 +1028,8 @@
     },
     {
       "name": "spatial-v1/pilot-ui.mjs",
-      "size": 160188,
-      "sha256": "dfe8c656809816834b47600a66c71839c2100f24b9da2f2412eb0ec506ee8efd"
+      "size": 161145,
+      "sha256": "ec8dcbcc05ca714360936ffe1d60a684014fe18bfd37d4bd061da7d8814d2a62"
     },
     {
       "name": "spatial-v1/pilot.css",
@@ -2062,6 +2062,6 @@
       "sha256": "6b0258dbe3caae278134e43b08d69820a9723ab1ae82c4ac365d9b839ad3131c"
     }
   ],
-  "sw": "3d938b210a06e5a8c249d4d0f34a4f61bdfd13bad093c9fb5044de1e5e82f446",
-  "totalBytes": 10415528
+  "sw": "16976826db18aaa22e0cc3d49996626e104ca02f9589a5df8c7b011ef8e70973",
+  "totalBytes": 10416485
 }
