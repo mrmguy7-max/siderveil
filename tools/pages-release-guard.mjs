@@ -55,7 +55,8 @@ export const nativeReleasePlan=Object.freeze([
   {"shard":"b","name":"Actual Fracture Practice code first press and singular report","script":"tests/release-fracture-practice-polish-browser.mjs"},
   {"shard":"a","name":"Actual Chronicle all progression tiers and offline navigation","script":"tests/release-chronicle-tier-browser.mjs"},
   {"shard":"c","name":"Actual compact Fracture review alignment and focus custody","script":"tests/release-fracture-review-scroll-browser.mjs"},
-  {"shard":"b","name":"Actual Expedition briefing entry and return scroll custody","script":"tests/release-expedition-brief-scroll-browser.mjs"}
+  {"shard":"b","name":"Actual Expedition briefing entry and return scroll custody","script":"tests/release-expedition-brief-scroll-browser.mjs"},
+  {"shard":"a","name":"Actual First Light Learning reserve and legacy replay custody","script":"tests/release-first-light-learning-browser.mjs"}
 ].map(Object.freeze));
 export const nativeEngines=Object.freeze(['chromium','webkit']);
 export const nativeShards=Object.freeze(['a','b','c']);

@@ -1,5 +1,5 @@
 {
-  "version": "8ac4034bb9097e92",
+  "version": "6c9f25532c208411",
   "files": [
     {
       "name": "ascendant.html",
@@ -553,8 +553,8 @@
     },
     {
       "name": "src/controller.mjs",
-      "size": 35299,
-      "sha256": "f4e2ca147f0177122ef47bc4e7e48a57944e5d50448deffb4a62b22f6ea15979"
+      "size": 35743,
+      "sha256": "0c5b018206269b976dcf7b9da1097e09124a5f04ddea4ea9ae0e52b72dc92c10"
     },
     {
       "name": "src/core.mjs",
@@ -593,8 +593,8 @@
     },
     {
       "name": "src/echo-lab.mjs",
-      "size": 9054,
-      "sha256": "5e0b2429699bfa7ca31c99d16a4a2e7c11b2fef789e668b78ac188e892879cbe"
+      "size": 9057,
+      "sha256": "3503feaac66a2ea30016d64a4e1438b770a4f5e435c7c057dc56dbf9771f28c5"
     },
     {
       "name": "src/empyrean-archive-pilot.mjs",
@@ -628,8 +628,8 @@
     },
     {
       "name": "src/expedition-app-prototype.mjs",
-      "size": 27951,
-      "sha256": "2e429dbd373d4d67c9cd08a54a2d602eb7f5054e389290b6dfdce8193f31bf01"
+      "size": 27626,
+      "sha256": "6d3b77e9714d8d2985208a5fe1e09e97939e03587336d3a02ff605a428192b4d"
     },
     {
       "name": "src/expedition-battle.mjs",
@@ -873,13 +873,18 @@
     },
     {
       "name": "src/ordinary-active.mjs",
-      "size": 2150,
-      "sha256": "fb450d1ae47b1db9375f9f2692d3bda993392eec7751830f438d654ef2953b35"
+      "size": 2222,
+      "sha256": "a3b0c6e37fede1c121829ca86b2dcc383ccf64382e9e90bb1bdfa4490566278e"
     },
     {
       "name": "src/ordinary-battle-engine.mjs",
       "size": 2092,
       "sha256": "c627bd0c2f2e4a3b629f9718efb961ee4677546954913564502d512dca387bca"
+    },
+    {
+      "name": "src/ordinary-map-variants.mjs",
+      "size": 1713,
+      "sha256": "5e9f449a48ab96f37941bd956d05cb495a8d629b94a03823fad8eeb2b6bd22ac"
     },
     {
       "name": "src/persistence-lock.mjs",
@@ -933,8 +938,8 @@
     },
     {
       "name": "src/shell.mjs",
-      "size": 31343,
-      "sha256": "63dbd463349a9b78ed0d4ced5f3276423fd44c96af2513cf1870800c52edbaac"
+      "size": 31567,
+      "sha256": "8f49d6d011364b299074eb9929cd0c4a8b246ba1706b3e0f6d79054d047cfa85"
     },
     {
       "name": "src/siege-app.mjs",
@@ -1312,6 +1317,6 @@
       "sha256": "6b0258dbe3caae278134e43b08d69820a9723ab1ae82c4ac365d9b839ad3131c"
     }
   ],
-  "sw": "fe559588fa743c1c91490cd0912aedc07176f2f5b521edf491f306dab1a33b16",
-  "totalBytes": 7874088
+  "sw": "7ff1d241a02011077ab96ef61f1d913ba20faba94a58b93412cd666c11710c41",
+  "totalBytes": 7876219
 }

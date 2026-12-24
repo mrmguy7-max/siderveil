@@ -1,5 +1,5 @@
 import {initForRules,step,submit,quoteTransfer,serialize,restore,view,replay,endReport,hasForces} from "./ordinary-battle-engine.mjs";
-import {authoredMaps} from "./progression.mjs";
+import {knownOrdinaryMap} from "./ordinary-map-variants.mjs";
 import {parseEchoArchive} from "./echo-archive-envelope.mjs";
 
 export const RECORD_KEY="siderveil.echo.lab.v1";
@@ -13,7 +13,7 @@ function checkBattle(raw){
  if(typeof raw!=="string"||bytes(raw)>maxBytes)throw Error("Recording too large or unreadable.");
  const s=restore(raw);if(!s)throw Error("Recording uses incompatible or invalid game rules. Original retained.");
  if(!s.result)throw Error("Only completed battles can be recorded.");
- if(!authoredMaps[s.map.id]||!eq(s.map,authoredMaps[s.map.id]))throw Error("Recording map revision differs. Original retained.");
+ if(!knownOrdinaryMap(s.map,s.config.difficulty,eq))throw Error("Recording map revision differs. Original retained.");
  if(s.commands.some(c=>c.origin==="player"&&c.owner!==s.map.player))throw Error("Not a player-owned recording.");
  let rebuilt;try{rebuilt=replay(s)}catch{throw Error("Recording command history cannot be replayed.");}
  if(!eq(JSON.parse(serialize(rebuilt)),JSON.parse(serialize(s))))throw Error("Recording does not match its replay; original retained.");

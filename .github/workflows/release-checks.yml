@@ -228,6 +228,9 @@ jobs:
       - name: Actual Expedition briefing entry and return scroll custody
         if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'b' }}
         run: node tests/release-expedition-brief-scroll-browser.mjs ${{ matrix.engine }}
+      - name: Actual First Light Learning reserve and legacy replay custody
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'a' }}
+        run: node tests/release-first-light-learning-browser.mjs ${{ matrix.engine }}
       - name: Preserve compact private native test evidence
         if: ${{ always() }}
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
