@@ -1,5 +1,5 @@
 {
-  "version": "1c21c7e843b39288",
+  "version": "6aa20c5446ffb272",
   "files": [
     {
       "name": "ascendant.html",
@@ -943,8 +943,8 @@
     },
     {
       "name": "src/shell.css",
-      "size": 29659,
-      "sha256": "2f924a2cfe752bc9bfca3dab75db16b6ac07fdbb5d9966ccd24eb2c3bc2899c5"
+      "size": 31004,
+      "sha256": "7a22ac7d452f1b388a8671a6b8acb8b8bd2ba1733cb40a0ada8a1ab349e6ba49"
     },
     {
       "name": "src/shell.mjs",
@@ -1347,6 +1347,6 @@
       "sha256": "6b0258dbe3caae278134e43b08d69820a9723ab1ae82c4ac365d9b839ad3131c"
     }
   ],
-  "sw": "16a9358ada9256a416b9899d49dd15abef28443c5cd7df0807e2509560d5b958",
-  "totalBytes": 7926991
+  "sw": "e5f9b164e979ee6850afdeca28eca0ad86121a8b47ea4f0c0b7fc304ba9c0c11",
+  "totalBytes": 7928336
 }
