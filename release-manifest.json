@@ -1,5 +1,5 @@
 {
-  "version": "ba33826b224b80e8",
+  "version": "7fe027ef6dd352be",
   "files": [
     {
       "name": "ascendant.html",
@@ -678,8 +678,8 @@
     },
     {
       "name": "src/expedition-ui.css",
-      "size": 20171,
-      "sha256": "319fa22ed0efe19e8d8ea39a1d8ed71e9f1fde54c187ff2c8621c34766396797"
+      "size": 21508,
+      "sha256": "080278f6ebb6df118013bd98578f5f7598535ab1323514378a6637a3cecb5a02"
     },
     {
       "name": "src/expedition-ui.mjs",
@@ -1187,6 +1187,6 @@
       "sha256": "6b0258dbe3caae278134e43b08d69820a9723ab1ae82c4ac365d9b839ad3131c"
     }
   ],
-  "sw": "a44113e7d49a8d9c39785b16acdab4bc9b93036bfbd65d2e204a7237b85bd680",
-  "totalBytes": 7561414
+  "sw": "347b33c6aa175477c7ba92f87420ef2495d931c1af4dca9b1ab6b1932b9a58b0",
+  "totalBytes": 7562751
 }
