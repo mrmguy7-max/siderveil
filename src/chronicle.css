@@ -3,3 +3,12 @@
 .custom-strip{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0 0 20px;border:1px solid var(--line);border-radius:15px;padding:12px 15px;background:#122639}.custom-strip>div{display:grid;gap:4px}.custom-strip p:not(.kicker){font-size:.83rem;color:var(--muted);line-height:1.45}.custom-strip .action{flex-shrink:0}@media(max-width:460px){.custom-strip{align-items:stretch;flex-direction:column}}
 
 .act-badges{display:grid;gap:6px;color:var(--accent);font-size:.84rem}.act-badges>span{padding:7px 9px;border:1px solid var(--line);border-radius:9px}
+/* Keep intrinsic text widths from widening compact cards or the difficulty group.
+   Wrap whole difficulty controls when their readable labels cannot fit a row. */
+.hero,.mode{grid-template-columns:minmax(0,1fr)}
+.tier{flex-wrap:wrap;min-width:0}
+.tier button{flex:1 1 auto;min-width:44px;white-space:normal;overflow-wrap:anywhere}
+.mode-head>div,.progress>span{overflow-wrap:anywhere}
+.progress{grid-template-columns:auto minmax(0,1fr)}
+@media(max-width:760px){.focus,.grid{grid-template-columns:minmax(0,1fr)}.side{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:360px){.side{grid-template-columns:minmax(0,1fr)}.tier button{padding-inline:8px}}

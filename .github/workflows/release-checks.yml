@@ -225,6 +225,9 @@ jobs:
       - name: Actual compact Fracture review alignment and focus custody
         if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'c' }}
         run: node tests/release-fracture-review-scroll-browser.mjs ${{ matrix.engine }}
+      - name: Actual Expedition briefing entry and return scroll custody
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'b' }}
+        run: node tests/release-expedition-brief-scroll-browser.mjs ${{ matrix.engine }}
       - name: Preserve compact private native test evidence
         if: ${{ always() }}
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02

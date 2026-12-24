@@ -1,5 +1,5 @@
 {
-  "version": "e688b9fa74530e69",
+  "version": "450b5d3e31c169b1",
   "files": [
     {
       "name": "ascendant.html",
@@ -498,8 +498,8 @@
     },
     {
       "name": "src/chronicle.css",
-      "size": 5889,
-      "sha256": "d93788ee9a5af9997eb526f56edbf490a97a60059b67fe957befc01b9bc13dc8"
+      "size": 6555,
+      "sha256": "cab6add4c42281b4131ea67a4b7a7a276371c11147544da384569ec346a9da44"
     },
     {
       "name": "src/clock.mjs",
@@ -628,8 +628,8 @@
     },
     {
       "name": "src/expedition-app-prototype.mjs",
-      "size": 27153,
-      "sha256": "21aa899742d3feae38b56d665319cb4865bf8dace1f951aac17f78cf027d57d2"
+      "size": 27951,
+      "sha256": "2e429dbd373d4d67c9cd08a54a2d602eb7f5054e389290b6dfdce8193f31bf01"
     },
     {
       "name": "src/expedition-battle.mjs",
@@ -1312,6 +1312,6 @@
       "sha256": "6b0258dbe3caae278134e43b08d69820a9723ab1ae82c4ac365d9b839ad3131c"
     }
   ],
-  "sw": "23c2e822bec62a8152c20314a3346e0fcba5bbb6ccc66f29b087a7686850a0a4",
-  "totalBytes": 7871498
+  "sw": "e9e88f9a0bcde204027b1b6ebbc95de7d14c03a9ce1a5566d0c9c2a9c48863e8",
+  "totalBytes": 7872962
 }

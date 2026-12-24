@@ -12,7 +12,7 @@ An original real-time node-conquest strategy game for the browser. The applicati
 - Actual victory earns one star. Each operation's briefing shows two independent optional objectives: preserve a stated share of the actual force raised, and a map-specific tactical achievement. Each fulfilled bonus earns one additional star. Losses/draws earn none. Best stars are stored for the exact map and difficulty; higher-tier clears may unlock lower-tier content but do not fabricate lower-tier medals.
 - Skirmish offers unranked practice across the authored maps and rule/loadout options, separate from ranked progression. Pause, then Save & exit to resume. Settings and progression are stored locally; resetting progress is explicit.
 
-- Echo Lab keeps one explicitly saved completed battle on this device. Inspect recorded decisions or checkpoints, then rehearse an alternate route with the original simulation and AI state. Alternatives are unranked and do not overwrite ordinary practice or campaign progress.
+- Echo Archive keeps up to three explicitly saved completed ordinary battles on this device. Choose a numbered recording to inspect decisions or checkpoints in Echo Lab, then rehearse an alternate route with the original simulation and AI state. When the archive is full, choose and confirm which recording to replace, or explicitly delete a recording; no recording is silently evicted. Alternatives are unranked and do not overwrite ordinary practice or campaign progress.
 
 ## Beyond the Veil
 
