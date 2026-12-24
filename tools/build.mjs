@@ -6,10 +6,10 @@ import {compareAscii} from './public-text-policy.mjs';
 const root=resolve(fileURLToPath(new URL('..',import.meta.url))), out=join(root,'dist');
 const sha=data=>createHash('sha256').update(data).digest('hex');
 async function walk(dir){const list=[];for(const d of await readdir(dir,{withFileTypes:true})){if(d.name.startsWith('.')||d.isSymbolicLink())throw Error('Unexpected hidden/symlink in release: '+d.name);const p=join(dir,d.name);if(d.isDirectory())list.push(...await walk(p));else if(d.isFile())list.push(p);else throw Error('Unsupported entry '+p);}return list;}
-const sources=[join(root,'index.html'),join(root,'manifest.webmanifest'),...await walk(join(root,'src')),...await walk(join(root,'assets')),...await walk(join(root,'vendor'))];
+const sources=[join(root,'index.html'),join(root,'expeditions.html'),join(root,'trials.html'),join(root,'custom.html'),join(root,'conclave.html'),join(root,'siege.html'),join(root,'ascendant.html'),join(root,'manifest.webmanifest'),...await walk(join(root,'src')),...await walk(join(root,'assets')),...await walk(join(root,'vendor'))];
 const manifest=[];
 for(const f of sources){const name=relative(root,f).split(sep).join('/');if(!/^[a-zA-Z0-9_./-]+$/.test(name)||/\.(pem|key|env|ps1|bak|zip|map)$/i.test(name))throw Error('Unexpected release file '+name);
- const bytes=await readFile(f);if(/^(src\/|index\.html|manifest\.)/.test(name)&&/(-----BEGIN [A-Z ]*PRIVATE KEY-----|ghp_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{30,}|sk-[A-Za-z0-9_-]{30,})/.test(bytes.toString()))throw Error('Secret pattern in '+name);
+ const bytes=await readFile(f);if(/^(src\/|(?:index|expeditions|trials|custom|conclave)\.html|manifest\.)/.test(name)&&/(-----BEGIN [A-Z ]*PRIVATE KEY-----|ghp_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{30,}|sk-[A-Za-z0-9_-]{30,})/.test(bytes.toString()))throw Error('Secret pattern in '+name);
  manifest.push({name,size:bytes.length,sha256:sha(bytes)});
 }
 for(const must of ['src/app.mjs','assets/icon-192.png','assets/icon-512.png'])if(!manifest.some(f=>f.name===must))throw Error('Missing '+must);

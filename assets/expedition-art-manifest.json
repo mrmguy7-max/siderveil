@@ -1,0 +1,45 @@
+{
+  "provenance": "Eight separate original ImageGen works produced for this SIDERVEIL assignment, no external source. Source PNG retained; Lanczos-resized WebP Q86 runtime assets. No game content in backgrounds. Previous procedural V1/V2 rejected as too similar.",
+  "files": [
+    {
+      "path": "assets/expedition-archive-landscape.webp",
+      "size": 97898,
+      "sha256": "ae9ab9a5e116f7f30dd6618a6b9c80c1348a53f35ab82785ee225a43173c0873"
+    },
+    {
+      "path": "assets/expedition-archive-portrait.webp",
+      "size": 87412,
+      "sha256": "ee9f7ce86f4a4bd4247bf6cebc70a5674c33cb56f957eecdf5447c15937ec19f"
+    },
+    {
+      "path": "assets/expedition-convergence-landscape.webp",
+      "size": 89976,
+      "sha256": "cd3cca36b8ddac43793c7bbff6eb2972ec5f2e34181692664d8df9885eb26709"
+    },
+    {
+      "path": "assets/expedition-convergence-portrait.webp",
+      "size": 89016,
+      "sha256": "1e61eb1c143674ba7069896405f2429503f1bff4613a5a29f0c8f10e10abc209"
+    },
+    {
+      "path": "assets/expedition-foundry-landscape.webp",
+      "size": 77934,
+      "sha256": "bcef76ca13084a40370ab2d0828b9504c0d640ab9bb20fdd114dc47a3bf8091b"
+    },
+    {
+      "path": "assets/expedition-foundry-portrait.webp",
+      "size": 77312,
+      "sha256": "a3869aef1d9ddfc5450138f24eec4d7fd0da0ca379d5c75c2a304bf6b6e158a2"
+    },
+    {
+      "path": "assets/expedition-null-landscape.webp",
+      "size": 57220,
+      "sha256": "e3b53d99118a053ac6a5dd03c9d5367c3900a4f2e26d8655018adbc540f64ae1"
+    },
+    {
+      "path": "assets/expedition-null-portrait.webp",
+      "size": 56736,
+      "sha256": "720581c0c327553025dc047c31598214350bce603086204c5b89f9a2af8679ea"
+    }
+  ]
+}

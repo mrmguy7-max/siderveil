@@ -94,7 +94,7 @@ export function mountShell(host,{actions={},surface=document.createElement('div'
         if(!s.pendingResult)html+=group('Debrief',[[s.report?.won&&s.report?.nextId?'Next operation':null,'next',s.report?.nextId],['Replay','replay'],['Home','navigate','home']].filter(x=>x[0]).map(x=>button(...x)).join(''));
       }else{
         html='<div class="sv-home-mark" aria-hidden="true"></div>'+heading('Conquest beyond the light','Siderveil','Command luminous citadels. Redirect your forces. Take the veil.');
-        html+='<div class="sv-flow">'+(s.canContinue?button('Continue','continue','',{primary:true,disabled:s.busy}):'')+button('New campaign','navigate','campaign',{primary:!s.canContinue})+button('Skirmish','navigate','practice')+button('Echo Lab','navigate','echo')+button('Field guide','navigate','guide')+button('Settings','navigate','settings')+'</div>';
+        html+='<div class="sv-flow">'+(s.canContinue?button('Continue','continue','',{primary:true,disabled:s.busy}):'')+button('New campaign','navigate','campaign',{primary:!s.canContinue})+button('Expeditions','navigate','expeditions')+button('Skirmish','navigate','practice')+button('Echo Lab','navigate','echo')+button('Field guide','navigate','guide')+button('Settings','navigate','settings')+'</div>';
       }
       if(s.offlineStatus) html+='<p class="sv-fixture" role="status">'+esc(s.offlineStatus)+'</p>'+(s.offlineStatus.includes('Retry offline setup.')?button('Retry offline setup','retryOffline'):'');
       if(s.persistenceNotice||s.storageWarnings?.length)html='<p class="sv-persistence-notice" role="alert">'+esc(s.persistenceNotice||s.storageWarnings.join(' '))+'</p>'+html;

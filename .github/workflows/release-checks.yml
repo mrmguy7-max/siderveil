@@ -119,6 +119,66 @@ jobs:
       - name: Actual Echo Lab opt-in, fork, compare and persistence isolation
         if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
         run: node tests/release-echo-browser.mjs ${{ matrix.engine }}
+      - name: Actual Expedition product navigation and offline persistence
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        run: node tests/release-expedition-browser.mjs ${{ matrix.engine }}
+      - name: Actual opening Trial navigation, geometry and offline custody
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        run: node tests/release-opening-trial-browser.mjs ${{ matrix.engine }}
+      - name: Actual custom chain builder, role and active save custody
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        run: node tests/release-custom-chain-browser.mjs ${{ matrix.engine }}
+      - name: Actual Conclave chart, route custody and offline retry
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        run: node tests/release-conclave-browser.mjs ${{ matrix.engine }}
+      - name: Actual expansion mode explicit offline setup retry
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        run: node tests/release-expansion-retry-browser.mjs ${{ matrix.engine }}
+      - name: Actual compact expansion menu discovery
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        run: node tests/release-expansion-menu-browser.mjs ${{ matrix.engine }}
+      - name: Actual selected Expedition and Trial briefing discovery
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        run: node tests/release-expansion-brief-browser.mjs ${{ matrix.engine }}
+      - name: Actual expansion storage denial, quota and corrupt custody
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        run: node tests/release-expansion-storage-browser.mjs ${{ matrix.engine }}
+      - name: Actual paused expansion save failure and successful retry
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        run: node tests/release-expansion-late-storage-browser.mjs ${{ matrix.engine }}
+      - name: Actual terminal Trial save failure and certificate retry
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        run: node tests/release-terminal-trial-quota-browser.mjs ${{ matrix.engine }}
+      - name: Actual all prestige map layouts and offline custody
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        run: node tests/release-prestige-browser.mjs ${{ matrix.engine }}
+      - name: Actual prestige natural defeat and exact retry
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        run: node tests/release-prestige-loss-browser.mjs ${{ matrix.engine }}
+      - name: Actual shared expansion compact selected, paid and paused controls
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        run: node tests/release-compact-shared-browser.mjs ${{ matrix.engine }}
+      - name: Actual expansion live timing, pause, terminal and retry custody
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        run: node tests/release-copy-clock-browser.mjs ${{ matrix.engine }}
+      - name: Actual expansion cross-tab custody and stale review rejection
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        run: node tests/release-expansion-lease-browser.mjs ${{ matrix.engine }}
+      - name: Actual expansion changed active-run replacement review
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        run: node tests/release-active-review-browser.mjs ${{ matrix.engine }}
+      - name: Actual Trial mode-switch terminal result and durable retry
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        run: node tests/release-trial-result-mode-browser.mjs ${{ matrix.engine }}
+      - name: Actual Custom stale draft and play confirmation custody
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        run: node tests/release-custom-stale-review-browser.mjs ${{ matrix.engine }}
+      - name: Actual legacy idle pause and visible save controls
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        run: node tests/release-legacy-idle-pause-browser.mjs ${{ matrix.engine }}
+      - name: Actual cold legacy large-save terminal quota and advance recovery
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        run: node tests/release-expansion-large-save-browser.mjs ${{ matrix.engine }}
       - name: Preserve compact private native test evidence
         if: ${{ always() }}
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02

@@ -14,6 +14,19 @@ An original real-time node-conquest strategy game for the browser. The applicati
 
 - Echo Lab keeps one explicitly saved completed battle on this device. Inspect recorded decisions or checkpoints, then rehearse an alternate route with the original simulation and AI state. Alternatives are unranked and do not overwrite ordinary practice or campaign progress.
 
+## Beyond the Veil
+
+After clearing the original 24 operations on a chosen difficulty or higher, ranked Expeditions open. Practice is available immediately.
+
+- 24 multi-front Expeditions span four new constellations and 59 authored battlefields. Operations use supplied Circuit scoring, paid Vault commitments, and Hold or conquest objectives. Each front begins with its own authored forces; no automatic unit carryover.
+- 48 finite Trials have precise, operation-specific signatures. A regular victory does not necessarily earn a Trial certificate. Clear the corresponding ranked Expedition at the chosen difficulty or higher to unlock a Trial. Practice remains open and never creates ranked awards.
+- Completing a constellation on Learning, Standard, or Expert enables 1, 3, or 5 local Custom Chain recipe slots respectively. Choose two or three actual fronts, configure eligible doctrines and opponents, and practice unranked without changing campaign records.
+- Conclave War opens after completing all six Sovereign Convergence Expeditions on the chosen difficulty or higher. Decisions in the opening battle produce different real later fronts.
+- Siege Theatre includes four regional scenarios. Clear all six operations in the corresponding constellation to unlock ranked play. Supply both relief outposts to open shared reserve crossings. A first-relief root victory earns mastery; a legitimate ordinary clear need not earn mastery.
+- Ascendant Mastery opens after a genuine Conclave route clear on the chosen difficulty or higher. Two authored theatres combine a supplied Circuit stage and a paid two-Vault objective. Compatible paired doctrines split their effects and tradeoffs 50/50, rather than stacking full strength.
+- Large expansion saves can use the bounded, lossless local replay encoding. The game continues to read existing plain expansion saves; original campaign, practice, and Echo records remain separate. A future rollback must retain this decoder to resume newly packed expansion saves. Older builds without it may be unable to open those saves; keep the bytes and return to a compatible build rather than clearing progress.
+- Each mode has distinct verified local saves and ranked results. Higher-tier clears unlock access without inventing lower-tier rewards; actual Practice never writes ranked records.
+
 Local progress is shared between tabs on the same origin. Only one ordinary campaign or practice match can hold the write lock; another tab can review existing progress and retry after the active match saves or exits. If secure local storage or Web Locks is unavailable, play is explicitly session-only. Echo alternatives never write ordinary progress.
 
 ## Build and local verification

@@ -1,0 +1,10 @@
+import * as foundry from './siege-qualified-pilot-data.mjs';
+import * as nullMeridian from './siege-null-qualified-data.mjs';
+import * as archive from './siege-archive-qualified-data.mjs';
+import * as crown from './siege-crown-qualified-data.mjs';
+import {RULES} from './expedition-siege-battle.mjs';
+import {createSiegeCatalog} from './siege-series.mjs';
+const data=[foundry,nullMeridian,archive,crown];
+const entries=data.map(({map,config,record})=>({...record,revision:1,mapId:map.id,rules:RULES,rivals:Object.fromEntries(Object.entries(config.ai).map(([o,x])=>[o,{doctrine:config.doctrines[o],policy:x.policy}]))}));
+export const {SIEGES,layouts,availableSiegeDoctrines,initSiege,siegeView,quoteTransfer,legalOrders,submit,step,retrySiege,serializeSiege,restoreSiege}=createSiegeCatalog({entries,maps:data.map(d=>d.map),layouts:Object.fromEntries(data.map(d=>[d.map.id,d.layout]))});
+export const labels=Object.freeze(Object.fromEntries(data.map(d=>[d.map.id,Object.freeze({...d.labels})])));

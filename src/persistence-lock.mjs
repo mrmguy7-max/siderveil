@@ -1,2 +1,5 @@
 /** Exclusive browser-origin persistence lease. Without Web Locks, fail closed. */
 export function writeLease(locks){let release=null,pending=false;return {get held(){return !!release;},get supported(){return !!locks?.request;},async acquire(){if(release)return true;if(pending||!locks?.request)return false;pending=true;return await new Promise(resolve=>{try{locks.request('siderveil.v1.persistence',{mode:'exclusive',ifAvailable:true},lock=>{pending=false;if(!lock){resolve(false);return;}return new Promise(done=>{release=done;resolve(true);});}).catch(()=>{pending=false;resolve(false);});}catch{pending=false;resolve(false);}});},release(){const done=release;release=null;done?.();}};}
+
+/** User-facing explanation; unsupported environments must fail closed. */
+export function leaseUnavailableMessage(lease){return lease.supported?'Another tab may be using game storage. Save and exit there, then try again.':'This browser cannot safely coordinate saved games across tabs. Open the game in a browser with Web Locks support; your existing progress has not been changed.';}

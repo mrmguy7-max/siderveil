@@ -33,3 +33,6 @@
 .sv-renderer .sv-node .sv-node-count{bottom:0;min-width:20px;}
 .sv-renderer .sv-node .sv-node-supply{top:15px;}
 .sv-renderer .sv-node .sv-node-count{padding:1px 4px;}
+
+/* Fit the five-letter commitment mark without occupying the owner-glyph lane. */
+.sv-renderer .sv-node .sv-node-goal[data-kind=commit]{font-size:7.6px;letter-spacing:-.18px;padding-inline:1px}

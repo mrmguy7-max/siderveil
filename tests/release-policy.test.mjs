@@ -36,3 +36,4 @@ test('actual source hygiene and immutable export reject same synthetic controls'
   const result=run(process.execPath,[resolve('tools/public-export.mjs'),'plan',d,commit,join(d,'plan.json')]);assert.equal(result.status,1);const blocked=JSON.parse(result.stdout).blocked;assert.equal(blocked.length,2);assert(!result.stdout.includes(dummy));
  }finally{await rm(d,{recursive:true,force:true})}
 });
+test('only enumerated archived Trial runtime module paths are allowed',()=>{assert(isPublicSourcePath('src/trials/opening-trial-api-surrender-r2.mjs'));assert(isPublicSourcePath('src/trials/src/expedition-series-trial-surrender.mjs'));assert(!isPublicSourcePath('src/trials/unreviewed.mjs'));assert(!isPublicSourcePath('src/trials/src/unreviewed.mjs'));});

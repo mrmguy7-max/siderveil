@@ -1,0 +1,45 @@
+{
+  "provenance": "Original vector paths authored for SIDERVEIL Expedition themes; statuses are visual only, must be derived from actual persisted unlock/achievement state. Pair with explicit Locked/Earned and criteria.",
+  "files": [
+    {
+      "path": "assets/expedition-seal-foundry-locked.svg",
+      "size": 490,
+      "sha256": "87a70ad428c5927b43d70d6af2993f9699dbc935fb80de020a50a8650f7a67b0"
+    },
+    {
+      "path": "assets/expedition-seal-foundry-earned.svg",
+      "size": 490,
+      "sha256": "6d9afc0be75eb473700d15e8af0184cf3dafecf50033035e7fd932399b9cab2d"
+    },
+    {
+      "path": "assets/expedition-seal-null-locked.svg",
+      "size": 498,
+      "sha256": "db458f454aefd0584f079012bd016aeb7ff5e30d6555d82c9099b0bfc25a79ae"
+    },
+    {
+      "path": "assets/expedition-seal-null-earned.svg",
+      "size": 498,
+      "sha256": "648a0aa1abb3963bf911b49c52c09e611a119823b40dc5cf43f175b3aabb6004"
+    },
+    {
+      "path": "assets/expedition-seal-archive-locked.svg",
+      "size": 480,
+      "sha256": "b51e01f04bbe8b52d1dfe60c7761cd7bb1b525c02d79a92e266d46fad834d719"
+    },
+    {
+      "path": "assets/expedition-seal-archive-earned.svg",
+      "size": 480,
+      "sha256": "7e1dbffbe24ff2730320a2fe542c4a5e882f561b2b4c334da2fe605e796f54e6"
+    },
+    {
+      "path": "assets/expedition-seal-convergence-locked.svg",
+      "size": 479,
+      "sha256": "55dfd09a658cc5d853d69d2dfc64f51473534539e1386c07db7252280515b792"
+    },
+    {
+      "path": "assets/expedition-seal-convergence-earned.svg",
+      "size": 479,
+      "sha256": "d8e03e1b37723f61cfb26505c004b997414765bb32f8b63939cd0d89ccea8fee"
+    }
+  ]
+}

@@ -1,6 +1,11 @@
 {
-  "version": "4fcb54fbf6b6dfb2",
+  "version": "ba33826b224b80e8",
   "files": [
+    {
+      "name": "ascendant.html",
+      "size": 705,
+      "sha256": "8daa7e6d55d0487a6778b763efd0d7bbcbd96a9ee08818c91d3346f39a115a96"
+    },
     {
       "name": "assets/art-manifest.json",
       "size": 17394,
@@ -105,6 +110,96 @@
       "name": "assets/core-violet.png",
       "size": 72418,
       "sha256": "09d6110aedc0ca7238756583d9d71b85982c0d4eb17dc47a1a2c575202009992"
+    },
+    {
+      "name": "assets/expedition-archive-landscape.webp",
+      "size": 97898,
+      "sha256": "ae9ab9a5e116f7f30dd6618a6b9c80c1348a53f35ab82785ee225a43173c0873"
+    },
+    {
+      "name": "assets/expedition-archive-portrait.webp",
+      "size": 87412,
+      "sha256": "ee9f7ce86f4a4bd4247bf6cebc70a5674c33cb56f957eecdf5447c15937ec19f"
+    },
+    {
+      "name": "assets/expedition-art-manifest.json",
+      "size": 1681,
+      "sha256": "4f8f32c7d3f0e591c5bc86d8a03b4111d3451a988bb8992ea9a4777593c4ee7c"
+    },
+    {
+      "name": "assets/expedition-convergence-landscape.webp",
+      "size": 89976,
+      "sha256": "cd3cca36b8ddac43793c7bbff6eb2972ec5f2e34181692664d8df9885eb26709"
+    },
+    {
+      "name": "assets/expedition-convergence-portrait.webp",
+      "size": 89016,
+      "sha256": "1e61eb1c143674ba7069896405f2429503f1bff4613a5a29f0c8f10e10abc209"
+    },
+    {
+      "name": "assets/expedition-foundry-landscape.webp",
+      "size": 77934,
+      "sha256": "bcef76ca13084a40370ab2d0828b9504c0d640ab9bb20fdd114dc47a3bf8091b"
+    },
+    {
+      "name": "assets/expedition-foundry-portrait.webp",
+      "size": 77312,
+      "sha256": "a3869aef1d9ddfc5450138f24eec4d7fd0da0ca379d5c75c2a304bf6b6e158a2"
+    },
+    {
+      "name": "assets/expedition-null-landscape.webp",
+      "size": 57220,
+      "sha256": "e3b53d99118a053ac6a5dd03c9d5367c3900a4f2e26d8655018adbc540f64ae1"
+    },
+    {
+      "name": "assets/expedition-null-portrait.webp",
+      "size": 56736,
+      "sha256": "720581c0c327553025dc047c31598214350bce603086204c5b89f9a2af8679ea"
+    },
+    {
+      "name": "assets/expedition-seal-archive-earned.svg",
+      "size": 480,
+      "sha256": "7e1dbffbe24ff2730320a2fe542c4a5e882f561b2b4c334da2fe605e796f54e6"
+    },
+    {
+      "name": "assets/expedition-seal-archive-locked.svg",
+      "size": 480,
+      "sha256": "b51e01f04bbe8b52d1dfe60c7761cd7bb1b525c02d79a92e266d46fad834d719"
+    },
+    {
+      "name": "assets/expedition-seal-convergence-earned.svg",
+      "size": 479,
+      "sha256": "d8e03e1b37723f61cfb26505c004b997414765bb32f8b63939cd0d89ccea8fee"
+    },
+    {
+      "name": "assets/expedition-seal-convergence-locked.svg",
+      "size": 479,
+      "sha256": "55dfd09a658cc5d853d69d2dfc64f51473534539e1386c07db7252280515b792"
+    },
+    {
+      "name": "assets/expedition-seal-foundry-earned.svg",
+      "size": 490,
+      "sha256": "6d9afc0be75eb473700d15e8af0184cf3dafecf50033035e7fd932399b9cab2d"
+    },
+    {
+      "name": "assets/expedition-seal-foundry-locked.svg",
+      "size": 490,
+      "sha256": "87a70ad428c5927b43d70d6af2993f9699dbc935fb80de020a50a8650f7a67b0"
+    },
+    {
+      "name": "assets/expedition-seal-manifest.json",
+      "size": 1634,
+      "sha256": "d671234dfbb3672bb8f2f34f91736a63ed279972014032801a7de49cd26dc352"
+    },
+    {
+      "name": "assets/expedition-seal-null-earned.svg",
+      "size": 498,
+      "sha256": "648a0aa1abb3963bf911b49c52c09e611a119823b40dc5cf43f175b3aabb6004"
+    },
+    {
+      "name": "assets/expedition-seal-null-locked.svg",
+      "size": 498,
+      "sha256": "db458f454aefd0584f079012bd016aeb7ff5e30d6555d82c9099b0bfc25a79ae"
     },
     {
       "name": "assets/forge-copper.png",
@@ -292,6 +387,21 @@
       "sha256": "2ffcc7bc7df1a389b4e321f280a90ebd3e3a5d0e96dd9ed48a8cc77e6858dd90"
     },
     {
+      "name": "conclave.html",
+      "size": 706,
+      "sha256": "f26e1a1f8a03acaaef055817bfb9f457076c426ce72faa73c65dd9a1ffde8190"
+    },
+    {
+      "name": "custom.html",
+      "size": 659,
+      "sha256": "330271321fa2b321dc51874674d272f7c6711f6a4770df279660c13f872e981a"
+    },
+    {
+      "name": "expeditions.html",
+      "size": 677,
+      "sha256": "a12812ee7e83180185ab5fd9831336afb97a8d99cd09395a9944efe7e0d0e01d"
+    },
+    {
       "name": "index.html",
       "size": 619,
       "sha256": "24b5ef181125eb40e385bc695fb777d8c0273e8a009f92792e8d0c249685d2a2"
@@ -302,6 +412,11 @@
       "sha256": "67a2ffaf8daab642ff21dced7a06240d539aceb56021d8eb73cb4d3e121e4cf5"
     },
     {
+      "name": "siege.html",
+      "size": 693,
+      "sha256": "acbd91c32e6e6a994802a182740a5d5b9fcc4f99c59c4a69b9e0189925d9f46c"
+    },
+    {
       "name": "src/ai.mjs",
       "size": 10381,
       "sha256": "63d31ca8d5ca59b533d5f491dcfddca43f79c2d9b0f8d33437918e88904fcb7b"
@@ -310,6 +425,46 @@
       "name": "src/app.mjs",
       "size": 875,
       "sha256": "00aecbf6548db1360ab764af0bfc119d075746dc12cba982993f501af2a275ca"
+    },
+    {
+      "name": "src/archive-qualified-data.mjs",
+      "size": 114103,
+      "sha256": "2134802e886394c49aa246ec2e96143b0cace9256f559bdbf6265a2db7580c09"
+    },
+    {
+      "name": "src/ascendant-app.mjs",
+      "size": 19910,
+      "sha256": "c19d10a1f66b168c575d44ce515331965e95740852f99306b9e116151401d4e5"
+    },
+    {
+      "name": "src/ascendant-catalog.mjs",
+      "size": 1642,
+      "sha256": "760d9067ce169301701b8e7cd19badc8a73b5a70b70d9fb95c2a23842d0423a3"
+    },
+    {
+      "name": "src/ascendant-crucible-qualified-draft.mjs",
+      "size": 12246,
+      "sha256": "2933bc40fc777f7f74348b3ae76a3b29844b5d2e74bca82d12a502a27c02d0a5"
+    },
+    {
+      "name": "src/ascendant-meridian-qualified-draft.mjs",
+      "size": 12704,
+      "sha256": "ec547475b2149671eaebf5288df365b68724ad63f9e8fd6c8d3c7ca4a796d95b"
+    },
+    {
+      "name": "src/ascendant-series.mjs",
+      "size": 8373,
+      "sha256": "c2693f3d988b923b0af4ce3d64cd697c30e5b6e49169640ee7b94a731f50d556"
+    },
+    {
+      "name": "src/ascendant-store.mjs",
+      "size": 6362,
+      "sha256": "23d34daa9ebfec808a53e345831d735bb9d87f8d62fe0ac34a72d1ad17d697d7"
+    },
+    {
+      "name": "src/ascendant-ui.css",
+      "size": 1531,
+      "sha256": "7743435f31769f5ead80c3e039dcf9f3901f17a23eaa53afc8b237236b579a08"
     },
     {
       "name": "src/audio.mjs",
@@ -327,19 +482,74 @@
       "sha256": "ecb88f986cd547f4aa6470d1148b2ae2c454fe9df8334a33aac537ac8cc6b43d"
     },
     {
+      "name": "src/cloud-advection-expedition.mjs",
+      "size": 6627,
+      "sha256": "62d1b806d225abb2e86f4e8a2182b2233cd744d6bb4924367f43a55c86e1387f"
+    },
+    {
       "name": "src/cloud-advection.mjs",
       "size": 3997,
       "sha256": "77b498b53b801d64c7834be0c1e9663aa0ac189b6b273d574096f121461deb9d"
     },
     {
+      "name": "src/cloud-material-mask.mjs",
+      "size": 4213,
+      "sha256": "f9a774d04d6ba88a919dba4b8b0a109aab915415c5094328f5c63cd4a5a534fd"
+    },
+    {
+      "name": "src/conclave-app.mjs",
+      "size": 22389,
+      "sha256": "938354a72696ea7bc6fe8d512c544036a91738e800a15f97d8a60b48198d01c7"
+    },
+    {
+      "name": "src/conclave-branch-qualified-data.mjs",
+      "size": 59348,
+      "sha256": "14810e2cab76709fb27fc3f36c10fadb509ab0da5740cb1237b5d8c68f5eed9d"
+    },
+    {
+      "name": "src/conclave-catalog.mjs",
+      "size": 1193,
+      "sha256": "899d0e312f9f8faf6cae961c24816b9680210c0b9ae94f221adc3d13bb15e145"
+    },
+    {
+      "name": "src/conclave-series.mjs",
+      "size": 11758,
+      "sha256": "b8591689df78e938b6c112071b61881c6591beb7f32ccda521602b6edf9f50f2"
+    },
+    {
+      "name": "src/conclave-store.mjs",
+      "size": 7175,
+      "sha256": "14dcda031947e4f6ab070a3011c6341fa3a8512e1ee7ac5e6ff284059c3afa07"
+    },
+    {
+      "name": "src/conclave-ui.css",
+      "size": 8175,
+      "sha256": "ebcc257dc92bcf6facc2f0f3a8e075f2714d27a151bd0367b040e2ba9f0ffffb"
+    },
+    {
       "name": "src/controller.mjs",
-      "size": 33116,
-      "sha256": "d3949d6eda2772885b5e76ce1d7df84e9362c461533778979545b36087cc8cc9"
+      "size": 33200,
+      "sha256": "a760b45ae0ab0794ecf0557160ceeca7db3f0298d31d47dd1f0d70062935823e"
     },
     {
       "name": "src/core.mjs",
       "size": 21472,
       "sha256": "91cfcd49a715bbacab30cbad87d26e89369848850cdffcd3770980bf522cabe8"
+    },
+    {
+      "name": "src/custom-chain-app.mjs",
+      "size": 26895,
+      "sha256": "652f6905a36443d9b7dc952529b40c4242dfe8836939b1a3c3b60dbf637d7f42"
+    },
+    {
+      "name": "src/custom-chain-store.mjs",
+      "size": 6367,
+      "sha256": "e8afb7e844912b55ed8b549eff70c28b50f9c9e7f63621ce57c29e4582f28fc5"
+    },
+    {
+      "name": "src/custom-chain.mjs",
+      "size": 5694,
+      "sha256": "16ecefd0c5c5be47d03d75cb817132f9467fc91a4b247a210bc3951e56581063"
     },
     {
       "name": "src/doctrines.mjs",
@@ -350,6 +560,146 @@
       "name": "src/echo-lab.mjs",
       "size": 8363,
       "sha256": "dff3a596190f91f6ed9551f79e33e2a69e1c1ff2fc21840226fbed120359bd0e"
+    },
+    {
+      "name": "src/empyrean-archive-pilot.mjs",
+      "size": 4811,
+      "sha256": "5c40032123fde3e4a798e869c17a06e1e5549576960ee72336f5e9eb4031bc78"
+    },
+    {
+      "name": "src/empyrean-archive-qualified-study.mjs",
+      "size": 666,
+      "sha256": "3202d2732a9cdd392a95e8a6a85e60d6f1aa82ecbbf285410376e66ac3e68fb9"
+    },
+    {
+      "name": "src/expansion-save-codec.mjs",
+      "size": 2997,
+      "sha256": "99bc883f58979275e7e2a4e038cd1b9d8f0f67a3d05718b15f65787bedc0616b"
+    },
+    {
+      "name": "src/expansion-storage-access.mjs",
+      "size": 1491,
+      "sha256": "37f1b8c41dc4c23b2cce389f871e018345f7eb567195282116df2d257a772807"
+    },
+    {
+      "name": "src/expedition-adapter.mjs",
+      "size": 3446,
+      "sha256": "aa0737499d0205b2e30242bff102ac9333363ea52ae5346dbe56c0863481674c"
+    },
+    {
+      "name": "src/expedition-ai.mjs",
+      "size": 11025,
+      "sha256": "e3796a21e70bd9473ca22c3b8e2ad73bc9befe1949578a92c2d75bf7347bd3d0"
+    },
+    {
+      "name": "src/expedition-app-prototype.mjs",
+      "size": 26957,
+      "sha256": "00194a193aa6da644945ff8b714f440899c0dc90733d734a419b44737a8238f1"
+    },
+    {
+      "name": "src/expedition-battle.mjs",
+      "size": 25064,
+      "sha256": "a2563b4975273395a1f548aca3286708ff139c4c710bf282a58667dc748a6cad"
+    },
+    {
+      "name": "src/expedition-catalog.mjs",
+      "size": 6738,
+      "sha256": "5e951e0426195de9490db949032a3eb0bb3dc5ecb836f0610b18acaa88a24b58"
+    },
+    {
+      "name": "src/expedition-dual-ai.mjs",
+      "size": 11140,
+      "sha256": "21fa970242d5c861fccd4a1274f5852857b4f6699c4773f6dc3a0f8c755f6fe1"
+    },
+    {
+      "name": "src/expedition-dual-battle.mjs",
+      "size": 25894,
+      "sha256": "9c4b9ebf19eb798f0959e8c1ffa16cd757c3aa831244292a914644d286d8dfaa"
+    },
+    {
+      "name": "src/expedition-dual-micro-ai.mjs",
+      "size": 11519,
+      "sha256": "282c776be2f2e4fc764a70b1c4a0e32e45fcadd0d173976ebc04d2f366e52a00"
+    },
+    {
+      "name": "src/expedition-dual-micro-battle.mjs",
+      "size": 25899,
+      "sha256": "d7ca6852336f0b276e6b8166164b295575773e5cbcc83fab57526e70dd73cd27"
+    },
+    {
+      "name": "src/expedition-front-studies.mjs",
+      "size": 4012,
+      "sha256": "4c11496cea9517357428f8c1c6e6b89ceec56b6e75dfa4f91cc3b06c64826f47"
+    },
+    {
+      "name": "src/expedition-prototype.mjs",
+      "size": 1861,
+      "sha256": "4f9c20c520edd8205af493c0e339fa073b5fd6ded2b02028b5bf38dc4765983c"
+    },
+    {
+      "name": "src/expedition-series.mjs",
+      "size": 10743,
+      "sha256": "a80195dc9fa6ca2498b0e5197f75031eff2927809e774eaa06c429f37a2ad483"
+    },
+    {
+      "name": "src/expedition-siege-battle.mjs",
+      "size": 25450,
+      "sha256": "6cf02a8936ecf43b29c93803a2ac9a57cb9912e01830193a002a4ace57282664"
+    },
+    {
+      "name": "src/expedition-split-ai.mjs",
+      "size": 11531,
+      "sha256": "4f117a80e3ae4782d2fc9d17a7301f2cde0a1598ebe34d7991a57db4f9da0cd4"
+    },
+    {
+      "name": "src/expedition-split-loadouts.mjs",
+      "size": 2465,
+      "sha256": "06f938bae39d011e9bc815c1b1e743aa8e60a06f1d1d03c124d06649c0923adc"
+    },
+    {
+      "name": "src/expedition-split-reactive-ai.mjs",
+      "size": 3888,
+      "sha256": "b8db3dc8678e55eb74e8f67691febe364c004fba59c183983f0e24cf7e23028f"
+    },
+    {
+      "name": "src/expedition-split-reactive-sequence-battle.mjs",
+      "size": 27701,
+      "sha256": "6b58b2c2e00bf19b7542cdb40764094002f71616cdfd416a61a10c8659183a6b"
+    },
+    {
+      "name": "src/expedition-split-sequence-battle.mjs",
+      "size": 27683,
+      "sha256": "e1d0e20b0181a299b7776bf1f936e3b7f51272669284104ace3e724d7298694f"
+    },
+    {
+      "name": "src/expedition-store.mjs",
+      "size": 9339,
+      "sha256": "d4566a8334b1ec9158579d1f6b1559a3875fcae38855b7d79ab029f358d514de"
+    },
+    {
+      "name": "src/expedition-ui.css",
+      "size": 20171,
+      "sha256": "319fa22ed0efe19e8d8ea39a1d8ed71e9f1fde54c187ff2c8621c34766396797"
+    },
+    {
+      "name": "src/expedition-ui.mjs",
+      "size": 15394,
+      "sha256": "97aed9ec437605962c2bdb758adba29676b7ec034cc08c761b64451092f8f4f2"
+    },
+    {
+      "name": "src/expedition.mjs",
+      "size": 7712,
+      "sha256": "f6c2e8ecf20e0fc18220f2788c179e098c79609105b48ae6a66d14b66cc3cd0d"
+    },
+    {
+      "name": "src/failed-attempt-history.mjs",
+      "size": 800,
+      "sha256": "9e179bce819e7b967ca928fc648290c1136bc5d37dd46dcc455859ea81a212b7"
+    },
+    {
+      "name": "src/foundry-null-qualified-data.mjs",
+      "size": 214539,
+      "sha256": "c5ad49fbf74f4bb60608e5690c21e63c66362dd2456188ef9f49528a8007280d"
     },
     {
       "name": "src/late-campaign.mjs",
@@ -363,8 +713,8 @@
     },
     {
       "name": "src/living-veil.mjs",
-      "size": 10792,
-      "sha256": "fb773bf03c45e6e3794aa8b6a36403e19222ee0109223fabbc49c3e3945746b2"
+      "size": 11452,
+      "sha256": "4607c86e6cee190417f7704214b5bb07674c27c033c6fae98ac4fc464fd11a41"
     },
     {
       "name": "src/maps.mjs",
@@ -377,14 +727,44 @@
       "sha256": "eda1a829281344b09f97ea02376d3390c8820af68a0d89fbb9974406c939c14d"
     },
     {
+      "name": "src/null-meridian-pilot.mjs",
+      "size": 5348,
+      "sha256": "9383ea753cf0c97e5bf6943a5954b1a4ec4850d2532ff3779e0d2b1907bf4c87"
+    },
+    {
+      "name": "src/null-meridian-pressure-study.mjs",
+      "size": 547,
+      "sha256": "88a8ba3655e8ccf0fe7614477d15bb2f460a0439df72e4b065cf1ca72a0485f3"
+    },
+    {
+      "name": "src/null-meridian-qualified-study.mjs",
+      "size": 1154,
+      "sha256": "c535d66a104c5c7a94872cc89779c273c9c17d6db0f07db4e5314a3d9244bf0a"
+    },
+    {
+      "name": "src/opening-trial-app.mjs",
+      "size": 23312,
+      "sha256": "89a7b5fb32135a4916ec300dc1a1f4dee5b77be6b901d34f34378ceeb618891a"
+    },
+    {
+      "name": "src/opening-trial-store-v1.mjs",
+      "size": 6737,
+      "sha256": "8eb17991b75423a207a117f716d484bdee7c034624ff163c1cffb77555cbb5d9"
+    },
+    {
+      "name": "src/opening-trial-store.mjs",
+      "size": 8318,
+      "sha256": "66c315941bc92b3a5db37bd59c7e56312cae01a6a1fe5acf98385c43a512a72f"
+    },
+    {
       "name": "src/order-offer.mjs",
-      "size": 457,
-      "sha256": "ad619dd697799be51f300fcddd6238ddef3a7fd8fb9e8051e8c20336c9acdbbb"
+      "size": 2379,
+      "sha256": "518593a594b4206cff5b336d288868e906156eb769eb41a19b4f73cb4f1b373b"
     },
     {
       "name": "src/persistence-lock.mjs",
-      "size": 691,
-      "sha256": "612f6057a34ed867b5609ef552023250ef7a5347c4bf7542cd61af6f6d4f6439"
+      "size": 1078,
+      "sha256": "c215082365a31b66bf5fc5fe6664e8ed586b0fb289a7d98bab7837739e59ad74"
     },
     {
       "name": "src/progression.css",
@@ -408,13 +788,13 @@
     },
     {
       "name": "src/renderer.css",
-      "size": 4672,
-      "sha256": "959f3f9df74dbfa4816c2a319d1d30751719aeb3165522d87df6fe41b95314dc"
+      "size": 4867,
+      "sha256": "25fdb2088cc8771aaad39a60fec38e12dca9384af79313bd1fd0ba2fef08af72"
     },
     {
       "name": "src/renderer.mjs",
-      "size": 26961,
-      "sha256": "c9fac4d2778b64e08329baa147210e07faa74aafe4da2a78ca2c5f8c66e0848c"
+      "size": 28993,
+      "sha256": "c1e82a25ba7fa5a4f365567448a7130c652677e43be163b7741f57e86c073df0"
     },
     {
       "name": "src/reward-spec.mjs",
@@ -433,13 +813,363 @@
     },
     {
       "name": "src/shell.mjs",
-      "size": 28173,
-      "sha256": "cc52fa508bf052a557236987ab8adf5f2c063b4ac41cd461069b1198a047473f"
+      "size": 28220,
+      "sha256": "53c63553e633342f2b9d16cd806c9f9c841b92d28fe385b34a9902b0b0bc9978"
+    },
+    {
+      "name": "src/siege-app.mjs",
+      "size": 18443,
+      "sha256": "fc3f23e9b0616136831564f7de699cf7ab9c4d7f38adef912a707115f1ddbfc3"
+    },
+    {
+      "name": "src/siege-archive-qualified-data.mjs",
+      "size": 12003,
+      "sha256": "55112160a733099edd09df33864851f1dcc0d2a3ba0004786645ca6f4e1fda57"
+    },
+    {
+      "name": "src/siege-catalog.mjs",
+      "size": 997,
+      "sha256": "0419d3ff0554ccf2e1adf96d17eb7171ba40e2b19264ce31e802610eede72e9c"
+    },
+    {
+      "name": "src/siege-crown-qualified-data.mjs",
+      "size": 12939,
+      "sha256": "dfef2bda93685d20241b2d5e757f4af5cac9b2b587ef0f183c17a21af5d0bbbc"
+    },
+    {
+      "name": "src/siege-null-qualified-data.mjs",
+      "size": 11386,
+      "sha256": "b23d2abc252a84e945611bb78bfdded3b18acea8abfc3cf606c8eee9b8b5c363"
+    },
+    {
+      "name": "src/siege-qualified-pilot-data.mjs",
+      "size": 10215,
+      "sha256": "889bc05dfea9412f82f2d2fd12d5d837188a40c672841207167bf4205bfac8cf"
+    },
+    {
+      "name": "src/siege-series.mjs",
+      "size": 7454,
+      "sha256": "ffa43bc035884d92f15762dd30ca0a67b39184186c02b36eb82a66e46cde8047"
+    },
+    {
+      "name": "src/siege-store.mjs",
+      "size": 6379,
+      "sha256": "92af9702d49f22a43a661b0f784c21aa83c6062c77aaac0406ab3af276c20d45"
+    },
+    {
+      "name": "src/siege-ui.css",
+      "size": 1467,
+      "sha256": "d23c6bb53c02c09b8c85433e4d55b89293c512040bdd21a7f60efe39d3de3537"
+    },
+    {
+      "name": "src/sovereign-qualified-data.mjs",
+      "size": 114383,
+      "sha256": "03491892bcc0d74d771d7fce507070968a73af1b2cf2457961e3573af58bda3c"
+    },
+    {
+      "name": "src/sovereign-throne-qualified-data.mjs",
+      "size": 22961,
+      "sha256": "32c08b618c35dbd8d3f85aa70670fd60db2865bc7971b27018c26f554ae63185"
     },
     {
       "name": "src/storage.mjs",
       "size": 6863,
       "sha256": "9280d1e6e3cf9a213604e6be1a07d5cae0ebcb5b4dfcb1c249fe3d1c3766cadf"
+    },
+    {
+      "name": "src/trial-suite.mjs",
+      "size": 4927,
+      "sha256": "862639b8de1e7d51330f953f9b1877bf2d5161c44cecaae0ea1514fe73898f2a"
+    },
+    {
+      "name": "src/trials/archive-trial-api-r1.mjs",
+      "size": 10053,
+      "sha256": "6297bf6145796f2b7633f73ebb0a225e3321fd2b170cf0414dfdd61a2fdfcb8c"
+    },
+    {
+      "name": "src/trials/archive-trials-pair1-r5.mjs",
+      "size": 3446,
+      "sha256": "a99f8e6b667033e4a62beeae7364b68f791374fc96cc9992e0a6153015b3b243"
+    },
+    {
+      "name": "src/trials/archive-trials-pair2-r1.mjs",
+      "size": 4365,
+      "sha256": "2beb119b3cf228eaed0a15c3e99e83bf9af6608cc617cd78834539953c7c16de"
+    },
+    {
+      "name": "src/trials/archive-trials-pair3-r3.mjs",
+      "size": 4262,
+      "sha256": "2bcb5ffc25981b1fc01a564d24645650c03323c25369160e0176bc0b286f1c1e"
+    },
+    {
+      "name": "src/trials/archive-trials-pair4-r7.mjs",
+      "size": 4391,
+      "sha256": "1efdadb097b79362bba8c608933ed840691f56d5c994fdf65ecbba26926eea89"
+    },
+    {
+      "name": "src/trials/contract-dispatch.mjs",
+      "size": 3746,
+      "sha256": "3f63f1916af5ad4f6923859b81d8be87ba816d8c1cb1ecb5f914df79f55609c5"
+    },
+    {
+      "name": "src/trials/contract-harbor-relief-surrender.mjs",
+      "size": 4118,
+      "sha256": "6afc1f378a0b5145fa8310febb038bc3e0152d791909a6bd7117a32c9e99f06e"
+    },
+    {
+      "name": "src/trials/contract-harbor-relief.mjs",
+      "size": 4082,
+      "sha256": "715835800397fb5221a9a7ec502a480f5be62aa66403c0025964e1bea22f43b2"
+    },
+    {
+      "name": "src/trials/contract-inlet-bonds-browser-r2.mjs",
+      "size": 4936,
+      "sha256": "30626eb2cf7d86841c06138fe554fe9b95bbbab510a96ef7f0eedb8827887ecf"
+    },
+    {
+      "name": "src/trials/contract-inlet-bonds-surrender-r3.mjs",
+      "size": 4972,
+      "sha256": "cc332e530c3078f60b5ad0e694cfca77f1786064ae109596e191d42d40eaefd1"
+    },
+    {
+      "name": "src/trials/contract-recipes-3phase-surrender.mjs",
+      "size": 5229,
+      "sha256": "8062b79dd21c8c20c9c09a2d4a137b04795f0c426f7bfef96754b75c25c0b705"
+    },
+    {
+      "name": "src/trials/contract-recipes-3phase.mjs",
+      "size": 5212,
+      "sha256": "04dff442fa2c105c2987f85829840ac5f08ce0dd664e21c0c037bb73a756fa6e"
+    },
+    {
+      "name": "src/trials/contract-recipes-surrender.mjs",
+      "size": 3739,
+      "sha256": "0c31cf457fb91f3394bf701cf05d9fd5ef68b6230c4e435e9e33f70c297c5e7b"
+    },
+    {
+      "name": "src/trials/contract-recipes.mjs",
+      "size": 3722,
+      "sha256": "ec8e6286c60daf7b88717241a104edecd5d7ffb2904c9ace3e8a71092cf1e2e8"
+    },
+    {
+      "name": "src/trials/contract-scenarios-3phase.mjs",
+      "size": 6169,
+      "sha256": "34f2722ab0b15a8d26234a1039fb2fd172da80a42514a4a8d7300d4075cc797d"
+    },
+    {
+      "name": "src/trials/contract-scenarios.mjs",
+      "size": 4550,
+      "sha256": "b391468fb03c19216a69bde23f82ab59854dcdad3faa929e0bca9a30f0c6684f"
+    },
+    {
+      "name": "src/trials/final-trial-api-r1.mjs",
+      "size": 12086,
+      "sha256": "1b061c4d38c69e3a1f2187db4e30771b4194cb1e2b79df5a28bfefc1e10f59e6"
+    },
+    {
+      "name": "src/trials/final-trials-pair1-r1.mjs",
+      "size": 4292,
+      "sha256": "b2fca561db5756e82e18483d0e6fdfe8f982e8a08c43556fed7dc3b284e1f14a"
+    },
+    {
+      "name": "src/trials/final-trials-pair2-r1.mjs",
+      "size": 4039,
+      "sha256": "e0cb227ed659b8f1db7889bcc43b32083e28fbd3d5b008d8e3f0778f4db0f835"
+    },
+    {
+      "name": "src/trials/final-trials-pair3-r1.mjs",
+      "size": 4779,
+      "sha256": "2bb79ccd1d09f75223ef3d5a62b251574446273df42ef9a57536bb98ee21d550"
+    },
+    {
+      "name": "src/trials/final-trials-pair4-r1.mjs",
+      "size": 6114,
+      "sha256": "82d033689e17190570c3bc10789d495bd654a686c7b3fc4c0f16099e6daf13ad"
+    },
+    {
+      "name": "src/trials/later-trial-api-r1.mjs",
+      "size": 9337,
+      "sha256": "e185c40692573569c8c9567a4404f2516ec0c1cd5be5618842f8fd1d80d0320a"
+    },
+    {
+      "name": "src/trials/later-trials-pair1-r1.mjs",
+      "size": 4198,
+      "sha256": "a21d1dc15dc81bb580e1049fac2e5b06524772a1d60576ec8ea8ffb2110369d8"
+    },
+    {
+      "name": "src/trials/later-trials-pair2-r1.mjs",
+      "size": 4637,
+      "sha256": "ed8eca503176beb6419590fc35f4811106ed22839677632af4f53f4077cc527b"
+    },
+    {
+      "name": "src/trials/later-trials-pair3-r1.mjs",
+      "size": 4029,
+      "sha256": "3fc8e2ddac2b6370fa27daf913dda9682630869ac00374ab35b12843072c1b4d"
+    },
+    {
+      "name": "src/trials/later-trials-pair4-r1.mjs",
+      "size": 4638,
+      "sha256": "3a30f0ea79981b73183f6821e020a4983b5157bff76bff6c12f90dc417b36804"
+    },
+    {
+      "name": "src/trials/next-trial-api-surrender-r2.mjs",
+      "size": 9402,
+      "sha256": "421eaf06d4f35052574399f0e0472a15532ade207ab7a6a8a0903497fdc01277"
+    },
+    {
+      "name": "src/trials/next-trials-authored-r8.mjs",
+      "size": 7415,
+      "sha256": "8c570fcca310dfe6f11977bbce4f67694f079e4ac2072b6d9d20acb110343c96"
+    },
+    {
+      "name": "src/trials/opening-trial-api-surrender-r2.mjs",
+      "size": 6542,
+      "sha256": "b057d80ab0ee31bfe7bd2b7a5e170b8511d8d5ac1fec51897ae7ee8fd0f4af46"
+    },
+    {
+      "name": "src/trials/opening-trial-api.mjs",
+      "size": 6136,
+      "sha256": "fee5cfe64ca54ff0a08e3244fac004b0bd40cf3aaebe1cd3685990507a5bc520"
+    },
+    {
+      "name": "src/trials/opening-trial-direct-surrender.mjs",
+      "size": 5549,
+      "sha256": "b910c7658facc7268362ee7855de6e5f923d4e4cfb6d1c9bb931f79912387e61"
+    },
+    {
+      "name": "src/trials/opening-trial-direct.mjs",
+      "size": 5486,
+      "sha256": "f0723ec6aa5a3c94acf59be1ff29159e6607ac6acf0387c1134d09262e7492bf"
+    },
+    {
+      "name": "src/trials/opening-trial-strict-series-surrender.mjs",
+      "size": 4809,
+      "sha256": "e4c03026460c83f1f42fced91094d8781b9c2f2e82f20e33a358c1e63d409c3c"
+    },
+    {
+      "name": "src/trials/opening-trial-strict-series.mjs",
+      "size": 4788,
+      "sha256": "f0156bd1655097f54e1402a5fdc8180a45f71d68ed709ba80122bf66d71ff507"
+    },
+    {
+      "name": "src/trials/src/doctrines.mjs",
+      "size": 2078,
+      "sha256": "0a3adbd1f3914b6d539ee87974d4b44d6d1b6f2c3d341acd7f0ba2af6ff293e5"
+    },
+    {
+      "name": "src/trials/src/expedition-ai.mjs",
+      "size": 11025,
+      "sha256": "e3796a21e70bd9473ca22c3b8e2ad73bc9befe1949578a92c2d75bf7347bd3d0"
+    },
+    {
+      "name": "src/trials/src/expedition-battle.mjs",
+      "size": 25068,
+      "sha256": "f6b73214074204528d8844fc08a0f3760c20617cda1139ce69be76573ccd29af"
+    },
+    {
+      "name": "src/trials/src/expedition-dual-ai.mjs",
+      "size": 11140,
+      "sha256": "21fa970242d5c861fccd4a1274f5852857b4f6699c4773f6dc3a0f8c755f6fe1"
+    },
+    {
+      "name": "src/trials/src/expedition-dual-battle.mjs",
+      "size": 25898,
+      "sha256": "77b64dd115912d98499ed96e453ebc5fcd37c49a303646aacf5edba70a1a2ff6"
+    },
+    {
+      "name": "src/trials/src/expedition-front-studies.mjs",
+      "size": 4012,
+      "sha256": "4c11496cea9517357428f8c1c6e6b89ceec56b6e75dfa4f91cc3b06c64826f47"
+    },
+    {
+      "name": "src/trials/src/expedition-prototype.mjs",
+      "size": 1861,
+      "sha256": "4f9c20c520edd8205af493c0e339fa073b5fd6ded2b02028b5bf38dc4765983c"
+    },
+    {
+      "name": "src/trials/src/expedition-series-trial-surrender.mjs",
+      "size": 10011,
+      "sha256": "84a2fe95f39fd3417a9c2de5963688e345a2f647c0a6f1d9a5eea7faf3b6bcd5"
+    },
+    {
+      "name": "src/trials/src/expedition-series.mjs",
+      "size": 9980,
+      "sha256": "1131e2002ba049cef6cf03fcb860d4f008231ee3b4dab70a4f4809232069936b"
+    },
+    {
+      "name": "src/trials/src/expedition.mjs",
+      "size": 7669,
+      "sha256": "bd96545748014be67d5443836b4594bdc4b5a8bcf6d0ba61e81b6e8603a855fa"
+    },
+    {
+      "name": "src/trials/src/maps.mjs",
+      "size": 2354,
+      "sha256": "e2e4133ab185e29f28a16c82872a79e41a518e9da0ca2484ac3e9be6b13998c7"
+    },
+    {
+      "name": "src/trials/third-trial-api-r1.mjs",
+      "size": 8428,
+      "sha256": "1de8455d2f3591ad270b59e5f813262ac3ff896d9023f9a6bf5fcf61d84db69d"
+    },
+    {
+      "name": "src/trials/third-trials-authored-r2.mjs",
+      "size": 2911,
+      "sha256": "a73779f3ba9c4be7ad37936eb2d700bab1f62d0f2811f172a556043919832c15"
+    },
+    {
+      "name": "src/trials/third-trials-pair2-r3.mjs",
+      "size": 3226,
+      "sha256": "e4ccbe203c6f0e1effca753ac557da1d23fa562b06a08d9bc559944e468a47e4"
+    },
+    {
+      "name": "src/trials/third-trials-pair3-r4.mjs",
+      "size": 3121,
+      "sha256": "f7e1de3ede1e6f59c1b25011593a0a2dfb1f7b22f603d6b0db02ef90e52aa665"
+    },
+    {
+      "name": "src/trials/third-trials-series-r4.mjs",
+      "size": 5071,
+      "sha256": "07f874dad268f8e70ef8d5575a5b541ff246dcc2ac5201d1b06e15f3ce910493"
+    },
+    {
+      "name": "src/trials/trial-quench-rivets-final-data.mjs",
+      "size": 14898,
+      "sha256": "2c205492d57101c1e271ead45c5e8204ed2099c65700c4c49a7687d8f61daea8"
+    },
+    {
+      "name": "src/trials/trial-refraction-qualified-data.mjs",
+      "size": 7940,
+      "sha256": "6a3a80a211d72e6af238f26f15822cc53d09d6127bd1a67874e3983feee13f63"
+    },
+    {
+      "name": "src/trials/trial-tail-surrender-proof.mjs",
+      "size": 2020,
+      "sha256": "a17324896546952a4eebef139c765c9b79154c328214a73d369a22ce4d7d4aa1"
+    },
+    {
+      "name": "src/trials/trial-timed-dispatch-preset-surrender-proof.mjs",
+      "size": 3360,
+      "sha256": "83466eb609ba471e55b1f91a8c7cb38b15fbf2815a71196d9bbff95e9e215a7d"
+    },
+    {
+      "name": "src/trials/trial-timed-dispatch-proof.mjs",
+      "size": 3241,
+      "sha256": "d81002366563fc58a35226a1734831a421b139419285885a6b09d124d745d7cb"
+    },
+    {
+      "name": "src/trials/trial-timed-dispatch-surrender-proof.mjs",
+      "size": 3272,
+      "sha256": "7c831b0cd20d3ce78c13f6b2018ff6060952ca14a2a214a16d7a54eb352526c6"
+    },
+    {
+      "name": "src/verified-battle-replay.mjs",
+      "size": 2220,
+      "sha256": "70a076304ff9ee2c604df58eb43408fcf0dec61208a126d590e2605e4dd40288"
+    },
+    {
+      "name": "trials.html",
+      "size": 653,
+      "sha256": "53c9496c96c2e53ffda23fb6b8fc40c80614dd1c1c8c41f6aa38de0c2bb1f3ab"
     },
     {
       "name": "vendor/EVENTEMITTER3-LICENSE.md",
@@ -457,6 +1187,6 @@
       "sha256": "6b0258dbe3caae278134e43b08d69820a9723ab1ae82c4ac365d9b839ad3131c"
     }
   ],
-  "sw": "f3a99ab4efb2a11a86b980f2b2e80b6a874cd84f7b77466a277d9f0ce99cf07e",
-  "totalBytes": 5408598
+  "sw": "a44113e7d49a8d9c39785b16acdab4bc9b93036bfbd65d2e204a7237b85bd680",
+  "totalBytes": 7561414
 }
