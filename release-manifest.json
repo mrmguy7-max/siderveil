@@ -1,10 +1,10 @@
 {
-  "version": "6c9f25532c208411",
+  "version": "1c21c7e843b39288",
   "files": [
     {
       "name": "ascendant.html",
-      "size": 705,
-      "sha256": "8daa7e6d55d0487a6778b763efd0d7bbcbd96a9ee08818c91d3346f39a115a96"
+      "size": 826,
+      "sha256": "9ed3d7abc7e23f4ef821fc7e30493beea72c9109b25bb85004857808039664be"
     },
     {
       "name": "assets/art-manifest.json",
@@ -388,43 +388,43 @@
     },
     {
       "name": "chronicle.html",
-      "size": 491,
-      "sha256": "ec8a648cf7e4e980bdac99179cd394152477cf9dd2b7dd5ad7eb0b7ff2e3af0d"
+      "size": 612,
+      "sha256": "00d3e0eb15addc39476719c090d621d74102f545b4796e5857b404a0fb329605"
     },
     {
       "name": "conclave.html",
-      "size": 706,
-      "sha256": "f26e1a1f8a03acaaef055817bfb9f457076c426ce72faa73c65dd9a1ffde8190"
+      "size": 827,
+      "sha256": "5992738801a602c49eb4ec14f4c7e4ee78e827fa7ffff247ab49a6a66c0a899a"
     },
     {
       "name": "custom.html",
-      "size": 659,
-      "sha256": "330271321fa2b321dc51874674d272f7c6711f6a4770df279660c13f872e981a"
+      "size": 780,
+      "sha256": "6aff1a3eec91a6b860450b7b68a4a8a39fb75db4d91c128a670d15de31685f17"
     },
     {
       "name": "expeditions.html",
-      "size": 677,
-      "sha256": "a12812ee7e83180185ab5fd9831336afb97a8d99cd09395a9944efe7e0d0e01d"
+      "size": 798,
+      "sha256": "38ef8a4a582ccdf38a9a12a1379b14f38446582524936610af471c5ab2d78bb2"
     },
     {
       "name": "fracture.html",
-      "size": 713,
-      "sha256": "fd321d0edf46c302d4004b869fd6d86c7410b084fcef346d594ec533edb71d61"
+      "size": 834,
+      "sha256": "3ac5a479cccec9a855381ad09a953f36e1877adc3833e521a884ca77503d53f0"
     },
     {
       "name": "index.html",
-      "size": 619,
-      "sha256": "24b5ef181125eb40e385bc695fb777d8c0273e8a009f92792e8d0c249685d2a2"
+      "size": 740,
+      "sha256": "26d2a4ce3ed9d8d547b0ce3421558691b37f1ac416bfc5fa1cd4c1684cf52f11"
     },
     {
       "name": "manifest.webmanifest",
-      "size": 418,
-      "sha256": "67a2ffaf8daab642ff21dced7a06240d539aceb56021d8eb73cb4d3e121e4cf5"
+      "size": 428,
+      "sha256": "c94cf193420134001b275509e0a850143f5cf149d87e1c5181c9bc64f1b7de1c"
     },
     {
       "name": "siege.html",
-      "size": 693,
-      "sha256": "acbd91c32e6e6a994802a182740a5d5b9fcc4f99c59c4a69b9e0189925d9f46c"
+      "size": 814,
+      "sha256": "9266cf569d09e62079c9e3d4d7cf3a4be9f5ee7cff448d0568b39cf5ee37eda3"
     },
     {
       "name": "src/ai.mjs",
@@ -433,8 +433,8 @@
     },
     {
       "name": "src/app.mjs",
-      "size": 875,
-      "sha256": "00aecbf6548db1360ab764af0bfc119d075746dc12cba982993f501af2a275ca"
+      "size": 998,
+      "sha256": "45de6039576e76b815256d988e346e88a040292f7b567ed659282d7edff2a6b0"
     },
     {
       "name": "src/archive-qualified-data.mjs",
@@ -488,13 +488,13 @@
     },
     {
       "name": "src/chronicle-app.mjs",
-      "size": 7532,
-      "sha256": "86ce2694f5f05bece0bace8212ab372a58f13c6219e143d4d2917381558050cf"
+      "size": 7583,
+      "sha256": "68d8a3f6faecf7b16d29ae10e1680b242f42c933f836197239c52e62d55a799a"
     },
     {
       "name": "src/chronicle-model.mjs",
-      "size": 9535,
-      "sha256": "cec9b9856ecd326c5dd986bef6192f7c99dd974dd2954af9af01c331d5c3ec73"
+      "size": 9859,
+      "sha256": "9f8e8dcfe0f4646e9ab72e73482c42549a892d596232ec2a3cb34fd76b155666"
     },
     {
       "name": "src/chronicle.css",
@@ -553,8 +553,8 @@
     },
     {
       "name": "src/controller.mjs",
-      "size": 35743,
-      "sha256": "0c5b018206269b976dcf7b9da1097e09124a5f04ddea4ea9ae0e52b72dc92c10"
+      "size": 37149,
+      "sha256": "335016e29cdc13e05e69aa0981d774f55c1e64754bdc027756ae1272e21b47af"
     },
     {
       "name": "src/core.mjs",
@@ -738,8 +738,8 @@
     },
     {
       "name": "src/fracture-app.mjs",
-      "size": 55183,
-      "sha256": "b18d69ae0bfcffa2902030cf919feb4e273eb8c5afbfc88f7f2f1c7132d58285"
+      "size": 55555,
+      "sha256": "85192f118e95fac8a91f4575ca58f19005fed93a18371abe8c9c338bd4479a91"
     },
     {
       "name": "src/fracture-ash-maps.mjs",
@@ -810,6 +810,11 @@
       "name": "src/glass-core-v1.mjs",
       "size": 21781,
       "sha256": "7c0a464a8364dd92f057816533d6d672f27ffe7d2efeb32dca87aa61c8355a5a"
+    },
+    {
+      "name": "src/home-cloud.mjs",
+      "size": 5260,
+      "sha256": "98e8ea0ba752fc164f662c9c93c98626cfac0b0bbb5c09a2235b3c0900f10993"
     },
     {
       "name": "src/late-campaign.mjs",
@@ -893,8 +898,8 @@
     },
     {
       "name": "src/progression.css",
-      "size": 6077,
-      "sha256": "1a3e09190a3baea68696abaf8cdca614df2f25730da3a5b7cde52de75061021d"
+      "size": 7649,
+      "sha256": "55daae986fc81660088e34d2f0e3a98ad8cd9be6b564e26ace525d6f5485518f"
     },
     {
       "name": "src/progression.mjs",
@@ -903,8 +908,8 @@
     },
     {
       "name": "src/pwa.mjs",
-      "size": 2486,
-      "sha256": "efee6be16644601b094a5b56254c01df6d636d9abf61578d6b71ac5df100752e"
+      "size": 4150,
+      "sha256": "1e2e3e51ec2a3c84268a1e68f28f9d3815d5b1e97d7a79b900b4b6bf746ec2ab"
     },
     {
       "name": "src/render-layout.mjs",
@@ -932,14 +937,19 @@
       "sha256": "9fefc2b5046a11d2422df8a7f6856fa5f1789469244df0d4289bd6ae1e8a6640"
     },
     {
+      "name": "src/shell-history.mjs",
+      "size": 4462,
+      "sha256": "dfd306c43636e4171c53d58f9c5fc22c4464d1c582b6b157d82b961a7b26b7ee"
+    },
+    {
       "name": "src/shell.css",
-      "size": 22844,
-      "sha256": "338bf2e34a8da819db866fc08b02caa23ccdaed4eb85c3d306232cd921720aa1"
+      "size": 29659,
+      "sha256": "2f924a2cfe752bc9bfca3dab75db16b6ac07fdbb5d9966ccd24eb2c3bc2899c5"
     },
     {
       "name": "src/shell.mjs",
-      "size": 31567,
-      "sha256": "8f49d6d011364b299074eb9929cd0c4a8b246ba1706b3e0f6d79054d047cfa85"
+      "size": 36385,
+      "sha256": "fc145634478e469faa08a95cab08b4e869e5dc471f896377fbc872e82fd310d4"
     },
     {
       "name": "src/siege-app.mjs",
@@ -1292,14 +1302,34 @@
       "sha256": "7c831b0cd20d3ce78c13f6b2018ff6060952ca14a2a214a16d7a54eb352526c6"
     },
     {
+      "name": "src/tutorial-app.mjs",
+      "size": 10995,
+      "sha256": "d0efc2357680aa5ddbda6e535491b41504af3cb1f1611eb16b9fa6d740382c40"
+    },
+    {
+      "name": "src/tutorial-scenario.mjs",
+      "size": 1350,
+      "sha256": "e8414d0e894c396a2cd8d2e0b3dbeca04fa2702f9c99f4a9ecb38604546f8829"
+    },
+    {
+      "name": "src/tutorial.css",
+      "size": 7837,
+      "sha256": "40b2afe0c1a77628f05ca380f33cd7b0cd25336b2c0db9d4a3c7d7ec9252d7a3"
+    },
+    {
       "name": "src/verified-battle-replay.mjs",
       "size": 2220,
       "sha256": "70a076304ff9ee2c604df58eb43408fcf0dec61208a126d590e2605e4dd40288"
     },
     {
       "name": "trials.html",
-      "size": 653,
-      "sha256": "53c9496c96c2e53ffda23fb6b8fc40c80614dd1c1c8c41f6aa38de0c2bb1f3ab"
+      "size": 774,
+      "sha256": "935e7968a45479c31c5a17ce8b11667f9870318add3f51d62d554d4831f1ab79"
+    },
+    {
+      "name": "tutorial.html",
+      "size": 2624,
+      "sha256": "3cc1096c247b3476167cc78cc96948bd0f739fe07ecf111dea0e25aed2e88323"
     },
     {
       "name": "vendor/EVENTEMITTER3-LICENSE.md",
@@ -1317,6 +1347,6 @@
       "sha256": "6b0258dbe3caae278134e43b08d69820a9723ab1ae82c4ac365d9b839ad3131c"
     }
   ],
-  "sw": "7ff1d241a02011077ab96ef61f1d913ba20faba94a58b93412cd666c11710c41",
-  "totalBytes": 7876219
+  "sw": "16a9358ada9256a416b9899d49dd15abef28443c5cd7df0807e2509560d5b958",
+  "totalBytes": 7926991
 }

@@ -37,3 +37,5 @@ test('actual source hygiene and immutable export reject same synthetic controls'
  }finally{await rm(d,{recursive:true,force:true})}
 });
 test('only enumerated archived Trial runtime module paths are allowed',()=>{assert(isPublicSourcePath('src/trials/opening-trial-api-surrender-r2.mjs'));assert(isPublicSourcePath('src/trials/src/expedition-series-trial-surrender.mjs'));assert(!isPublicSourcePath('src/trials/unreviewed.mjs'));assert(!isPublicSourcePath('src/trials/src/unreviewed.mjs'));});
+
+test('runtime UTF-8 text integrity rejects Windows code-page corruption without rejecting real glyphs',()=>{for(const v of ['\u00E2\u20AC\u201D','\u00E2\u02DC\u2026','\u00C2\u00B7','\u00C3\u2014','\uFFFD'])assert.throws(()=>inspectPublicText('src/shell.mjs',v),/Mojibake/);inspectPublicText('src/shell.mjs','\u2014 \u2605 \u00B7 \u00D7');});

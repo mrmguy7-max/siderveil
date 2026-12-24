@@ -19,7 +19,7 @@ try{
   const send=get('Send');if(!await send.isVisible()||!await send.isEnabled())return false;
   await send.click({timeout:10000});await frame();return true;
  }
- await p.goto(url);await click('Settings');await click('Reduced motion');await click('Back');await click('New campaign');await click('Learning');assert.match(await p.locator('.sv-reward-plan').innerText(),/Preserve 35%/);await click('Begin operation');await get('Pause').waitFor();await frame();await n('a').waitFor();
+ await p.goto(url);await click('Veil Chronicle');await p.getByRole('heading',{name:'Veil Chronicle',exact:true}).waitFor();assert.equal(await get('Learning').getAttribute('aria-pressed'),'true');assert.match(await p.locator('.next').innerText(),/First Light/);assert.match(await p.locator('.next a').getAttribute('href'),/tier=learning/);await get('Standard').click();assert.equal(await get('Standard').getAttribute('aria-pressed'),'true');assert.match(await p.locator('.next a').getAttribute('href'),/tier=standard/);await p.getByRole('link',{name:'Home',exact:true}).click();await click('Settings');await click('Reduced motion');await click('Back');await click('New campaign');await click('Learning');assert.match(await p.locator('.sv-reward-plan').innerText(),/Preserve 35%/);await click('Begin operation');await get('Pause').waitFor();await frame();await n('a').waitFor();
  assert(await order('a','b'));
  const initial=await active();assert(initial.commands.some(x=>x.origin==='player'&&x.source==='a'&&x.target==='b'&&x.pct===100&&x.tick===0));
  await advance(56);
@@ -39,7 +39,7 @@ try{
  assert(paid>=3,'must execute actual paid reinforcements');
  await get('Next operation').waitFor({timeout:5000});const r=await ranked();assert(r.stars.tutorial.learning>=1);assert.equal(r.stars.tutorial.standard,undefined);assert.equal(r.active,null);assert(r.records.tutorial.learning.bestTicks>0);assert.equal(r.records.tutorial.learning.wins,1);assert.match(await p.locator('main').innerText(),/Forces deployed/);assert.equal(await p.locator('.sv-reward-met').count(),r.stars.tutorial.learning);assert.match(await p.locator('.sv-reward-results').innerText(),/First Light Relay/);const evidence=resolve(process.env.SIDERVEIL_EVIDENCE||join(root,'evidence/release-'+engine,'chronicle'));await mkdir(evidence,{recursive:true});await p.screenshot({path:join(evidence,'final-actual-victory.png')});console.log('Real hold victory; Learning-only '+r.stars.tutorial.learning+' stars; '+Math.round((Date.now()-started)/1000)+' wall seconds after opening moves.');
  const before=await p.evaluate(()=>localStorage.getItem('siderveil.v1.ranked'));const results=[];
- await p.goto(url);await p.getByRole('button',{name:'Veil Chronicle',exact:true}).click();await p.getByRole('button',{name:'Learning',exact:true}).click();
+ await p.goto(url);await p.getByRole('button',{name:'Veil Chronicle',exact:true}).click();await p.getByRole('heading',{name:'Veil Chronicle',exact:true}).waitFor();assert.equal(await get('Learning').getAttribute('aria-pressed'),'true');
  for(const [w,h] of [[390,844],[320,568],[568,320],[1440,900]]){
    await p.setViewportSize({width:w,height:h});const campaign=p.locator('[data-chronicle-group=campaign]');assert.match(await campaign.innerText(),/1 \/ 24/);assert.match(await campaign.innerText(),/Twin Halos/);
    await campaign.getByRole('button',{name:'View records'}).click();assert.match(await campaign.locator('.records').innerText(),/First Light/);assert.match(await campaign.locator('.records').innerText(),/★/);

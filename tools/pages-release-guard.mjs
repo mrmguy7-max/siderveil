@@ -56,7 +56,12 @@ export const nativeReleasePlan=Object.freeze([
   {"shard":"a","name":"Actual Chronicle all progression tiers and offline navigation","script":"tests/release-chronicle-tier-browser.mjs"},
   {"shard":"c","name":"Actual compact Fracture review alignment and focus custody","script":"tests/release-fracture-review-scroll-browser.mjs"},
   {"shard":"b","name":"Actual Expedition briefing entry and return scroll custody","script":"tests/release-expedition-brief-scroll-browser.mjs"},
-  {"shard":"a","name":"Actual First Light Learning reserve and legacy replay custody","script":"tests/release-first-light-learning-browser.mjs"}
+  {"shard":"a","name":"Actual First Light Learning reserve and legacy replay custody","script":"tests/release-first-light-learning-browser.mjs"},
+  {"shard":"a","name":"Actual standalone installation controls and app identity","script":"tests/release-install-ui-browser.mjs"},
+  {"shard":"a","name":"Actual living home artwork, centered fresh and returning controls","script":"tests/release-home-living-browser.mjs"},
+  {"shard":"b","name":"Actual first-use campaign quick guide, launch and paid resume","script":"tests/release-first-use-campaign-browser.mjs"},
+  {"shard":"c","name":"Actual ordinary browser Back, active custody and Accord home route","script":"tests/release-shell-history-browser.mjs"},
+  {"shard":"b","name":"Actual optional interactive tutorial paid capture and reinforcement","script":"tests/release-tutorial-browser.mjs"}
 ].map(Object.freeze));
 export const nativeEngines=Object.freeze(['chromium','webkit']);
 export const nativeShards=Object.freeze(['a','b','c']);

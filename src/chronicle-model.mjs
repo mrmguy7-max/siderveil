@@ -38,6 +38,11 @@ export function readChronicle(store){
  let echo={ok:true,available:false,count:0};try{const archive=readEchoArchive(ro),record=readRecording(ro);echo={ok:true,available:!!record,count:archive.items.length,title:record?authoredMaps[record.mapId]?.title??'Saved battle':null}}catch{echo={ok:false,available:false,count:null}}
  return {settings:legacy.load('settings')??defaults(),base:{ok:baseOK,value:baseOK?base:null},exp:e,trial:t,conclave:c,siege:s,ascendant:a,fracture,echo};
 }
+export function initialChronicleTier(data){
+ const base=data?.base; if(!base?.ok)return "learning";
+ const record=base.value; if(known.includes(record?.active?.difficulty))return record.active.difficulty;
+ return [...known].reverse().find(tier=>Object.values(record?.stars??{}).some(row=>(row?.[tier]??0)>0))??"learning";
+}
 function rowStatus(rows,tier,kind){const r=rows?.[tier];const clear=kind==='stars'?(Number.isInteger(r)&&r>0):kind==='act'?!!r?.main:!!(r?.wins>=1);const mastery=kind==='stars'?(r===3):kind==='signature'?(r?.signatureWins>=1):kind==='act'?!!r?.alternate:clear;return {clear,mastery,stars:kind==='stars'?(r||0):null};}
 function group(id,title,tag,link,source,rows,kind,eligibility,tier,desc){
  const eligible=!!source.ok;const records=eligible?rows.map(r=>{const status=rowStatus(r.source,tier,kind);return {...r,...status,unlocked:status.clear||r.unlocked};}):[];

@@ -231,6 +231,21 @@ jobs:
       - name: Actual First Light Learning reserve and legacy replay custody
         if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'a' }}
         run: node tests/release-first-light-learning-browser.mjs ${{ matrix.engine }}
+      - name: Actual standalone installation controls and app identity
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'a' }}
+        run: node tests/release-install-ui-browser.mjs ${{ matrix.engine }}
+      - name: Actual living home artwork, centered fresh and returning controls
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'a' }}
+        run: node tests/release-home-living-browser.mjs ${{ matrix.engine }}
+      - name: Actual first-use campaign quick guide, launch and paid resume
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'b' }}
+        run: node tests/release-first-use-campaign-browser.mjs ${{ matrix.engine }}
+      - name: Actual ordinary browser Back, active custody and Accord home route
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'c' }}
+        run: node tests/release-shell-history-browser.mjs ${{ matrix.engine }}
+      - name: Actual optional interactive tutorial paid capture and reinforcement
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'b' }}
+        run: node tests/release-tutorial-browser.mjs ${{ matrix.engine }}
       - name: Preserve compact private native test evidence
         if: ${{ always() }}
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02

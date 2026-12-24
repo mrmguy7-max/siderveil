@@ -20,7 +20,7 @@ async function update(page){await page.evaluate(async()=>{const r=await navigato
 async function reopen(page,c,base,url,v){await page.close();page=await c.newPage();await page.goto(base+'/unscoped');await poll(page,async ({url,v})=>{const r=await navigator.serviceWorker.getRegistration(url);return r?.active?.state==='activated'&&!r.waiting&&!r.installing&&(await caches.keys()).some(k=>k.endsWith(v))},{url,v},'activation after close');await page.goto(url);await home(page);await active(page,v);return page}
 try{
  const d=join(tmp,'update');await mkdir(d);
- for(const f of ['index.html','expeditions.html','trials.html','custom.html','conclave.html','siege.html','ascendant.html','fracture.html','chronicle.html','manifest.webmanifest','src','assets','vendor','tools'])await cp(join(root,f),join(d,f),{recursive:true});
+ for(const f of ['index.html','expeditions.html','trials.html','custom.html','conclave.html','siege.html','ascendant.html','fracture.html','chronicle.html','tutorial.html','manifest.webmanifest','src','assets','vendor','tools'])await cp(join(root,f),join(d,f),{recursive:true});
  const ip=join(d,'index.html');await writeFile(ip,(await readFile(ip,'utf8'))+'\n<!-- isolated update fixture -->\n');
  const b=spawnSync(process.execPath,['tools/build.mjs'],{cwd:d,encoding:'utf8'});assert.equal(b.status,0,b.stderr);
  versions.push(join(d,'dist'));manifests.push(JSON.parse(await readFile(join(d,'release-manifest.json'),'utf8')));

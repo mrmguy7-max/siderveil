@@ -199,3 +199,85 @@ html,body,#app{margin:0;min-height:100%;height:100%;background:#0b111c}
 @media(max-width:350px) and (orientation:portrait){.sv-match[data-timed=yes]{grid-template-rows:115px minmax(0,1fr) 200px;}}
 
 .sv-eliminated{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 8px;color:var(--ink)}.sv-eliminated p{margin:0;flex:1;min-width:110px;font-size:.87rem}.sv-eliminated button{min-width:88px;min-height:44px}
+
+.sv-install{width:min(100%,38rem);margin:12px auto 0;text-align:center}.sv-install button{width:100%;min-height:44px;border-color:#9cc7c6;color:#e3f9ff}.sv-install p{margin:8px 0 0;text-align:left;color:var(--muted);font-size:.9rem;line-height:1.45;overflow-wrap:anywhere}
+
+/* Home composition: symmetric centered controls and original cosmic cloud canvas. */
+.sv-shell[data-screen=home]{position:relative;isolation:isolate;background: #0b0d20 url('../assets/void-landscape.webp') center/cover no-repeat}
+.sv-shell .sv-home-cloud{display:none;position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.sv-shell[data-screen=home] .sv-home-cloud{display:block;visibility:hidden}.sv-shell[data-screen=home] .sv-home-cloud[data-ready=true]{visibility:visible}
+.sv-shell[data-screen=home]::before{content:'';position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 50% 44%,#080d1c60,transparent 65%),linear-gradient(180deg,#090b1a10,#090b1a30 75%,#090b1a48)}
+.sv-shell[data-screen=home][data-contrast=high]::before{background:#050a1398}
+.sv-shell[data-screen=home] .sv-menu{position:relative;min-height:100dvh;justify-content:center}
+.sv-shell[data-screen=home] .sv-flow{width:min(100%,30rem);grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.sv-shell[data-screen=home] .sv-flow>button:last-child:nth-child(even){grid-column:1/-1}
+.sv-shell[data-screen=home] .sv-install{width:min(100%,30rem);margin:9px auto 0}
+@media(max-width:600px) and (orientation:portrait){
+ .sv-shell[data-screen=home]{background:#0b0d20 url('../assets/void-portrait.webp') center/cover no-repeat}
+ .sv-shell[data-screen=home] .sv-menu{padding:clamp(16px,3vh,25px) clamp(15px,5vw,28px)}
+ .sv-shell[data-screen=home] .sv-home-mark{width:clamp(116px,34vw,176px);height:clamp(116px,34vw,176px);margin-bottom:6px}
+ .sv-shell[data-screen=home] .sv-kicker{margin-bottom:8px}
+ .sv-shell[data-screen=home] .sv-intro{margin:10px 0 14px}
+ .sv-shell[data-screen=home] .sv-flow{gap:6px}
+ .sv-shell[data-screen=home] .sv-flow .sv-primary{min-height:44px}
+ .sv-shell[data-screen=home] .sv-fixture{margin-top:8px}
+}
+@media(max-height:600px) and (orientation:portrait){
+ .sv-shell[data-screen=home] .sv-menu{justify-content:flex-start;padding-block:13px}
+ .sv-shell[data-screen=home] .sv-home-mark{width:72px;height:72px;margin-bottom:3px}
+ .sv-shell[data-screen=home] .sv-kicker{margin-bottom:6px}
+ .sv-shell[data-screen=home] .sv-intro{margin:8px 0 10px}
+}
+
+@media(max-height:450px) and (orientation:landscape){
+ .sv-shell[data-screen=home] .sv-menu{justify-content:flex-start;padding:10px 16px}
+ .sv-shell[data-screen=home] .sv-home-mark{width:55px;height:55px;margin-bottom:2px}
+ .sv-shell[data-screen=home] .sv-kicker{margin-bottom:5px}
+ .sv-shell[data-screen=home] h1{font-size:clamp(2rem,6vw,3.2rem)}
+ .sv-shell[data-screen=home] .sv-intro{margin:5px 0 9px;max-width:none}
+ .sv-shell[data-screen=home] .sv-flow{width:min(100%,48rem);grid-template-columns:repeat(10,minmax(0,1fr));gap:6px;align-items:stretch}
+ .sv-shell[data-screen=home] .sv-flow>button,.sv-shell[data-screen=home] .sv-flow>button:last-child:nth-child(even){grid-column:span 2;min-width:0;padding-inline:4px}
+ .sv-shell[data-screen=home] .sv-flow>button.sv-primary{grid-column:span 2;min-height:44px}
+ .sv-shell[data-screen=home] .sv-flow:has(>button:last-child:nth-child(8))>button:nth-child(6){grid-column:3/span 2}
+ .sv-shell[data-screen=home] .sv-flow:has(>button:last-child:nth-child(9))>button:nth-child(6){grid-column:2/span 2}
+ .sv-shell[data-screen=home] .sv-fixture{margin-top:7px}
+}
+
+.sv-install-dialog{box-sizing:border-box;max-height:calc(100dvh - 24px);overflow:auto;overscroll-behavior:contain;width:min(92vw,420px)}.sv-install-dialog h2{margin:0 0 8px}.sv-install-dialog p{line-height:1.45;margin:8px 0}.sv-install-dialog button{width:100%;min-height:44px;margin-top:8px}
+
+@media(max-height:350px) and (orientation:landscape){.sv-shell[data-screen=home] .sv-menu{padding-block:8px}.sv-shell[data-screen=home] .sv-home-mark{width:44px;height:44px}.sv-shell[data-screen=home] .sv-intro{margin:4px 0 6px}.sv-shell[data-screen=home] .sv-install{margin-top:6px}}
+
+/* Keep the installer visible at ordinary short desktop window heights, not just full screen. */
+@media(min-width:601px) and (min-height:451px) and (max-height:820px) and (orientation:landscape){
+ .sv-shell[data-screen=home] .sv-menu{padding-block:clamp(10px,2.3vh,18px)}
+ .sv-shell[data-screen=home] .sv-home-mark{width:clamp(85px,18vh,145px);height:clamp(85px,18vh,145px);margin-bottom:5px}
+ .sv-shell[data-screen=home] h1{font-size:clamp(2.5rem,8.4vh,4.5rem)}
+ .sv-shell[data-screen=home] .sv-kicker{margin-bottom:7px}
+ .sv-shell[data-screen=home] .sv-intro{margin:9px 0 12px}
+ .sv-shell[data-screen=home] .sv-flow{gap:6px}
+ .sv-shell[data-screen=home] .sv-flow .sv-primary{min-height:44px}
+ .sv-shell[data-screen=home] .sv-fixture{margin-top:8px}
+}
+@media(max-height:520px) and (orientation:portrait){
+ .sv-shell[data-screen=home] .sv-menu{padding-block:8px}
+ .sv-shell[data-screen=home] .sv-home-mark{width:50px;height:50px;margin-bottom:1px}
+ .sv-shell[data-screen=home] .sv-kicker{margin-bottom:4px}
+ .sv-shell[data-screen=home] h1{font-size:clamp(1.9rem,9vw,2.25rem)}
+ .sv-shell[data-screen=home] .sv-intro{font-size:.9rem;line-height:1.3;margin:5px 0 7px}
+ .sv-shell[data-screen=home] .sv-flow{gap:4px}
+ .sv-shell[data-screen=home] .sv-install{margin-top:6px}
+}
+.sv-campaign-ready{scroll-margin-top:76px}
+
+/* Returning browser users on compact screens should also see the installer without scrolling. */
+@media(min-width:601px) and (min-height:451px) and (max-height:820px) and (orientation:landscape),(max-height:520px) and (orientation:portrait){
+ .sv-shell[data-screen=home] .sv-flow:has(>button:last-child:nth-child(10))>button.sv-primary,.sv-shell[data-screen=home] .sv-flow:has(>button:last-child:nth-child(10))>button:last-child{grid-column:auto}
+}
+
+@media(min-width:601px) and (min-height:451px) and (max-height:560px) and (orientation:landscape){
+ .sv-shell[data-screen=home] .sv-menu{padding-block:10px}
+ .sv-shell[data-screen=home] .sv-home-mark{width:70px;height:70px}
+ .sv-shell[data-screen=home] .sv-flow{width:min(100%,48rem);grid-template-columns:repeat(10,minmax(0,1fr));align-items:stretch}
+ .sv-shell[data-screen=home] .sv-flow>button,.sv-shell[data-screen=home] .sv-flow>button.sv-primary,.sv-shell[data-screen=home] .sv-flow>button:last-child:nth-child(even),.sv-shell[data-screen=home] .sv-flow:has(>button:last-child:nth-child(10))>button.sv-primary,.sv-shell[data-screen=home] .sv-flow:has(>button:last-child:nth-child(10))>button:last-child{grid-column:span 2;min-width:0;padding-inline:4px}
+ .sv-shell[data-screen=home] .sv-flow:has(>button:last-child:nth-child(9))>button:nth-child(6){grid-column:2/span 2}
+}

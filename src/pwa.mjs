@@ -50,3 +50,24 @@ export function installOffline(onStatus=()=>{}){
  })().finally(()=>{pending=null});
  return pending;
 }
+
+// Browser-consented standalone installation is separate from offline caching.
+export function createAppInstaller(win,onChange=()=>{}){
+ const display=win.matchMedia('(display-mode: standalone)');
+ let prompt=null,installed=display.matches||win.navigator.standalone===true,busy=false,help=false,message='';
+ const state=()=>({installed,busy,help,ready:!!prompt,message});
+ const notify=()=>onChange(state());
+ const available=e=>{e.preventDefault();if(installed)return;prompt=e;if(!help)message='';notify()};
+ const complete=()=>{installed=true;prompt=null;busy=false;help=false;message='';notify()};
+ const displayChanged=()=>{if(display.matches)complete()};
+ win.addEventListener('beforeinstallprompt',available);win.addEventListener('appinstalled',complete);display.addEventListener('change',displayChanged);
+ async function request(){
+  if(installed||busy)return;
+  if(!prompt){help=!help;notify();return;}
+  const captured=prompt;prompt=null;busy=true;message='';notify();
+  try{await captured.prompt();const choice=await captured.userChoice;if(!installed){message=choice?.outcome==='accepted'?'Installation requested. Follow the browser confirmation.':'Installation canceled. You can try again from Chrome’s menu.';help=choice?.outcome!=='accepted';}}
+  catch{if(!installed){message='The browser could not open the installer. Try the instructions below.';help=true;}}
+  finally{busy=false;notify();}
+ }
+ return {state,request,closeHelp(){if(help){help=false;message='';notify();}},destroy(){win.removeEventListener('beforeinstallprompt',available);win.removeEventListener('appinstalled',complete);display.removeEventListener('change',displayChanged)}};
+}
