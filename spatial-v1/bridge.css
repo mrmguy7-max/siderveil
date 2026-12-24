@@ -1,0 +1,10 @@
+/* Isolated preview navigation only. Legacy Home/PWA controls not changed. */
+#return-siderveil{display:flex;align-items:center;justify-content:center;min-height:44px;box-sizing:border-box;margin:8px 0 0;padding:7px 10px;border:1px solid #48677a;border-radius:10px;background:#142537;color:#f4f6ff;font-weight:700;text-decoration:none;text-align:center}
+#private-offline-status{font-size:.78rem;line-height:1.25;color:#a9d9d5;margin:4px 0;text-align:center}
+
+/* Primary-only app controls, same title symmetry and no redundant old Home link. */
+html[data-spatial-primary=yes] #return-siderveil{display:none!important}.spatial-primary-secondary{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;width:min(300px,100%);margin:0 auto}.spatial-primary-secondary button{min-height:44px;padding:6px;font-size:12px;background:#0b2033dc;border-color:#7297a8;color:#e3edf0}.spatial-primary-secondary button:disabled{opacity:.7}#spatial-primary-archive{display:block;margin:8px auto 0}@media(max-height:400px) and (min-width:500px){.spatial-primary-secondary{width:min(460px,100%)}}
+
+.practice-secondary:has(#spatial-primary-archive):has(#home-appearance){grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-height:400px) and (min-width:500px){.practice-secondary:has(#spatial-primary-archive):has(#home-appearance){grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+.practice-secondary:has(#home-afterimage){grid-template-columns:repeat(3,minmax(0,1fr))}@media(max-height:400px) and (min-width:500px){.practice-secondary:has(#home-afterimage){grid-template-columns:repeat(5,minmax(0,1fr))}}

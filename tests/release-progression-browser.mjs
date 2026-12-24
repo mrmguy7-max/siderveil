@@ -1,3 +1,4 @@
+import {gotoLegacyArchive} from './release-legacy-entry.mjs';
 import {createRequire} from 'node:module';import {resolve,join} from 'node:path';import {pathToFileURL} from 'node:url';import {spawn} from 'node:child_process';import assert from 'node:assert/strict';
 const root=resolve(process.env.SIDERVEIL_RELEASE_ROOT||'.');const {campaignPath,authoredMaps,SECTOR_NAMES,objectiveText}=await import(pathToFileURL(join(root,'src/progression.mjs')));
 const engine=process.argv[2]||'chromium';assert(['chromium','webkit'].includes(engine));const pw=createRequire(process.env.SIDERVEIL_PLAYWRIGHT_PACKAGE||join(root,'package.json'))('playwright');
@@ -8,7 +9,7 @@ try{
  for(const vp of [{width:1366,height:768,dpr:1,touch:false,rows:campaignPath},{width:390,height:844,dpr:3,touch:true,rows:[campaignPath[0],campaignPath.find(x=>x.mapId==='three-seals'),campaignPath.at(-1)]},{width:844,height:390,dpr:2,touch:true,rows:[campaignPath.find(x=>x.mapId==='three-seals'),campaignPath.at(-1)]}]){
   const c=await browser.newContext({viewport:{width:vp.width,height:vp.height},deviceScaleFactor:vp.dpr,hasTouch:vp.touch,isMobile:vp.touch}),p=await c.newPage(),errors=[];p.on('pageerror',e=>errors.push(String(e)));
   const btn=name=>p.getByRole('button',{name,exact:true}),click=async name=>vp.touch?btn(name).tap():btn(name).click();
-  await p.goto(url);await click('New campaign');
+  await gotoLegacyArchive(p,url);await click('New campaign');
   await click('Expert');assert.equal(await btn(authoredMaps[campaignPath[1].mapId].title).isDisabled(),true);
   await click('Doctrine Studio');await click('Long Thread');assert(await btn('Equip Long Thread').isDisabled());await click('Back to setup');await click('Back');
   await click('Field guide');assert.match(await p.locator('main').innerText(),/units\/sec/);await click('Back');

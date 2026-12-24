@@ -1,3 +1,6 @@
+import {makeAudio} from './audio.mjs';
+import {storage as audioStorage,defaults as audioDefaults} from './storage.mjs';
+const chronicleAudio=makeAudio();chronicleAudio.set(audioStorage(localStorage,{canWrite:()=>false}).load('settings')??audioDefaults());
 import {readChronicle,chronicleView,initialChronicleTier} from './chronicle-model.mjs';
 import {installOffline} from './pwa.mjs';
 const root=document.querySelector('#chronicle');let tier=null,offline='',openGroup=null,reader=null;
