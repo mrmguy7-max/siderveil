@@ -36,13 +36,15 @@ jobs:
       - name: Disposable release mutation detection
         run: node --test tests/release-mutations.mjs
   native-browser:
+    name: native-browser (${{ matrix.engine }}, ${{ matrix.shard }})
     needs: package-model
     strategy:
       fail-fast: false
       matrix:
         engine: [chromium, webkit]
+        shard: [a, b, c]
     runs-on: ubuntu-24.04
-    timeout-minutes: 50
+    timeout-minutes: 60
     env:
       SIDERVEIL_REQUIRE_INTEGRITY: '1'
     steps:
@@ -66,124 +68,124 @@ jobs:
           node tools/release-check.mjs .
           git diff --exit-code -- release-manifest.json
       - name: Actual browser release interaction, offline cache and update
-        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'c' }}
         env:
           SIDERVEIL_REQUIRE_SCOPE: '1'
           SIDERVEIL_REQUIRE_INTEGRITY: '1'
         run: node tests/release-browser.mjs ${{ matrix.engine }}
       - name: Actual PWA failure, MIME, Vary, nested scope and rollback
-        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'a' }}
         run: node tests/release-pwa-review.mjs ${{ matrix.engine }}
       - name: Actual final campaign victory, ranked and Skirmish flow
-        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'c' }}
         run: node tests/release-victory.mjs ${{ matrix.engine }}
       - name: Open every authored map and verify actual practice/ranked isolation
-        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'c' }}
         run: node tests/release-progression-browser.mjs ${{ matrix.engine }}
       - name: Real timed route, Vault and doctrine selection
-        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'b' }}
         run: node tests/release-timed-vault-browser.mjs ${{ matrix.engine }}
       - name: Actual atmospheric motion, reduced motion and fallback
-        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'c' }}
         run: node tests/release-atmosphere-browser.mjs ${{ matrix.engine }}
       - name: Actual narrow layouts
-        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'a' }}
         run: node tests/release-residual-layout-browser.mjs ${{ matrix.engine }}
       - name: Actual paid Veilstorm timed controls
-        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'b' }}
         run: node tests/release-residual-timed-browser.mjs ${{ matrix.engine }}
       - name: Actual paid Tides timed controls
-        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'a' }}
         run: node tests/release-residual-tides-browser.mjs ${{ matrix.engine }}
       - name: Actual late Crown controls
-        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'c' }}
         run: node tests/release-residual-crown-browser.mjs ${{ matrix.engine }}
       - name: Actual captured-source recovery and rival hold timer
-        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'b' }}
         run: node tests/release-selection-recovery.mjs ${{ matrix.engine }}
       - name: Actual live dispatch estimate, drag and click transaction
-        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'b' }}
         run: node tests/release-order-transaction-browser.mjs ${{ matrix.engine }}
       - name: Actual live HUD pause and speed input
-        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'b' }}
         run: node tests/release-live-hud-transaction-browser.mjs ${{ matrix.engine }}
       - name: Actual two-tab persistence, quota and recovery
-        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'a' }}
         run: node tests/release-persistence-browser.mjs ${{ matrix.engine }}
       - name: Actual player elimination in ordinary and Echo play
-        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'a' }}
         run: node tests/release-player-elimination-browser.mjs ${{ matrix.engine }}
       - name: Actual Echo exact-seed and checkpoint retry origins
-        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'b' }}
         run: node tests/release-echo-origin-browser.mjs ${{ matrix.engine }}
       - name: Actual Echo Lab opt-in, fork, compare and persistence isolation
-        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'b' }}
         run: node tests/release-echo-browser.mjs ${{ matrix.engine }}
       - name: Actual Expedition product navigation and offline persistence
-        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'b' }}
         run: node tests/release-expedition-browser.mjs ${{ matrix.engine }}
       - name: Actual opening Trial navigation, geometry and offline custody
-        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'a' }}
         run: node tests/release-opening-trial-browser.mjs ${{ matrix.engine }}
       - name: Actual custom chain builder, role and active save custody
-        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'b' }}
         run: node tests/release-custom-chain-browser.mjs ${{ matrix.engine }}
       - name: Actual Conclave chart, route custody and offline retry
-        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'a' }}
         run: node tests/release-conclave-browser.mjs ${{ matrix.engine }}
       - name: Actual expansion mode explicit offline setup retry
-        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'c' }}
         run: node tests/release-expansion-retry-browser.mjs ${{ matrix.engine }}
       - name: Actual compact expansion menu discovery
-        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'c' }}
         run: node tests/release-expansion-menu-browser.mjs ${{ matrix.engine }}
       - name: Actual selected Expedition and Trial briefing discovery
-        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'b' }}
         run: node tests/release-expansion-brief-browser.mjs ${{ matrix.engine }}
       - name: Actual expansion storage denial, quota and corrupt custody
-        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'c' }}
         run: node tests/release-expansion-storage-browser.mjs ${{ matrix.engine }}
       - name: Actual paused expansion save failure and successful retry
-        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'c' }}
         run: node tests/release-expansion-late-storage-browser.mjs ${{ matrix.engine }}
       - name: Actual terminal Trial save failure and certificate retry
-        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'a' }}
         run: node tests/release-terminal-trial-quota-browser.mjs ${{ matrix.engine }}
       - name: Actual all prestige map layouts and offline custody
-        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'b' }}
         run: node tests/release-prestige-browser.mjs ${{ matrix.engine }}
       - name: Actual prestige natural defeat and exact retry
-        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'a' }}
         run: node tests/release-prestige-loss-browser.mjs ${{ matrix.engine }}
       - name: Actual shared expansion compact selected, paid and paused controls
-        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'c' }}
         run: node tests/release-compact-shared-browser.mjs ${{ matrix.engine }}
       - name: Actual expansion live timing, pause, terminal and retry custody
-        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'c' }}
         run: node tests/release-copy-clock-browser.mjs ${{ matrix.engine }}
       - name: Actual expansion cross-tab custody and stale review rejection
-        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'b' }}
         run: node tests/release-expansion-lease-browser.mjs ${{ matrix.engine }}
       - name: Actual expansion changed active-run replacement review
-        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'c' }}
         run: node tests/release-active-review-browser.mjs ${{ matrix.engine }}
       - name: Actual Trial mode-switch terminal result and durable retry
-        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'b' }}
         run: node tests/release-trial-result-mode-browser.mjs ${{ matrix.engine }}
       - name: Actual Custom stale draft and play confirmation custody
-        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'c' }}
         run: node tests/release-custom-stale-review-browser.mjs ${{ matrix.engine }}
       - name: Actual legacy idle pause and visible save controls
-        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'a' }}
         run: node tests/release-legacy-idle-pause-browser.mjs ${{ matrix.engine }}
       - name: Actual cold legacy large-save terminal quota and advance recovery
-        if: ${{ !cancelled() && steps.native_package.outcome == 'success' }}
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'a' }}
         run: node tests/release-expansion-large-save-browser.mjs ${{ matrix.engine }}
       - name: Preserve compact private native test evidence
         if: ${{ always() }}
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: siderveil-native-${{ matrix.engine }}
+          name: siderveil-native-${{ matrix.engine }}-${{ matrix.shard }}
           path: evidence/release-${{ matrix.engine }}/
           retention-days: 3
           if-no-files-found: error
