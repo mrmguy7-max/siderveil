@@ -1,3 +1,4 @@
+import {gotoLegacyArchive} from './release-legacy-entry.mjs';
 import {createRequire} from 'node:module';import {resolve,join} from 'node:path';import {pathToFileURL} from 'node:url';import {spawn} from 'node:child_process';import assert from 'node:assert/strict';import {mkdir} from 'node:fs/promises';
 const root=resolve(process.env.SIDERVEIL_RELEASE_ROOT||'.');const {authoredMaps,nodeLabel}=await import(pathToFileURL(join(root,'src/progression.mjs')));
 const engine=process.argv[2]||'chromium';assert(['chromium','webkit'].includes(engine));const pw=createRequire(process.env.SIDERVEIL_PLAYWRIGHT_PACKAGE||join(root,'package.json'))('playwright');
@@ -12,7 +13,7 @@ try{
   const m=authoredMaps.veilstorm,frame=()=>p.evaluate(()=>window.frame()),advance=n=>p.evaluate(n=>window.advance(n),n),snapshot=()=>p.evaluate(()=>JSON.parse(JSON.parse(localStorage.getItem('siderveil.v1.practice')).active.battle)),btn=name=>p.getByRole('button',{name,exact:true}),click=async name=>{await (vp.touch?btn(name).tap():btn(name).click());await frame();},n=id=>p.locator('.sv-node[data-node-id="'+id+'"]'),tap=async id=>{await (vp.touch?n(id).tap():n(id).click());await frame();};
   const order=async(a,b)=>{if(await btn('Clear').isVisible())await click('Clear');await tap(a);await click('100%');await tap(b);await click('Send');};
   const owned=id=>p.waitForFunction(id=>document.querySelector('.sv-node[data-node-id="'+id+'"]')?.getAttribute('aria-label')?.includes('Teal'),id,{timeout:10000});
-  await p.goto(url);await click('Skirmish');await click('The Sable Zenith');await click(m.title);await click('Doctrine Studio');
+  await gotoLegacyArchive(p,url);await click('Skirmish');await click('The Sable Zenith');await click(m.title);await click('Doctrine Studio');
   await click('Deep Anchor');assert(await btn('Equip Deep Anchor').isEnabled());await click('Plain');await click('Back to setup');await click('Begin practice');await btn('Pause').waitFor();await frame();await n('home-l').waitFor();
   assert.equal(await p.locator('.sv-timed-route').count(),0);assert.match(await n('reserve-l').getAttribute('aria-label'),/Vault/);
   for(const [a,b] of [['home-l','storm-l'],['storm-l','north-l']]){await order(a,b);const state=await snapshot(),packet=state.packets.find(x=>x.source===a&&x.target===b&&x.owner===m.player);assert(packet,'actual paid opening packet '+a+'→'+b);await advance(packet.arrivalTick-state.tick);await owned(b);}

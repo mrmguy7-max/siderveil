@@ -1,3 +1,4 @@
+import {gotoLegacyArchive,reloadLegacyArchive} from './release-legacy-entry.mjs';
 import {createRequire} from 'node:module';
 import {resolve,join} from 'node:path';
 import {spawn} from 'node:child_process';
@@ -17,7 +18,7 @@ try{
  const tap=async id=>{const b=node(id);if(profile.kind==='keyboard'){await b.focus();await p.keyboard.press('Enter');}else if(profile.kind==='touch')await b.tap();else await b.click();await frame();};
  const active=()=>p.evaluate(()=>JSON.parse(localStorage.getItem('siderveil.v1.ranked')).active), state=async()=>JSON.parse((await active()).battle);
  async function order(a,b,pct){await tap(a);await click(pct+'%');await tap(b);assert(await btn('Send').isEnabled());await click('Send');}
- await p.goto(url);await click('New campaign');await click('Expert');await click('Begin operation');await p.getByRole('button',{name:'Pause',exact:true}).waitFor();await p.evaluate(()=>window.reviewFrame());await node('a').waitFor();await order('a','b',100);await click('Clear');await advance(60);await order('b','c',100);assert.equal(await node('b').getAttribute('aria-pressed'),'true');assert.equal((await state()).tick,60);
+ await gotoLegacyArchive(p,url);await click('New campaign');await click('Expert');await click('Begin operation');await p.getByRole('button',{name:'Pause',exact:true}).waitFor();await p.evaluate(()=>window.reviewFrame());await node('a').waitFor();await order('a','b',100);await click('Clear');await advance(60);await order('b','c',100);assert.equal(await node('b').getAttribute('aria-pressed'),'true');assert.equal((await state()).tick,60);
  if(profile.kind==='mouse'){const a=await node('b').boundingBox(),b=await node('a').boundingBox();await p.mouse.move(a.x+a.width/2,a.y+a.height/2);await p.mouse.down();await p.mouse.move(b.x+b.width/2,b.y+b.height/2);}
  await advance(260);if(profile.kind==='mouse'){await p.mouse.up();await frame();}await click('Pause');assert.equal((await state()).tick,320);assert.equal((await state()).nodes.find(n=>n.id==='b').owner,'copper');assert.equal((await state()).commands.filter(x=>x.origin==='player').length,2,'Captured source gesture must not dispatch');assert.equal(await node('b').getAttribute('aria-pressed'),'false');assert.equal((await active()).selected,null);assert.equal((await active()).target,null);assert.match(await p.locator('.sv-ai').innerText(),/Copper 7\/20s/);
  if(profile.kind==='clock'){
@@ -26,7 +27,7 @@ try{
   await click('Save & exit');const prior=await active();assert.equal(prior.selected,null);
   // Simulate the legacy stale UI selection only, using the exact real saved battle bytes unchanged.
   await p.evaluate(()=>{const key='siderveil.v1.ranked',r=JSON.parse(localStorage.getItem(key));r.active.selected='b';r.active.target='a';localStorage.setItem(key,JSON.stringify(r));});
-  await p.reload();await click('Continue');await btn('Resume').waitFor();await frame();const normalized=await active();assert.equal(normalized.battle,prior.battle);assert.equal(normalized.selected,null);assert.equal(normalized.target,null);await click('Resume');await tap('a');assert.equal(await node('a').getAttribute('aria-pressed'),'true');await click('25%');await tap('b');assert(await btn('Send').isEnabled());await click('Send');const real=await state();assert.equal(real.commands.filter(x=>x.origin==='player').at(-1).source,'a');assert.equal(real.commands.filter(x=>x.origin==='player').at(-1).target,'b');assert(real.packets.some(x=>x.owner==='teal'&&x.source==='a'&&x.target==='b'&&x.departTick===320));
+  await reloadLegacyArchive(p);await click('Continue');await btn('Resume').waitFor();await frame();const normalized=await active();assert.equal(normalized.battle,prior.battle);assert.equal(normalized.selected,null);assert.equal(normalized.target,null);await click('Resume');await tap('a');assert.equal(await node('a').getAttribute('aria-pressed'),'true');await click('25%');await tap('b');assert(await btn('Send').isEnabled());await click('Send');const real=await state();assert.equal(real.commands.filter(x=>x.origin==='player').at(-1).source,'a');assert.equal(real.commands.filter(x=>x.origin==='player').at(-1).target,'b');assert(real.packets.some(x=>x.owner==='teal'&&x.source==='a'&&x.target==='b'&&x.departTick===320));
  }
  assert.deepEqual(errors,[]);console.log(profile.kind+' '+profile.width+'x'+profile.height+': production Expert capture invalidation, '+(profile.kind==='clock'?'rival hold/actual loss report':'legacy selection restore and paid recovery')+' passed');await c.close();
  }

@@ -2,7 +2,20 @@
 
 An original real-time node-conquest strategy game for the browser. The application has no backend or remote runtime dependencies and can be prepared for offline play.
 
-## Play
+## Play the spatial campaign
+
+The main Home opens the new Normal campaign: 24 operations in four sections, with three multi-front operations and 28 fronts along a complete chosen route. The earlier Learning and Original challenge save families remain separate; other new difficulties are not yet available.
+
+- Select a friendly site, then tap an unowned or enemy destination, or freely drag to a destination; drag to reinforce an owned site. If drag is disabled, use the dedicated Reinforce control. Fleets can stage in open space, move again, and regroup. Sweep and multiselect support coordinated transfers. Use Zoom, pan and Fit to navigate the battle.
+- Transfers depart in staggered groups, competing with paid site development and abilities for actual reserve units. Supply affects production and objectives rather than banning direct movement. Rivals react to visible battlefield positions and moving forces.
+- Earn one Insight on a first distinct operation clear. Best stars are retained on replays; earning all three stars on all six operations of a section grants one additional Insight once. A real linked operation awards progress only after all required fronts are completed.
+- Choose a Doctrine branch with actual earned Insight: Weave, Bloom or Aegis. Later unlocks add stronger tactical effects with explicit paid casting costs. Appearance rewards depend on verified local mastery only and do not change combat parameters.
+- Practice includes independent chapter rehearsals, a skill Sandbox, front tests, appearance preview, and six Afterimage rehearsal contracts. These do not award campaign progression. Learn is optional.
+- Save slots and durable receipts stay on this browser's origin. Existing legacy and earlier campaign records are not silently converted. Installation and Settings are shared; Reset legacy progress does not reset spatial campaign slots.
+
+## Legacy Archive: original campaign
+
+Open Practice → Legacy Archive to access the original, different movement rules and all historical modes. Return to spatial home from the Archive menu. The following rules apply to the legacy game only.
 
 - Explore 24 operations across four sectors: The Luminous Reach, The Fractured Prism, The Celestial Choir and The Sable Zenith. Learning, Standard and Expert change opponent decisions, not intrinsic site statistics.
 - Select an owned site, then an adjacent target. Choose 25%, 50%, 75% or 100%, review the quoted amount and travel time, then Send. Dragging to a valid target dispatches directly unless disabled in Settings.
@@ -27,7 +40,7 @@ After clearing the original 24 operations on a chosen difficulty or higher, rank
 - Large expansion saves can use the bounded, lossless local replay encoding. The game continues to read existing plain expansion saves; original campaign, practice, and Echo records remain separate. A future rollback must retain this decoder to resume newly packed expansion saves. Older builds without it may be unable to open those saves; keep the bytes and return to a compatible build rather than clearing progress.
 - Each mode has distinct verified local saves and ranked results. Higher-tier clears unlock access without inventing lower-tier rewards; actual Practice never writes ranked records.
 
-Local progress is shared between tabs on the same origin. Only one ordinary campaign or practice match can hold the write lock; another tab can review existing progress and retry after the active match saves or exits. If secure local storage or Web Locks is unavailable, play is explicitly session-only. Echo alternatives never write ordinary progress.
+Legacy local progress is shared between tabs on the same origin. Only one ordinary campaign or practice match can hold the write lock; another tab can review existing progress and retry after the active match saves or exits. If secure local storage or Web Locks is unavailable, play is explicitly session-only. Echo alternatives never write ordinary progress.
 
 ## Build and local verification
 

@@ -1,0 +1,25 @@
+import {LINKED_CHOIR_ID,LINKED_CROWN_ID} from './linked-ui-adapter.mjs';
+import {isCapstone} from './capstone-ui-adapter.mjs';
+import {CHOIR} from './spatial-choir-chapter.mjs';
+import {ZENITH,createZenithRegistry} from './spatial-zenith-chapter.mjs';
+import {STARTERS,STARTER_BRIEFINGS as ORIGINAL_BRIEFINGS} from './spatial-starter-maps.mjs';
+import {OPENING} from './spatial-opening-chapter.mjs';
+import {MIDDLE} from './spatial-middle-chapter.mjs';
+// Identical old scenarios and objective interpreter; new ids are explicit unranked preview only.
+export const campaign=createZenithRegistry([...STARTERS,...OPENING,...MIDDLE,...CHOIR,...ZENITH]);
+export const CHAPTER_IDS=Object.freeze(OPENING.map(s=>s.id));
+export const MIDDLE_IDS=Object.freeze(MIDDLE.map(s=>s.id));
+export const MIDDLE_MAIN_IDS=Object.freeze(MIDDLE.filter(s=>s.number<12).map(s=>s.id));
+export const MIDDLE_FRONT_IDS=Object.freeze(MIDDLE.filter(s=>s.number===12).map(s=>s.id));
+export const CHOIR_IDS=Object.freeze(CHOIR.map(s=>s.id));
+export const CHOIR_MAIN_IDS=Object.freeze(CHOIR.filter(s=>s.number<18).map(s=>s.id));
+export const CHOIR_FRONT_IDS=Object.freeze(CHOIR.filter(s=>s.number===18).map(s=>s.id));
+export const ZENITH_IDS=Object.freeze(ZENITH.map(s=>s.id));
+export const ZENITH_MAIN_IDS=Object.freeze(ZENITH.filter(s=>s.number<24).map(s=>s.id));
+export const ZENITH_FRONT_IDS=Object.freeze(ZENITH.filter(s=>s.number===24).map(s=>s.id));
+export const isZenith=id=>ZENITH_IDS.includes(id)||id===LINKED_CROWN_ID;
+export const isChoir=id=>CHOIR_IDS.includes(id)||id===LINKED_CHOIR_ID;
+export const isMiddle=id=>MIDDLE_IDS.includes(id)||isCapstone(id);
+export const isChapter=id=>CHAPTER_IDS.includes(id)||isMiddle(id)||isChoir(id)||isZenith(id);
+export const STARTER_BRIEFINGS=Object.freeze({...ORIGINAL_BRIEFINGS,...Object.fromEntries([...OPENING,...MIDDLE,...CHOIR,...ZENITH].map(s=>[s.id,s.lesson]))});
+export const previewSpec=id=>campaign.catalogue.find(s=>s.id===id);

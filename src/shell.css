@@ -312,3 +312,40 @@ html,body,#app{margin:0;min-height:100%;height:100%;background:#0b111c}
  .sv-shell[data-screen=home] .sv-intro{margin:3px 0 4px}
  .sv-shell[data-screen=home] .sv-install{margin-top:4px}
 }
+
+/* Result actions are immediately reachable; full metrics remain available on demand. */
+.sv-shell[data-screen=report] .sv-menu{justify-content:flex-start;gap:9px;padding:clamp(12px,3vh,32px) max(12px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left))}
+.sv-result-heading{width:min(100%,36rem);display:grid;justify-items:center;gap:4px;text-align:center}
+.sv-shell[data-screen=report] .sv-result-heading .sv-report-mark{width:clamp(52px,10vw,84px);height:clamp(52px,10vw,84px);margin:0}
+.sv-shell[data-screen=report] .sv-result-heading .sv-kicker{margin:0;font-size:.68rem}
+.sv-result-heading h1{font-size:clamp(1.65rem,5vw,2.25rem);line-height:1.08;margin:0}
+.sv-result-heading .sv-intro,.sv-result-heading .sv-result-cause{margin:0;font-size:.91rem;line-height:1.3}
+.sv-result-actions,.sv-battle-report{width:min(100%,32rem)}
+.sv-result-actions{display:grid;gap:6px}
+.sv-shell[data-screen=report] .sv-result-actions .sv-flow{display:grid;grid-template-columns:repeat(2,minmax(44px,1fr));gap:5px}
+.sv-result-actions .sv-flow:has(>button:nth-child(3))>button:first-child{grid-column:1/-1}
+.sv-result-actions button{min-width:44px;min-height:44px;padding:5px 8px}
+.sv-result-echo{display:grid;gap:4px}.sv-result-echo p,.sv-result-alert{margin:0;font-size:.82rem}
+.sv-result-echo-title{color:var(--muted);font-weight:700;letter-spacing:.06em}.sv-result-alert{color:#f5d0aa;font-weight:700}
+.sv-battle-report{border:1px solid var(--line);border-radius:10px;background:var(--panel);text-align:left}
+.sv-battle-report>summary{min-height:44px;padding:10px 12px;cursor:pointer;color:var(--ink);font-weight:750;line-height:24px}
+.sv-battle-report>summary:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.sv-report-details{padding:0 12px 12px;display:grid;gap:8px}
+.sv-shell[data-screen=report] .sv-report-details>.sv-group{width:100%;margin:0;padding-top:8px}
+.sv-shell[data-screen=report] .sv-report-details>.sv-group h2{font-size:1.13rem}
+.sv-shell[data-screen=report] .sv-report-details .sv-map-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:500px) and (max-height:460px) and (orientation:landscape){
+ .sv-shell[data-screen=report] .sv-menu{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-content:start;align-items:start;justify-items:stretch;gap:6px 12px;padding-block:8px}
+ .sv-result-heading{grid-column:1;grid-row:1/3;width:100%;gap:3px}
+ .sv-shell[data-screen=report] .sv-result-heading .sv-report-mark{width:48px;height:48px}
+ .sv-result-heading h1{font-size:1.55rem}
+ .sv-result-actions,.sv-battle-report{grid-column:2;width:100%}
+ .sv-shell[data-screen=report] .sv-result-actions .sv-flow{grid-template-columns:repeat(2,minmax(44px,1fr))}
+ .sv-shell[data-screen=report] .sv-menu>.sv-fixture{grid-column:1/-1;margin:0}
+}
+
+/* Legacy Archive return shares the install row; existing campaign grid is unchanged. */
+.sv-shell[data-screen=home] .sv-archive-actions{width:min(100%,30rem);margin:9px auto 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);align-items:stretch;gap:6px}.sv-shell[data-screen=home] .sv-archive-actions>button{width:100%;min-width:0;min-height:44px;padding-inline:8px}.sv-shell[data-screen=home] .sv-archive-actions>button:only-child{grid-column:1/-1}.sv-shell[data-screen=home] .sv-archive-actions>.sv-install{width:100%;margin:0;min-width:0}.sv-shell[data-screen=home] .sv-archive-actions>.sv-install button{min-width:0;min-height:44px;padding-inline:8px}.sv-shell[data-screen=home] .sv-archive-actions:has(.sv-install p){align-items:start}@media(max-height:350px) and (orientation:landscape){.sv-shell[data-screen=home] .sv-archive-actions{margin-top:4px}}@media(max-width:400px) and (max-height:740px){.sv-shell[data-screen=home] .sv-archive-actions{margin-top:4px}}
+
+/* Keep the install dismissal visible on short landscape without shrinking its touch target. */
+@media(max-height:400px) and (orientation:landscape){.sv-install-dialog{padding:10px 12px}.sv-install-dialog h2{margin:0 0 4px}.sv-install-dialog p{margin:4px 0;line-height:1.3}.sv-install-dialog button{margin-top:4px;min-height:44px}.sv-install-dialog [data-action=closeInstallHelp]{position:sticky;bottom:0;z-index:1;background:var(--panel,#102339)}}

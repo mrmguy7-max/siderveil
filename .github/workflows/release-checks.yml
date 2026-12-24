@@ -249,6 +249,12 @@ jobs:
       - name: Actual first-frame renderer geometry before art and resize
         if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'b' }}
         run: node tests/release-renderer-initial-browser.mjs ${{ matrix.engine }}
+      - name: Actual spatial primary, durable receipt and offline cross-engine gate
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'c' }}
+        run: node tests/release-spatial-durable-browser.mjs ${{ matrix.engine }}
+      - name: Actual Normal campaign progression, paid Continue and first reward
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'c' }}
+        run: node tests/release-spatial-act24-browser.mjs ${{ matrix.engine }}
       - name: Preserve compact private native test evidence
         if: ${{ always() }}
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02

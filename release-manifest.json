@@ -1,5 +1,5 @@
 {
-  "version": "3ff61e57403d74f6",
+  "version": "ce90ed0902629401",
   "files": [
     {
       "name": "ascendant.html",
@@ -427,14 +427,724 @@
       "sha256": "9266cf569d09e62079c9e3d4d7cf3a4be9f5ee7cff448d0568b39cf5ee37eda3"
     },
     {
+      "name": "spatial-v1/advanced-lab-ui.mjs",
+      "size": 10247,
+      "sha256": "6e2ed110a5a3301ba60ac835be2a44e512eb8fe4ccff63eb9d7acdb5cbd1ed10"
+    },
+    {
+      "name": "spatial-v1/advanced-skills.mjs",
+      "size": 12711,
+      "sha256": "c5fb9051c37bf40b496b75b85b169fd5eab610bdec66e80a695f47acb3464d5e"
+    },
+    {
+      "name": "spatial-v1/afterimage-maps.mjs",
+      "size": 7139,
+      "sha256": "475f1100357d04cd7e88e8c67bf208bef9681e33d939bb7abc78ebe4a7959adb"
+    },
+    {
+      "name": "spatial-v1/afterimage-objective.mjs",
+      "size": 11087,
+      "sha256": "6cd4c1e8995c71008e70d37369fede30359cfeedbc415072b443a937391da2f1"
+    },
+    {
+      "name": "spatial-v1/afterimage-ui-adapter.mjs",
+      "size": 7536,
+      "sha256": "231f1ea896e8a6a2fe16205255949e453d2e12b1fb617e03114c6d5feca30288"
+    },
+    {
+      "name": "spatial-v1/art/bastion-copper.png",
+      "size": 92834,
+      "sha256": "2c960dc1da6373573ec9ba8fa42dbb208a2734bc4ab889c59e7b1039254345f4"
+    },
+    {
+      "name": "spatial-v1/art/bastion-neutral.png",
+      "size": 92569,
+      "sha256": "10834c3dfd8371137994338907d42fd515774e2bf6ae3aba50ff94c143caf7a7"
+    },
+    {
+      "name": "spatial-v1/art/bastion-teal.png",
+      "size": 95329,
+      "sha256": "70d152005af6568447b1cd3b99cc0e3018cedde14ed69ec3a95e8462440ad9e4"
+    },
+    {
+      "name": "spatial-v1/art/bastion-violet.png",
+      "size": 94872,
+      "sha256": "72cdfa0df7484f2bfa9ee858500f46ac0300949a7cb4e1f06e505022f38abb14"
+    },
+    {
+      "name": "spatial-v1/art/core-copper.png",
+      "size": 71554,
+      "sha256": "d8dcaea9a3f3e21c202876ee86b21fc222171cf673bae1f578fc50251620b84c"
+    },
+    {
+      "name": "spatial-v1/art/core-neutral.png",
+      "size": 71911,
+      "sha256": "6c81eed9e61837432b3f4cd28f00c2d3b72b0d088e74dc8122dde8f1b9756c86"
+    },
+    {
+      "name": "spatial-v1/art/core-teal.png",
+      "size": 72581,
+      "sha256": "4ed93cba319044df7136768c6ce119c1e1caf80ca65472dcf4bfdf5e4ecd388e"
+    },
+    {
+      "name": "spatial-v1/art/core-violet.png",
+      "size": 72418,
+      "sha256": "09d6110aedc0ca7238756583d9d71b85982c0d4eb17dc47a1a2c575202009992"
+    },
+    {
+      "name": "spatial-v1/art/forge-copper.png",
+      "size": 55260,
+      "sha256": "9ad93582cd1e0d216430ddfd410ac7a0368eac4ef865b10697224fdf16fb8f91"
+    },
+    {
+      "name": "spatial-v1/art/forge-neutral.png",
+      "size": 54746,
+      "sha256": "5bc625090f073205a6820370232670ea008383b73cdaddbf2372ad5c8d5b83a4"
+    },
+    {
+      "name": "spatial-v1/art/forge-teal.png",
+      "size": 55905,
+      "sha256": "69abb03153cd4dd3fc7e88bf05b43ec64b6cff54a6edbfb9863472ae4edc1c1e"
+    },
+    {
+      "name": "spatial-v1/art/forge-violet.png",
+      "size": 55828,
+      "sha256": "596dba0ad2b6c37b8acc93f859e283906b7da9751023f4aefa9169bbafd7bbe0"
+    },
+    {
+      "name": "spatial-v1/art/relay-copper.png",
+      "size": 67204,
+      "sha256": "f05a0b213384258c6d329845a0e57f8af018460a3201673e05cb96ecb1b3624e"
+    },
+    {
+      "name": "spatial-v1/art/relay-neutral.png",
+      "size": 67284,
+      "sha256": "671eca15a0c889b87aa57a70553c3e6de366520913ad38de29351eb91e0a9839"
+    },
+    {
+      "name": "spatial-v1/art/relay-teal.png",
+      "size": 68204,
+      "sha256": "338017b82abb61fa6e03fa15e2663a0f1f6a2ae1423c3d7b4c2aba9fb6027ebb"
+    },
+    {
+      "name": "spatial-v1/art/relay-violet.png",
+      "size": 68103,
+      "sha256": "3bc212c6d6e3aad757c60cbe3a53dd1635bde47937bc144a6b6f6c4753470ea3"
+    },
+    {
+      "name": "spatial-v1/art/swarm-copper.png",
+      "size": 4154,
+      "sha256": "c04ce90b1009d6268cfd7fce6e96888912c198808da1ebeca9de992a8caa3140"
+    },
+    {
+      "name": "spatial-v1/art/swarm-teal.png",
+      "size": 5341,
+      "sha256": "9f21de0966ff3eec638c59234c033735dcb22d1fb4280a661407a21933b34b92"
+    },
+    {
+      "name": "spatial-v1/art/swarm-violet.png",
+      "size": 5192,
+      "sha256": "e8f68fbe9041c07ebbcf91f36fb107d9f18049d849ba46fdbff89fe36d0ab7de"
+    },
+    {
+      "name": "spatial-v1/art/vault-copper.png",
+      "size": 43768,
+      "sha256": "eec372ccc3326a42adce214d55220d40c5e95b46218291188d093d045344a039"
+    },
+    {
+      "name": "spatial-v1/art/vault-neutral.png",
+      "size": 43151,
+      "sha256": "0d2050920651dbc8cb046b078d13eec544b7715ddee0cefe67942ea79ed22fe6"
+    },
+    {
+      "name": "spatial-v1/art/vault-teal.png",
+      "size": 44047,
+      "sha256": "009451220bc481bc5372db1783789afd55dffa693cb86d63cac2990957f1f06f"
+    },
+    {
+      "name": "spatial-v1/art/vault-violet.png",
+      "size": 43822,
+      "sha256": "7536b69904ddf9e10e27d65d19b728f2e13fec0c4ab515f5c0d4c6d6c7d3cfe4"
+    },
+    {
+      "name": "spatial-v1/art/void-landscape.webp",
+      "size": 29618,
+      "sha256": "257d29bc71afcee24167512e46c5e107ea05a848941ca4854cfd5ab19e153d26"
+    },
+    {
+      "name": "spatial-v1/art/void-portrait.webp",
+      "size": 29182,
+      "sha256": "d34e1b50db233ca6b2039e87b4d50c83d237bac3e63107a64a3ece01eb73f68e"
+    },
+    {
+      "name": "spatial-v1/bridge.css",
+      "size": 1600,
+      "sha256": "640987cbb287d98e78db3585fd1e8d58d148feef4f0e60796b758f0700fb0008"
+    },
+    {
+      "name": "spatial-v1/bridge.mjs",
+      "size": 3054,
+      "sha256": "c05e1fce5ac284bdbb687d580c74d930cc0f1126c8ea1a3a6ca387f99c32b8b1"
+    },
+    {
+      "name": "spatial-v1/capstone-ui-adapter.mjs",
+      "size": 2376,
+      "sha256": "554a655aa44a5708c64e77b146c26375b3ca40c4a7e28f28ffc35f5fcabd74cb"
+    },
+    {
+      "name": "spatial-v1/cloud-material-mask.mjs",
+      "size": 4213,
+      "sha256": "f9a774d04d6ba88a919dba4b8b0a109aab915415c5094328f5c63cd4a5a534fd"
+    },
+    {
+      "name": "spatial-v1/cosmetic-mastery.mjs",
+      "size": 2986,
+      "sha256": "6ca39a720d2afeb4682c0cefb488af021b4a3f509ea5c8dab53ce40cbd808359"
+    },
+    {
+      "name": "spatial-v1/crosswind-map.json",
+      "size": 496,
+      "sha256": "3eaab2255e8ac099582ac15476c1b43249accf5056c9343d34d5ce0b5a4c72ef"
+    },
+    {
+      "name": "spatial-v1/doctrine-tree-view.mjs",
+      "size": 3576,
+      "sha256": "349abddaf8136114156132a1099d7ef91447468a10440ec95a162c5d58289c78"
+    },
+    {
+      "name": "spatial-v1/durable-receipt-store.mjs",
+      "size": 8700,
+      "sha256": "96883bf9360be3003ba8777ce7ca041a54dfe652043a41e3bd1a7e5096d730e1"
+    },
+    {
+      "name": "spatial-v1/early-learning-tips.mjs",
+      "size": 5754,
+      "sha256": "605ad2419aa582135467acb21bc8a04f5ed3f1978b8c7a12f3d3da750663c099"
+    },
+    {
+      "name": "spatial-v1/earned-appearance.mjs",
+      "size": 1902,
+      "sha256": "929c731667aae9e49477bf83492316fab74707fdc3d3c5751ef6d8979ba3a80b"
+    },
+    {
+      "name": "spatial-v1/earned-campaign-slots.mjs",
+      "size": 7424,
+      "sha256": "6ec05a725bdb6dbe10b166286226faad70406be844a86e0cfcda6811240d1f53"
+    },
+    {
+      "name": "spatial-v1/earned/act24/act24-appearance.mjs",
+      "size": 1685,
+      "sha256": "862e9487dffc82d7b95e28a378d29693a5c4a92058437b596b8cc16da86456fe"
+    },
+    {
+      "name": "spatial-v1/earned/act24/act24-authority.mjs",
+      "size": 17219,
+      "sha256": "e8b2f79acb3d4ca3f81fe376f1a27dccf9377b69a393bc7cdfe674eb3936fb02"
+    },
+    {
+      "name": "spatial-v1/earned/act24/act24-catalogue.mjs",
+      "size": 4071,
+      "sha256": "7ba2fbee452ebf03d61bfd4f56be71d2971b89329fb6a6cea22e7321f12ebd65"
+    },
+    {
+      "name": "spatial-v1/earned/act24/act24-front.mjs",
+      "size": 12318,
+      "sha256": "8037853e149c5fc88ebc2f6bc6ab877ce2067ec9e01865e9406dc91e9805c4fb"
+    },
+    {
+      "name": "spatial-v1/earned/act24/act24-operation.mjs",
+      "size": 8402,
+      "sha256": "6fcc8d04d58c3f567aea18c968d2127c95bd0ed247077e70cc48d926e1c213ab"
+    },
+    {
+      "name": "spatial-v1/earned/act24/act24-replay.mjs",
+      "size": 1122,
+      "sha256": "15e9ad19f302e13de698577f0dfa7d33d57a1cf9d60703d9b876bb216d037368"
+    },
+    {
+      "name": "spatial-v1/earned/act24/act24-restore-worker.mjs",
+      "size": 963,
+      "sha256": "13f3cf5c64cc684484ce31f8d630eec5504bb949d5e616735da85cde66c960b0"
+    },
+    {
+      "name": "spatial-v1/earned/act24/act24-slots.mjs",
+      "size": 8661,
+      "sha256": "7e1b170ba683771e22dbad20a3d75b69a5ef727b931a873a35fd16548c7c999a"
+    },
+    {
+      "name": "spatial-v1/earned/act24/act24-ui-slots.mjs",
+      "size": 3095,
+      "sha256": "5851570c525b14e7fb93eac4f10fb041ec027541bf204e93d54494b97f5c9f40"
+    },
+    {
+      "name": "spatial-v1/earned/act24/catalogue-source/free-space-core.mjs",
+      "size": 18823,
+      "sha256": "56f8d6a0b3917d710d4010e0d7e6fc3a9824f496a581eda9cb16d3a2d5a4eaa2"
+    },
+    {
+      "name": "spatial-v1/earned/act24/catalogue-source/linked-fronts.mjs",
+      "size": 1398,
+      "sha256": "5d6a4e2fdee89aebfa1c9597c9ff8f632a71558c5face0d86086e146b1577646"
+    },
+    {
+      "name": "spatial-v1/earned/act24/catalogue-source/site-development.mjs",
+      "size": 8632,
+      "sha256": "47045d6ee56e49585990cf2ab179cde7de84f8877990cf0c51071f646a2117b2"
+    },
+    {
+      "name": "spatial-v1/earned/act24/catalogue-source/spatial-capstone-fronts.mjs",
+      "size": 2195,
+      "sha256": "8254d878441d36e6144d73f8c09817226697cd22add6e21fcbec5e012051a912"
+    },
+    {
+      "name": "spatial-v1/earned/act24/catalogue-source/spatial-choir-chapter.mjs",
+      "size": 8448,
+      "sha256": "e679750d8b653e345d0c8d6e07fef4d13d542d4f06b88e6ba72ccd5c6b29cee5"
+    },
+    {
+      "name": "spatial-v1/earned/act24/catalogue-source/spatial-middle-chapter.mjs",
+      "size": 6395,
+      "sha256": "2bd5d9927219c11e8c01c4e244afc1ef09623b4dc948c4edc8163f43782cdc30"
+    },
+    {
+      "name": "spatial-v1/earned/act24/catalogue-source/spatial-objective.mjs",
+      "size": 5566,
+      "sha256": "9e548e989316c7ca3881b0ffceacea5bc80dcc924003a31949e12ff2bb6d8925"
+    },
+    {
+      "name": "spatial-v1/earned/act24/catalogue-source/spatial-opening-chapter.mjs",
+      "size": 5121,
+      "sha256": "383166ea315cff4b34c76009a6966291a552caf327e98c54d30c787d09d7c8ed"
+    },
+    {
+      "name": "spatial-v1/earned/act24/catalogue-source/spatial-redundant-objective.mjs",
+      "size": 7601,
+      "sha256": "f40c811c634f4c40319a9d6a9a0947f05448a1733da08a738730b0b54e9a0e45"
+    },
+    {
+      "name": "spatial-v1/earned/act24/catalogue-source/spatial-rival.mjs",
+      "size": 7927,
+      "sha256": "33ab0631f81f1247fe90be5b0ef4832f41c26a6ae7210bf0a9666c0b06833fd8"
+    },
+    {
+      "name": "spatial-v1/earned/act24/catalogue-source/spatial-sequence-objective.mjs",
+      "size": 6337,
+      "sha256": "51e97eb57e3913167d386c8723afbcdd35412212926e99f1a2225953f183788b"
+    },
+    {
+      "name": "spatial-v1/earned/act24/catalogue-source/spatial-starter-maps.mjs",
+      "size": 3026,
+      "sha256": "a151fd1bf635e1873315c7a39e1ce4f2cba8d2acaf45c7b8c6f758d4f00b4cdc"
+    },
+    {
+      "name": "spatial-v1/earned/act24/catalogue-source/spatial-zenith-chapter.mjs",
+      "size": 10054,
+      "sha256": "6700aa34faa208197aa5a7cf75205aaa50da102620e14d2bd1812aff6384e363"
+    },
+    {
+      "name": "spatial-v1/earned/act24/catalogue-source/tier-catalogue.mjs",
+      "size": 1927,
+      "sha256": "7f202bec2d1334e3d2c46cce71c8149fe74e4422cd9d376a097a78e522fd86cf"
+    },
+    {
+      "name": "spatial-v1/earned/act24/catalogue-source/tier-provisional-selection.mjs",
+      "size": 4951,
+      "sha256": "1e6166335e5d2768d55605a7585d369d5b943b97f259ec316c642267fae0cf52"
+    },
+    {
+      "name": "spatial-v1/earned/learning-earned-authority.mjs",
+      "size": 12642,
+      "sha256": "271842e063213a52bdea8f1c340c0ddc586efb85ad42b7cb056ee23d25f10cff"
+    },
+    {
+      "name": "spatial-v1/earned/learning-earned-skill-authority.mjs",
+      "size": 10805,
+      "sha256": "dac32460b8823a04e50078065944cfa728ff70037aa2a7a99217701cdcd27dde"
+    },
+    {
+      "name": "spatial-v1/earned/learning-skill-core/advanced-lab-ui.mjs",
+      "size": 10247,
+      "sha256": "6e2ed110a5a3301ba60ac835be2a44e512eb8fe4ccff63eb9d7acdb5cbd1ed10"
+    },
+    {
+      "name": "spatial-v1/earned/learning-skill-core/advanced-skills.mjs",
+      "size": 12711,
+      "sha256": "c5fb9051c37bf40b496b75b85b169fd5eab610bdec66e80a695f47acb3464d5e"
+    },
+    {
+      "name": "spatial-v1/earned/learning-skill-core/free-space-core.mjs",
+      "size": 24035,
+      "sha256": "a38f91644928571299aa522b0de80143955d29b2a30486e3507b1299889b3dda"
+    },
+    {
+      "name": "spatial-v1/earned/learning-skill-core/site-development.mjs",
+      "size": 10031,
+      "sha256": "b3334a341949595c7825c0a0143563b33d78fec8a0f8417d51eefb3fe69d7da2"
+    },
+    {
+      "name": "spatial-v1/earned/learning-skill-core/skill-effects.mjs",
+      "size": 8980,
+      "sha256": "976abce7bbe45980be6a07b6ead42199c7152822d29afc69edaedcf9ed003e3a"
+    },
+    {
+      "name": "spatial-v1/earned/learning-skill-core/skill-unification.mjs",
+      "size": 3784,
+      "sha256": "3f4c946f959be08ec998b9c5f00a573e18067c615fb7be48dc3050f4da98fd96"
+    },
+    {
+      "name": "spatial-v1/earned/learning-skill-core/spatial-rival.mjs",
+      "size": 7927,
+      "sha256": "33ab0631f81f1247fe90be5b0ef4832f41c26a6ae7210bf0a9666c0b06833fd8"
+    },
+    {
+      "name": "spatial-v1/earned/learning-skill-objective.mjs",
+      "size": 7699,
+      "sha256": "93214348f142e243d0d1d55dbf393ddb2b0521a9fa244ded0804a37bb1f7b5a6"
+    },
+    {
+      "name": "spatial-v1/earned/legacy/authority/src/ai.mjs",
+      "size": 10381,
+      "sha256": "63d31ca8d5ca59b533d5f491dcfddca43f79c2d9b0f8d33437918e88904fcb7b"
+    },
+    {
+      "name": "spatial-v1/earned/legacy/authority/src/campaign.mjs",
+      "size": 9177,
+      "sha256": "51c61023b8ae51fb54d39cd624b77ef28193b25188d94a413d1cc8d6c64ba6ab"
+    },
+    {
+      "name": "spatial-v1/earned/legacy/authority/src/core.mjs",
+      "size": 21472,
+      "sha256": "91cfcd49a715bbacab30cbad87d26e89369848850cdffcd3770980bf522cabe8"
+    },
+    {
+      "name": "spatial-v1/earned/legacy/authority/src/doctrines.mjs",
+      "size": 2078,
+      "sha256": "0a3adbd1f3914b6d539ee87974d4b44d6d1b6f2c3d341acd7f0ba2af6ff293e5"
+    },
+    {
+      "name": "spatial-v1/earned/legacy/authority/src/glass-ai-v1.mjs",
+      "size": 10492,
+      "sha256": "949c486eba713c96f6849e0577e729a93598fad04753cddb0bd25671d2f7e940"
+    },
+    {
+      "name": "spatial-v1/earned/legacy/authority/src/glass-core-v1.mjs",
+      "size": 21781,
+      "sha256": "7c0a464a8364dd92f057816533d6d672f27ffe7d2efeb32dca87aa61c8355a5a"
+    },
+    {
+      "name": "spatial-v1/earned/legacy/authority/src/late-campaign.mjs",
+      "size": 15155,
+      "sha256": "95ff2545cb37609cb469fa7837fdf9c852eca45b0c8cc9098ab7504badb747a2"
+    },
+    {
+      "name": "spatial-v1/earned/legacy/authority/src/maps.mjs",
+      "size": 2354,
+      "sha256": "e2e4133ab185e29f28a16c82872a79e41a518e9da0ca2484ac3e9be6b13998c7"
+    },
+    {
+      "name": "spatial-v1/earned/legacy/authority/src/node-labels.mjs",
+      "size": 3806,
+      "sha256": "eda1a829281344b09f97ea02376d3390c8820af68a0d89fbb9974406c939c14d"
+    },
+    {
+      "name": "spatial-v1/earned/legacy/authority/src/ordinary-active.mjs",
+      "size": 2222,
+      "sha256": "a3b0c6e37fede1c121829ca86b2dcc383ccf64382e9e90bb1bdfa4490566278e"
+    },
+    {
+      "name": "spatial-v1/earned/legacy/authority/src/ordinary-battle-engine.mjs",
+      "size": 2092,
+      "sha256": "c627bd0c2f2e4a3b629f9718efb961ee4677546954913564502d512dca387bca"
+    },
+    {
+      "name": "spatial-v1/earned/legacy/authority/src/ordinary-map-variants.mjs",
+      "size": 1713,
+      "sha256": "5e9f449a48ab96f37941bd956d05cb495a8d629b94a03823fad8eeb2b6bd22ac"
+    },
+    {
+      "name": "spatial-v1/earned/legacy/authority/src/progression.mjs",
+      "size": 10461,
+      "sha256": "e5f531684e71b8a3c0cad974b951205c21a68ab4a82101141beb3958a6723050"
+    },
+    {
+      "name": "spatial-v1/earned/legacy/authority/src/reward-spec.mjs",
+      "size": 5453,
+      "sha256": "ae739ed5f26c62606b2e22f0cf072680b75eeec1c970b174bf3b0c3542ccb477"
+    },
+    {
+      "name": "spatial-v1/earned/legacy/authority/src/reward-trace.mjs",
+      "size": 4871,
+      "sha256": "9fefc2b5046a11d2422df8a7f6856fa5f1789469244df0d4289bd6ae1e8a6640"
+    },
+    {
+      "name": "spatial-v1/earned/legacy/authority/src/storage.mjs",
+      "size": 6863,
+      "sha256": "9280d1e6e3cf9a213604e6be1a07d5cae0ebcb5b4dfcb1c249fe3d1c3766cadf"
+    },
+    {
+      "name": "spatial-v1/earned/legacy/progression-model.mjs",
+      "size": 9083,
+      "sha256": "e4634ea3433e9ff7128a25a650f23bea044e7b3f992c4efbfcc553640c426ef6"
+    },
+    {
+      "name": "spatial-v1/earned/mastery-authority.mjs",
+      "size": 15080,
+      "sha256": "b310d2500c90e944297354473b7f4aede4fc5050e13066ca5962793c229be5c4"
+    },
+    {
+      "name": "spatial-v1/earned/mastery-skill-objective.mjs",
+      "size": 7710,
+      "sha256": "c4ea9537f8860ed2a8a1e5631c04d30e9976a9bcfd1b65815c64e30ba8ce256f"
+    },
+    {
+      "name": "spatial-v1/earned/mastery-thresholds.mjs",
+      "size": 2412,
+      "sha256": "e678ede1d6b7e18df631f834dcdae265ac1261f9460bf1b428070fdd2388fc3c"
+    },
+    {
+      "name": "spatial-v1/earned/portable-sha.mjs",
+      "size": 1995,
+      "sha256": "eefa659b90972f33a373cc8d1a5c9fb9e6bf170ab6c4ceebecfff55c5a564c5c"
+    },
+    {
+      "name": "spatial-v1/earned/replay-exact.mjs",
+      "size": 1175,
+      "sha256": "abf968b3d4a9f0723edf3143100b1bcf0a29149388d5106829fc1ade6f4110f6"
+    },
+    {
+      "name": "spatial-v1/earned/skill-probe/free-space-core.mjs",
+      "size": 20716,
+      "sha256": "1036f92c12ae141c1abeb5396f20f13ded938000a9d7fe2bf1ed6b1aa43b8c22"
+    },
+    {
+      "name": "spatial-v1/earned/skill-probe/site-development.mjs",
+      "size": 9647,
+      "sha256": "4b6dffb3d54e0b89ed2045d5e8442e8c2188a11afdb9018c3031edf42621f519"
+    },
+    {
+      "name": "spatial-v1/earned/skill-probe/skill-effects.mjs",
+      "size": 8012,
+      "sha256": "685ffa8c2a58472b3d80e0a8e2a2ae38ed90b1de905944c33c34e218cec76125"
+    },
+    {
+      "name": "spatial-v1/earned/skill-probe/spatial-rival.mjs",
+      "size": 7927,
+      "sha256": "33ab0631f81f1247fe90be5b0ef4832f41c26a6ae7210bf0a9666c0b06833fd8"
+    },
+    {
+      "name": "spatial-v1/earned/spatial-earned-authority.mjs",
+      "size": 12588,
+      "sha256": "f2d2d536829ba0a0e4854ab94a101327edc906dee081ba95f30ce6a534bcf92d"
+    },
+    {
+      "name": "spatial-v1/earned/spatial-earned-skill-authority.mjs",
+      "size": 10733,
+      "sha256": "387d353200bb4bba57f562bf18f03649ef33f70667a2f82cbd402848f6f49ac0"
+    },
+    {
+      "name": "spatial-v1/earned/spatial-skill-objective.mjs",
+      "size": 7369,
+      "sha256": "141eeb49e7bc0b2ff0ff9fcab2900fdc543ad80c7ce6881e97c6fbe47df47c72"
+    },
+    {
+      "name": "spatial-v1/earned/spatial/free-space-core.mjs",
+      "size": 18823,
+      "sha256": "56f8d6a0b3917d710d4010e0d7e6fc3a9824f496a581eda9cb16d3a2d5a4eaa2"
+    },
+    {
+      "name": "spatial-v1/earned/spatial/learning-catalogue.mjs",
+      "size": 1512,
+      "sha256": "1922dd910a797fd8169c17dd82f77810685890374e1bb23cdc13f26dd60e6994"
+    },
+    {
+      "name": "spatial-v1/earned/spatial/site-development.mjs",
+      "size": 8632,
+      "sha256": "47045d6ee56e49585990cf2ab179cde7de84f8877990cf0c51071f646a2117b2"
+    },
+    {
+      "name": "spatial-v1/earned/spatial/spatial-objective.mjs",
+      "size": 5566,
+      "sha256": "9e548e989316c7ca3881b0ffceacea5bc80dcc924003a31949e12ff2bb6d8925"
+    },
+    {
+      "name": "spatial-v1/earned/spatial/spatial-opening-chapter.mjs",
+      "size": 5121,
+      "sha256": "383166ea315cff4b34c76009a6966291a552caf327e98c54d30c787d09d7c8ed"
+    },
+    {
+      "name": "spatial-v1/earned/spatial/spatial-rival.mjs",
+      "size": 7927,
+      "sha256": "33ab0631f81f1247fe90be5b0ef4832f41c26a6ae7210bf0a9666c0b06833fd8"
+    },
+    {
+      "name": "spatial-v1/expert-skill-policy.mjs",
+      "size": 3248,
+      "sha256": "0a0801afb1b69a1cb82b12be075acfeb642b212abca6b48a69aa5b7764931604"
+    },
+    {
+      "name": "spatial-v1/free-space-core.mjs",
+      "size": 24035,
+      "sha256": "a38f91644928571299aa522b0de80143955d29b2a30486e3507b1299889b3dda"
+    },
+    {
+      "name": "spatial-v1/free-space-tutorial.mjs",
+      "size": 11745,
+      "sha256": "609879eef8ca3e8b89105b9769cebb89ae6dd4a78b6abac53116ce3fe872ae76"
+    },
+    {
+      "name": "spatial-v1/index.html",
+      "size": 29646,
+      "sha256": "cc5e31169a6297ab3e0de37b84ffd4a776ea6aba5d987039561cbfc8e189100c"
+    },
+    {
+      "name": "spatial-v1/learning-campaign-slots.mjs",
+      "size": 8166,
+      "sha256": "eb6b0a489653dab77ee8a2ac7965075098cb507e35469a71ce2badc766d854ee"
+    },
+    {
+      "name": "spatial-v1/learning-veil-map.json",
+      "size": 779,
+      "sha256": "eb67004e8893e30eb5e4127391b53ad512007b541f15148ca0eed947242778e3"
+    },
+    {
+      "name": "spatial-v1/linked-fronts.mjs",
+      "size": 1398,
+      "sha256": "5d6a4e2fdee89aebfa1c9597c9ff8f632a71558c5face0d86086e146b1577646"
+    },
+    {
+      "name": "spatial-v1/linked-ui-adapter.mjs",
+      "size": 2861,
+      "sha256": "595d60c60e98eb778cbcbfc9bfe44f788edb421a247a66fd8928f7a369a82b62"
+    },
+    {
+      "name": "spatial-v1/mastery-campaign-slots.mjs",
+      "size": 8979,
+      "sha256": "16f1df1c58f4ae54a0f83d822c4b3f807e02b3c15c667630f37d726b3bae9fc6"
+    },
+    {
+      "name": "spatial-v1/pilot-map.json",
+      "size": 802,
+      "sha256": "f49140d243392d722277b65d755948b2595a2ef3e095d8a7dbdab3b28e5369d9"
+    },
+    {
+      "name": "spatial-v1/pilot-ui.mjs",
+      "size": 158234,
+      "sha256": "f31685c29ee6c0a5d3862b6bf1ef1dbff0e255988f1479647ae8c5ddb6be7858"
+    },
+    {
+      "name": "spatial-v1/pilot.css",
+      "size": 48471,
+      "sha256": "aef5d2c882ec5dd9d4309e066d25ce0729329a44c7b5b48a21bba0c90ce959d5"
+    },
+    {
+      "name": "spatial-v1/redundancy-path-overlay.mjs",
+      "size": 1661,
+      "sha256": "4662e7392f264b10347e709e32f35333a7a2d62c111e3a9786eea149b28f7568"
+    },
+    {
+      "name": "spatial-v1/scenario-router.mjs",
+      "size": 4445,
+      "sha256": "7705af657a6ba6a40658e166496a0b45b5728415191099dd47080f1c353fc309"
+    },
+    {
+      "name": "spatial-v1/site-development.mjs",
+      "size": 10031,
+      "sha256": "b3334a341949595c7825c0a0143563b33d78fec8a0f8417d51eefb3fe69d7da2"
+    },
+    {
+      "name": "spatial-v1/skill-effects.mjs",
+      "size": 8980,
+      "sha256": "976abce7bbe45980be6a07b6ead42199c7152822d29afc69edaedcf9ed003e3a"
+    },
+    {
+      "name": "spatial-v1/skill-rehearsal-map.json",
+      "size": 894,
+      "sha256": "30c7b3e759772a3a988389d2728b1fde72f1d90a276ee2a0bded88af16593ad1"
+    },
+    {
+      "name": "spatial-v1/skill-unification.mjs",
+      "size": 3784,
+      "sha256": "3f4c946f959be08ec998b9c5f00a573e18067c615fb7be48dc3050f4da98fd96"
+    },
+    {
+      "name": "spatial-v1/spatial-capstone-fronts.mjs",
+      "size": 2195,
+      "sha256": "8254d878441d36e6144d73f8c09817226697cd22add6e21fcbec5e012051a912"
+    },
+    {
+      "name": "spatial-v1/spatial-capstone.mjs",
+      "size": 7990,
+      "sha256": "21eeb7d291f9e6ca6c06c4729ebff4938e9b80a1fd1e2bd9de2b92d757a1441e"
+    },
+    {
+      "name": "spatial-v1/spatial-choir-chapter.mjs",
+      "size": 8448,
+      "sha256": "e679750d8b653e345d0c8d6e07fef4d13d542d4f06b88e6ba72ccd5c6b29cee5"
+    },
+    {
+      "name": "spatial-v1/spatial-linked-operation.mjs",
+      "size": 8565,
+      "sha256": "a13de59372a2e9f81b34ac3f89d4688b53fc89c71b7eb6fc833db725304d1c99"
+    },
+    {
+      "name": "spatial-v1/spatial-middle-chapter.mjs",
+      "size": 6395,
+      "sha256": "2bd5d9927219c11e8c01c4e244afc1ef09623b4dc948c4edc8163f43782cdc30"
+    },
+    {
+      "name": "spatial-v1/spatial-objective.mjs",
+      "size": 5566,
+      "sha256": "9e548e989316c7ca3881b0ffceacea5bc80dcc924003a31949e12ff2bb6d8925"
+    },
+    {
+      "name": "spatial-v1/spatial-opening-chapter.mjs",
+      "size": 5121,
+      "sha256": "383166ea315cff4b34c76009a6966291a552caf327e98c54d30c787d09d7c8ed"
+    },
+    {
+      "name": "spatial-v1/spatial-preview-catalogue.mjs",
+      "size": 1956,
+      "sha256": "f7b414b3e8748d8da03a035568d10a66bd349d58943e6a0f21c3c651f85586bf"
+    },
+    {
+      "name": "spatial-v1/spatial-redundant-objective.mjs",
+      "size": 7601,
+      "sha256": "f40c811c634f4c40319a9d6a9a0947f05448a1733da08a738730b0b54e9a0e45"
+    },
+    {
+      "name": "spatial-v1/spatial-rival.mjs",
+      "size": 7927,
+      "sha256": "33ab0631f81f1247fe90be5b0ef4832f41c26a6ae7210bf0a9666c0b06833fd8"
+    },
+    {
+      "name": "spatial-v1/spatial-sequence-objective.mjs",
+      "size": 6337,
+      "sha256": "51e97eb57e3913167d386c8723afbcdd35412212926e99f1a2225953f183788b"
+    },
+    {
+      "name": "spatial-v1/spatial-starter-maps.mjs",
+      "size": 3026,
+      "sha256": "a151fd1bf635e1873315c7a39e1ce4f2cba8d2acaf45c7b8c6f758d4f00b4cdc"
+    },
+    {
+      "name": "spatial-v1/spatial-zenith-chapter.mjs",
+      "size": 10054,
+      "sha256": "6700aa34faa208197aa5a7cf75205aaa50da102620e14d2bd1812aff6384e363"
+    },
+    {
+      "name": "spatial-v1/touch-control.mjs",
+      "size": 2330,
+      "sha256": "9926c3096ca6ae8066bd54b58d96cc00372c883546866d107cbc00bd75486d06"
+    },
+    {
       "name": "src/ai.mjs",
       "size": 10381,
       "sha256": "63d31ca8d5ca59b533d5f491dcfddca43f79c2d9b0f8d33437918e88904fcb7b"
     },
     {
       "name": "src/app.mjs",
-      "size": 998,
-      "sha256": "45de6039576e76b815256d988e346e88a040292f7b567ed659282d7edff2a6b0"
+      "size": 1103,
+      "sha256": "288c7abfafa5d14b26be3f0aad3c5a9a17f470da1056084b4c44dff39ed1625c"
     },
     {
       "name": "src/archive-qualified-data.mjs",
@@ -443,8 +1153,8 @@
     },
     {
       "name": "src/ascendant-app.mjs",
-      "size": 20041,
-      "sha256": "a391e201cb9c783c29c96e8560c76b90ffd55d6be02f227501558d109a687712"
+      "size": 20056,
+      "sha256": "76be728699667f400c4f405abe6847a6b31f66f00cfdc68a184d94a46e885cdd"
     },
     {
       "name": "src/ascendant-catalog.mjs",
@@ -478,8 +1188,8 @@
     },
     {
       "name": "src/audio.mjs",
-      "size": 2234,
-      "sha256": "868f18c14493fcdbab88076e92b1610eae821e702a5a239c56d888dc38651b0e"
+      "size": 8035,
+      "sha256": "37993b12fb1b42a13ffe6a0dceff0710490044eadb8d0be4ddaedc5d8752c84d"
     },
     {
       "name": "src/campaign.mjs",
@@ -488,8 +1198,8 @@
     },
     {
       "name": "src/chronicle-app.mjs",
-      "size": 7583,
-      "sha256": "68d8a3f6faecf7b16d29ae10e1680b242f42c933f836197239c52e62d55a799a"
+      "size": 7839,
+      "sha256": "0c26f8e3921bebd69d3cbbf38d2174689b9e76783eb9aca475f0e85287e28c2e"
     },
     {
       "name": "src/chronicle-model.mjs",
@@ -523,8 +1233,8 @@
     },
     {
       "name": "src/conclave-app.mjs",
-      "size": 22540,
-      "sha256": "88348b73305c7654c2bd1138468c1853d99fbdd7a087173b96f77154db0f0330"
+      "size": 22555,
+      "sha256": "475cb5d61bb7a03d1c80a4555ae24833d159f9e6cdecc3b0270a6c64559eb8df"
     },
     {
       "name": "src/conclave-branch-qualified-data.mjs",
@@ -553,8 +1263,8 @@
     },
     {
       "name": "src/controller.mjs",
-      "size": 37149,
-      "sha256": "335016e29cdc13e05e69aa0981d774f55c1e64754bdc027756ae1272e21b47af"
+      "size": 37728,
+      "sha256": "dfece2f002ff0396660464d3030f8c1afc9b9d57528ec26bc9a743c5d98a583f"
     },
     {
       "name": "src/core.mjs",
@@ -563,8 +1273,8 @@
     },
     {
       "name": "src/custom-chain-app.mjs",
-      "size": 26955,
-      "sha256": "6de98bb14bd7f394cfba5a3c6a97eb631f10e6b8eab92e32c8a8a7b7331b704e"
+      "size": 26970,
+      "sha256": "ba3e5397cae77a57193b317dcddbebc78208e3c5fce0356fb59b10c25d06718f"
     },
     {
       "name": "src/custom-chain-store.mjs",
@@ -713,13 +1423,13 @@
     },
     {
       "name": "src/expedition-ui.css",
-      "size": 21508,
-      "sha256": "080278f6ebb6df118013bd98578f5f7598535ab1323514378a6637a3cecb5a02"
+      "size": 21889,
+      "sha256": "dd85287695540eef3d55b664cdecc4182e8211824315aac6c0602f623f4ab03f"
     },
     {
       "name": "src/expedition-ui.mjs",
-      "size": 15555,
-      "sha256": "a92f5bdbb78afe4d93728b0fec88b9287b55de3ce1a7961e9852f4870c645aa3"
+      "size": 15585,
+      "sha256": "144d634b625afaf04087e5832fe5d57b8f625c0752dc8cfb365d1cc6c2884522"
     },
     {
       "name": "src/expedition.mjs",
@@ -739,7 +1449,7 @@
     {
       "name": "src/fracture-app.mjs",
       "size": 55555,
-      "sha256": "85192f118e95fac8a91f4575ca58f19005fed93a18371abe8c9c338bd4479a91"
+      "sha256": "30d8ae2dbd8fd08611752555e4db48b98178e6d0d3834128ec705ae68875dd48"
     },
     {
       "name": "src/fracture-ash-maps.mjs",
@@ -858,8 +1568,8 @@
     },
     {
       "name": "src/opening-trial-app.mjs",
-      "size": 23463,
-      "sha256": "42acb2707b68f5d887f456f17f7c9557e9c442b87f75b51c312797b2872a0a2e"
+      "size": 23507,
+      "sha256": "266be2a0541bc54882d615dff2660dc922fa118d1fef10b3d1ba57da7451f0ae"
     },
     {
       "name": "src/opening-trial-store-v1.mjs",
@@ -895,6 +1605,11 @@
       "name": "src/persistence-lock.mjs",
       "size": 1078,
       "sha256": "c215082365a31b66bf5fc5fe6664e8ed586b0fb289a7d98bab7837739e59ad74"
+    },
+    {
+      "name": "src/persistent-route.mjs",
+      "size": 5206,
+      "sha256": "b7fca77641329e9f0f06dd60fe9f2f89fb12d0e0f50b331fedc69b6d9791d2b0"
     },
     {
       "name": "src/progression.css",
@@ -943,18 +1658,18 @@
     },
     {
       "name": "src/shell.css",
-      "size": 31504,
-      "sha256": "f0cc7969bff509977df89b935fa4a7bd7c634dbf2d386ed29f6e063e572d3b14"
+      "size": 35778,
+      "sha256": "b0505de481b55e46ebc204b8c70240891c6516d7082253e0c77ba2852aae712a"
     },
     {
       "name": "src/shell.mjs",
-      "size": 36385,
-      "sha256": "fc145634478e469faa08a95cab08b4e869e5dc471f896377fbc872e82fd310d4"
+      "size": 37763,
+      "sha256": "0c53b510ddca72b77865bc74f6c2aa83b2a1b7367481bb8135f51b6c71a883ce"
     },
     {
       "name": "src/siege-app.mjs",
-      "size": 18574,
-      "sha256": "dcfb0b0317785d60e2972261b7814965a02c4e634c5053f8c99e6a4716097af4"
+      "size": 18589,
+      "sha256": "e7e3ff67831c0905ffce0705bc8ae099b0fe29856aa0a627b812d0b9b9fef78f"
     },
     {
       "name": "src/siege-archive-qualified-data.mjs",
@@ -1303,8 +2018,8 @@
     },
     {
       "name": "src/tutorial-app.mjs",
-      "size": 10995,
-      "sha256": "d0efc2357680aa5ddbda6e535491b41504af3cb1f1611eb16b9fa6d740382c40"
+      "size": 11093,
+      "sha256": "542e12e164c246830e867572db40f06cf03c11ba978f90b575574fd8a9a2566f"
     },
     {
       "name": "src/tutorial-scenario.mjs",
@@ -1328,8 +2043,8 @@
     },
     {
       "name": "tutorial.html",
-      "size": 2624,
-      "sha256": "3cc1096c247b3476167cc78cc96948bd0f739fe07ecf111dea0e25aed2e88323"
+      "size": 2567,
+      "sha256": "a57d070a5396ea4fa479935afeeead24a56c19e4400e37d52ba017f9d42797e3"
     },
     {
       "name": "vendor/EVENTEMITTER3-LICENSE.md",
@@ -1347,6 +2062,6 @@
       "sha256": "6b0258dbe3caae278134e43b08d69820a9723ab1ae82c4ac365d9b839ad3131c"
     }
   ],
-  "sw": "db4cface3dd03029a35d78b0c4cb142a524b21efeaaa53c13736017b1af7c429",
-  "totalBytes": 7928939
+  "sw": "d934ea037b8bea57e99de2151dc352ad6d70389ab347f04df9bff52c57baf0be",
+  "totalBytes": 10411639
 }

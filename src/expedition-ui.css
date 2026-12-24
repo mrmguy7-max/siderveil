@@ -140,3 +140,9 @@
 #app.ex-shell .ex-battle .ex-score{grid-column:1/-1;grid-row:2;display:flex;flex-wrap:nowrap;gap:5px;align-self:stretch;align-items:center;min-height:0}
 #app.ex-shell .ex-battle .ex-faction{padding:1px 5px;gap:5px;font-size:11.5px;line-height:13px;white-space:nowrap}
 }
+
+/* Result and between-front actions precede the full report and next-front briefing. */
+.ex-result-page>.ex-actions{display:flex;flex-wrap:wrap;gap:6px;align-items:stretch}
+.ex-result-page>.ex-actions button{flex:1 1 110px;min-height:44px;min-width:44px;padding:5px 8px}
+.ex-result-page>p[role=status]{margin:0;line-height:1.25}
+.ex-result-page>p[role=status]:empty{display:none}

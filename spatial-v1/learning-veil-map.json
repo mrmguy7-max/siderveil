@@ -1,0 +1,15 @@
+{
+ "id":"learning-veil",
+ "owners":["teal","copper"],
+ "sites":[
+  {"id":"haven","type":"core","x":115,"y":505,"owner":"teal","units":44},
+  {"id":"kiln","type":"forge","x":280,"y":270,"owner":"teal","units":28},
+  {"id":"reach","type":"relay","x":285,"y":735,"owner":null,"units":6},
+  {"id":"crown","type":"bastion","x":505,"y":310,"owner":null,"units":11},
+  {"id":"bloom","type":"forge","x":545,"y":700,"owner":null,"units":8},
+  {"id":"spark","type":"relay","x":720,"y":430,"owner":"copper","units":8},
+  {"id":"far-core","type":"core","x":885,"y":565,"owner":"copper","units":22}
+ ],
+ "supplyLinks":[["haven","kiln"],["haven","reach"],["kiln","crown"],["reach","bloom"],["crown","bloom"],["crown","spark"],["bloom","far-core"],["spark","far-core"]],
+ "protectedSites":[]
+}
