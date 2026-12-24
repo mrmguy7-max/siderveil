@@ -1,5 +1,5 @@
 {
-  "version": "ba16355af97bb1f6",
+  "version": "289d0d17e4bdded3",
   "files": [
     {
       "name": "ascendant.html",
@@ -1028,8 +1028,8 @@
     },
     {
       "name": "spatial-v1/pilot-ui.mjs",
-      "size": 160068,
-      "sha256": "12e78bd8ae3c410be9f69787f1f72f08f3b165dc3813654a015cf595b3937cf6"
+      "size": 160188,
+      "sha256": "dfe8c656809816834b47600a66c71839c2100f24b9da2f2412eb0ec506ee8efd"
     },
     {
       "name": "spatial-v1/pilot.css",
@@ -1263,8 +1263,8 @@
     },
     {
       "name": "src/controller.mjs",
-      "size": 37728,
-      "sha256": "dfece2f002ff0396660464d3030f8c1afc9b9d57528ec26bc9a743c5d98a583f"
+      "size": 37800,
+      "sha256": "9cc9ec019b9208746c2ab18816b52d363d7dbdca535782acb686c06307d8a0e6"
     },
     {
       "name": "src/core.mjs",
@@ -1608,8 +1608,8 @@
     },
     {
       "name": "src/persistent-route.mjs",
-      "size": 5206,
-      "sha256": "b7fca77641329e9f0f06dd60fe9f2f89fb12d0e0f50b331fedc69b6d9791d2b0"
+      "size": 6927,
+      "sha256": "3c6ffb64999a117e2d817a91dd908130d147b8095cb6efed4f137edcfaf5e588"
     },
     {
       "name": "src/progression.css",
@@ -1663,8 +1663,8 @@
     },
     {
       "name": "src/shell.mjs",
-      "size": 37763,
-      "sha256": "0c53b510ddca72b77865bc74f6c2aa83b2a1b7367481bb8135f51b6c71a883ce"
+      "size": 37905,
+      "sha256": "d3357f50aa0c4a3676218d17591b3bc585af0cd28640fb7b80377b463babe05e"
     },
     {
       "name": "src/siege-app.mjs",
@@ -2062,6 +2062,6 @@
       "sha256": "6b0258dbe3caae278134e43b08d69820a9723ab1ae82c4ac365d9b839ad3131c"
     }
   ],
-  "sw": "c7d9fa10cfca8634a0c6c0334a9e52c342c6b15643a4c86fa9bea431de25008e",
-  "totalBytes": 10413473
+  "sw": "3d938b210a06e5a8c249d4d0f34a4f61bdfd13bad093c9fb5044de1e5e82f446",
+  "totalBytes": 10415528
 }

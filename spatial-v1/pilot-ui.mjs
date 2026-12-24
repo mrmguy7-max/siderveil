@@ -356,6 +356,8 @@ window.pilotInspection=()=>{const v=campaign.view(scenario),g=groupView(v),label
 function setText(id,text){const e=$(id);if(e.textContent!==text)e.textContent=text;}
 function activeOverlay(){return ['home-panel','briefing-panel','result-panel'].map($).find(el=>!el.hidden)??null;}
 function overlayInert(){
+ // Parent route owns focus while this retained child document is suspended.
+ if(document.documentElement.inert)return;
  const active=activeOverlay(),owned=overlayInert.owned??(overlayInert.owned=new Map()),wasActive=overlayInert.active;overlayInert.active=active;
  function restore(el){const prior=owned.get(el);if(!prior)return;if(prior.inertOwned&&el.inert)el.inert=prior.inert;if(prior.ariaOwned&&el.getAttribute('aria-hidden')==='true'){if(prior.aria===null)el.removeAttribute('aria-hidden');else el.setAttribute('aria-hidden',prior.aria);}owned.delete(el);}
  // Restore the newly active panel before moving focus away from the background.
