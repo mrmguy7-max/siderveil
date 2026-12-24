@@ -40,7 +40,21 @@ export const nativeReleasePlan=Object.freeze([
   {"shard":"b","name":"Actual Trial mode-switch terminal result and durable retry","script":"tests/release-trial-result-mode-browser.mjs"},
   {"shard":"c","name":"Actual Custom stale draft and play confirmation custody","script":"tests/release-custom-stale-review-browser.mjs"},
   {"shard":"a","name":"Actual legacy idle pause and visible save controls","script":"tests/release-legacy-idle-pause-browser.mjs"},
-  {"shard":"a","name":"Actual cold legacy large-save terminal quota and advance recovery","script":"tests/release-expansion-large-save-browser.mjs"}
+  {"shard":"a","name":"Actual cold legacy large-save terminal quota and advance recovery","script":"tests/release-expansion-large-save-browser.mjs"},
+  {"shard":"a","name":"Actual Fracture normal-rate repeat selection clear and custody","script":"tests/release-fracture-selection-browser.mjs"},
+  {"shard":"b","name":"Actual shared expansion singular paid transfer and reserve","script":"tests/release-expansion-singular-browser.mjs"},
+  {"shard":"b","name":"Actual living Fracture Atlas, planning and paid save","script":"tests/release-fracture-atlas-browser.mjs"},
+  {"shard":"a","name":"Actual adaptive Atlas layout fixture geometry","script":"tests/release-fracture-atlas-layout-browser.mjs"},
+  {"shard":"c","name":"Actual Fracture ranked defeat and pinned retry","script":"tests/release-fracture-atlas-ranked-browser.mjs"},
+  {"shard":"a","name":"Actual Chronicle reward discovery and direct navigation","script":"tests/release-chronicle-browser.mjs"},
+  {"shard":"c","name":"Actual Echo archive replacement, quota and replay custody","script":"tests/release-echo-archive-browser.mjs"},
+  {"shard":"a","name":"Actual optional Glass adaptive rival, offline and Echo custody","script":"tests/release-glass-adaptive-browser.mjs"},
+  {"shard":"c","name":"Actual Fracture Act I maps, branch and earned reward custody","script":"tests/release-fracture-act-browser.mjs"},
+  {"shard":"b","name":"Actual Chronicle selected tier and singular capture reports","script":"tests/release-minor-polish-browser.mjs"},
+  {"shard":"a","name":"Actual Chronicle offline document navigation and earned custody","script":"tests/release-chronicle-offline-browser.mjs"},
+  {"shard":"b","name":"Actual Fracture Practice code first press and singular report","script":"tests/release-fracture-practice-polish-browser.mjs"},
+  {"shard":"a","name":"Actual Chronicle all progression tiers and offline navigation","script":"tests/release-chronicle-tier-browser.mjs"},
+  {"shard":"c","name":"Actual compact Fracture review alignment and focus custody","script":"tests/release-fracture-review-scroll-browser.mjs"}
 ].map(Object.freeze));
 export const nativeEngines=Object.freeze(['chromium','webkit']);
 export const nativeShards=Object.freeze(['a','b','c']);

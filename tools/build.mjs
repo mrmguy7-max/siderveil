@@ -3,13 +3,15 @@ import {join,resolve,relative,sep} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {createHash} from 'node:crypto';
 import {compareAscii} from './public-text-policy.mjs';
+import {MAP_IDS,TIERS} from '../src/progression.mjs';
+import {TIERED_DOCUMENTS} from '../src/tier-navigation.mjs';
 const root=resolve(fileURLToPath(new URL('..',import.meta.url))), out=join(root,'dist');
 const sha=data=>createHash('sha256').update(data).digest('hex');
 async function walk(dir){const list=[];for(const d of await readdir(dir,{withFileTypes:true})){if(d.name.startsWith('.')||d.isSymbolicLink())throw Error('Unexpected hidden/symlink in release: '+d.name);const p=join(dir,d.name);if(d.isDirectory())list.push(...await walk(p));else if(d.isFile())list.push(p);else throw Error('Unsupported entry '+p);}return list;}
-const sources=[join(root,'index.html'),join(root,'expeditions.html'),join(root,'trials.html'),join(root,'custom.html'),join(root,'conclave.html'),join(root,'siege.html'),join(root,'ascendant.html'),join(root,'manifest.webmanifest'),...await walk(join(root,'src')),...await walk(join(root,'assets')),...await walk(join(root,'vendor'))];
+const sources=[join(root,'index.html'),join(root,'expeditions.html'),join(root,'trials.html'),join(root,'custom.html'),join(root,'conclave.html'),join(root,'siege.html'),join(root,'ascendant.html'),join(root,'fracture.html'),join(root,'chronicle.html'),join(root,'manifest.webmanifest'),...await walk(join(root,'src')),...await walk(join(root,'assets')),...await walk(join(root,'vendor'))];
 const manifest=[];
 for(const f of sources){const name=relative(root,f).split(sep).join('/');if(!/^[a-zA-Z0-9_./-]+$/.test(name)||/\.(pem|key|env|ps1|bak|zip|map)$/i.test(name))throw Error('Unexpected release file '+name);
- const bytes=await readFile(f);if(/^(src\/|(?:index|expeditions|trials|custom|conclave)\.html|manifest\.)/.test(name)&&/(-----BEGIN [A-Z ]*PRIVATE KEY-----|ghp_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{30,}|sk-[A-Za-z0-9_-]{30,})/.test(bytes.toString()))throw Error('Secret pattern in '+name);
+ const bytes=await readFile(f);if(/^(src\/|(?:index|expeditions|trials|custom|conclave|siege|ascendant|fracture|chronicle)\.html|manifest\.)/.test(name)&&/(-----BEGIN [A-Z ]*PRIVATE KEY-----|ghp_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{30,}|sk-[A-Za-z0-9_-]{30,})/.test(bytes.toString()))throw Error('Secret pattern in '+name);
  manifest.push({name,size:bytes.length,sha256:sha(bytes)});
 }
 for(const must of ['src/app.mjs','assets/icon-192.png','assets/icon-512.png'])if(!manifest.some(f=>f.name===must))throw Error('Missing '+must);
@@ -43,8 +45,26 @@ self.addEventListener('install',e=>e.waitUntil((async()=>{
 })()));
 const belongs=(key,prefix)=>key.startsWith(prefix)&&/^[a-f0-9]{16}$/.test(key.slice(prefix.length));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==CACHE&&(belongs(k,SCOPE_CACHE)||belongs(k,LEGACY_CACHE))).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
-self.addEventListener('fetch',e=>{const u=new URL(e.request.url),base=new URL(self.registration.scope);if(e.request.method!=='GET'||u.origin!==base.origin||!u.href.startsWith(base.href)||!staticURLs.has(u.href))return;
-e.respondWith(caches.open(CACHE).then(async c=>await c.match(e.request)||fetch(e.request)));});`;
+// Only recognized same-app document navigations may select the pinned canonical HTML.
+// Keep the original navigation URL: the controller consumes its query locally.
+const ROUTE_MAPS=${JSON.stringify(MAP_IDS)},ROUTE_TIERS=${JSON.stringify(TIERS)},TIERED_DOCUMENTS=${JSON.stringify(TIERED_DOCUMENTS)};
+function appDocument(u,base,request){
+ if(request.mode!=='navigate'||!u.search)return null;
+ const doc=new URL(u.href);doc.search='';doc.hash='';
+ if(!staticURLs.has(doc.href))return null;
+ const q=u.searchParams,keys=[...q.keys()];if(new Set(keys).size!==keys.length)return null;
+ const tier=q.get('tier');
+ if(doc.href===new URL('index.html',base).href){
+  const view=q.get('view');
+  if((view==='doctrine'||view==='echo')&&keys.length===1)return doc.href;
+  if(view==='campaign'&&keys.every(k=>['view','tier','map'].includes(k))&&(!q.has('tier')||ROUTE_TIERS.includes(tier))&&(!q.has('map')||ROUTE_MAPS.includes(q.get('map'))))return doc.href;
+ }
+ if(TIERED_DOCUMENTS.some(name=>doc.href===new URL(name,base).href)&&keys.length===1&&ROUTE_TIERS.includes(tier))return doc.href;
+ return null;
+}
+self.addEventListener('fetch',e=>{const u=new URL(e.request.url),base=new URL(self.registration.scope);if(e.request.method!=='GET'||u.origin!==base.origin||!u.href.startsWith(base.href))return;
+const key=staticURLs.has(u.href)?e.request:appDocument(u,base,e.request);if(!key)return;
+e.respondWith(caches.open(CACHE).then(async c=>await c.match(key)||fetch(e.request)));});`;
 await writeFile(join(out,'sw.js'),sw);await writeFile(join(out,'.nojekyll'),'');
 await writeFile(join(root,'release-manifest.json'),JSON.stringify({version,files:manifest,sw:sha(sw),totalBytes:manifest.reduce((n,f)=>n+f.size,0)},null,2));
 console.log('Release '+version+': '+manifest.length+' files, '+manifest.reduce((n,f)=>n+f.size,0)+' bytes');

@@ -1,5 +1,5 @@
 {
-  "version": "7fe027ef6dd352be",
+  "version": "e688b9fa74530e69",
   "files": [
     {
       "name": "ascendant.html",
@@ -387,6 +387,11 @@
       "sha256": "2ffcc7bc7df1a389b4e321f280a90ebd3e3a5d0e96dd9ed48a8cc77e6858dd90"
     },
     {
+      "name": "chronicle.html",
+      "size": 491,
+      "sha256": "ec8a648cf7e4e980bdac99179cd394152477cf9dd2b7dd5ad7eb0b7ff2e3af0d"
+    },
+    {
       "name": "conclave.html",
       "size": 706,
       "sha256": "f26e1a1f8a03acaaef055817bfb9f457076c426ce72faa73c65dd9a1ffde8190"
@@ -400,6 +405,11 @@
       "name": "expeditions.html",
       "size": 677,
       "sha256": "a12812ee7e83180185ab5fd9831336afb97a8d99cd09395a9944efe7e0d0e01d"
+    },
+    {
+      "name": "fracture.html",
+      "size": 713,
+      "sha256": "fd321d0edf46c302d4004b869fd6d86c7410b084fcef346d594ec533edb71d61"
     },
     {
       "name": "index.html",
@@ -433,8 +443,8 @@
     },
     {
       "name": "src/ascendant-app.mjs",
-      "size": 19910,
-      "sha256": "c19d10a1f66b168c575d44ce515331965e95740852f99306b9e116151401d4e5"
+      "size": 20041,
+      "sha256": "a391e201cb9c783c29c96e8560c76b90ffd55d6be02f227501558d109a687712"
     },
     {
       "name": "src/ascendant-catalog.mjs",
@@ -477,6 +487,21 @@
       "sha256": "51c61023b8ae51fb54d39cd624b77ef28193b25188d94a413d1cc8d6c64ba6ab"
     },
     {
+      "name": "src/chronicle-app.mjs",
+      "size": 7532,
+      "sha256": "86ce2694f5f05bece0bace8212ab372a58f13c6219e143d4d2917381558050cf"
+    },
+    {
+      "name": "src/chronicle-model.mjs",
+      "size": 9535,
+      "sha256": "cec9b9856ecd326c5dd986bef6192f7c99dd974dd2954af9af01c331d5c3ec73"
+    },
+    {
+      "name": "src/chronicle.css",
+      "size": 5889,
+      "sha256": "d93788ee9a5af9997eb526f56edbf490a97a60059b67fe957befc01b9bc13dc8"
+    },
+    {
       "name": "src/clock.mjs",
       "size": 665,
       "sha256": "ecb88f986cd547f4aa6470d1148b2ae2c454fe9df8334a33aac537ac8cc6b43d"
@@ -498,8 +523,8 @@
     },
     {
       "name": "src/conclave-app.mjs",
-      "size": 22389,
-      "sha256": "938354a72696ea7bc6fe8d512c544036a91738e800a15f97d8a60b48198d01c7"
+      "size": 22540,
+      "sha256": "88348b73305c7654c2bd1138468c1853d99fbdd7a087173b96f77154db0f0330"
     },
     {
       "name": "src/conclave-branch-qualified-data.mjs",
@@ -528,8 +553,8 @@
     },
     {
       "name": "src/controller.mjs",
-      "size": 33200,
-      "sha256": "a760b45ae0ab0794ecf0557160ceeca7db3f0298d31d47dd1f0d70062935823e"
+      "size": 35299,
+      "sha256": "f4e2ca147f0177122ef47bc4e7e48a57944e5d50448deffb4a62b22f6ea15979"
     },
     {
       "name": "src/core.mjs",
@@ -538,8 +563,8 @@
     },
     {
       "name": "src/custom-chain-app.mjs",
-      "size": 26895,
-      "sha256": "652f6905a36443d9b7dc952529b40c4242dfe8836939b1a3c3b60dbf637d7f42"
+      "size": 26955,
+      "sha256": "6de98bb14bd7f394cfba5a3c6a97eb631f10e6b8eab92e32c8a8a7b7331b704e"
     },
     {
       "name": "src/custom-chain-store.mjs",
@@ -557,9 +582,19 @@
       "sha256": "0a3adbd1f3914b6d539ee87974d4b44d6d1b6f2c3d341acd7f0ba2af6ff293e5"
     },
     {
+      "name": "src/echo-archive-envelope.mjs",
+      "size": 1503,
+      "sha256": "2f58f6806f742e188bb731ef6f5859fa924e215f78ee4ddb1c64c130610d6bc7"
+    },
+    {
+      "name": "src/echo-archive.mjs",
+      "size": 4835,
+      "sha256": "d228ba615cd0f0a441b2255596a350b7345d0443676e515e8b6032b4a2ca08b5"
+    },
+    {
       "name": "src/echo-lab.mjs",
-      "size": 8363,
-      "sha256": "dff3a596190f91f6ed9551f79e33e2a69e1c1ff2fc21840226fbed120359bd0e"
+      "size": 9054,
+      "sha256": "5e0b2429699bfa7ca31c99d16a4a2e7c11b2fef789e668b78ac188e892879cbe"
     },
     {
       "name": "src/empyrean-archive-pilot.mjs",
@@ -593,8 +628,8 @@
     },
     {
       "name": "src/expedition-app-prototype.mjs",
-      "size": 26957,
-      "sha256": "00194a193aa6da644945ff8b714f440899c0dc90733d734a419b44737a8238f1"
+      "size": 27153,
+      "sha256": "21aa899742d3feae38b56d665319cb4865bf8dace1f951aac17f78cf027d57d2"
     },
     {
       "name": "src/expedition-battle.mjs",
@@ -683,8 +718,8 @@
     },
     {
       "name": "src/expedition-ui.mjs",
-      "size": 15394,
-      "sha256": "97aed9ec437605962c2bdb758adba29676b7ec034cc08c761b64451092f8f4f2"
+      "size": 15555,
+      "sha256": "a92f5bdbb78afe4d93728b0fec88b9287b55de3ce1a7961e9852f4870c645aa3"
     },
     {
       "name": "src/expedition.mjs",
@@ -700,6 +735,81 @@
       "name": "src/foundry-null-qualified-data.mjs",
       "size": 214539,
       "sha256": "c5ad49fbf74f4bb60608e5690c21e63c66362dd2456188ef9f49528a8007280d"
+    },
+    {
+      "name": "src/fracture-app.mjs",
+      "size": 55183,
+      "sha256": "b18d69ae0bfcffa2902030cf919feb4e273eb8c5afbfc88f7f2f1c7132d58285"
+    },
+    {
+      "name": "src/fracture-ash-maps.mjs",
+      "size": 25174,
+      "sha256": "1ed9cc4bb22ba2851fff3687b097cde269d28104eb5c3e92636832202306c3ac"
+    },
+    {
+      "name": "src/fracture-atlas.mjs",
+      "size": 5285,
+      "sha256": "082f4989c259edb8d0d175abc2412d24041242f294ac5b83a041e065fcb66ac8"
+    },
+    {
+      "name": "src/fracture-battle-adapter.mjs",
+      "size": 12339,
+      "sha256": "3ee6457af61bd6e920e3606e2c608f8bf29f8a9dd15385685955853958087565"
+    },
+    {
+      "name": "src/fracture-campaign-catalog.mjs",
+      "size": 14837,
+      "sha256": "544694f0cc41aa2760aef39668d5a21414a3395708e9a0b874f52f318beb07c6"
+    },
+    {
+      "name": "src/fracture-campaign-scale-store.mjs",
+      "size": 18834,
+      "sha256": "4829bb7802d0c2885caec0869be4b94348bc9cb23ed15154a2368c66d48ba882"
+    },
+    {
+      "name": "src/fracture-campaign-store.mjs",
+      "size": 8795,
+      "sha256": "ff5067c04b87138838977b77b1447f5726fb943518b23bd4092e9d6e1e5b4b36"
+    },
+    {
+      "name": "src/fracture-campaign.mjs",
+      "size": 23046,
+      "sha256": "dd8e289ddb4b6d7b5974b4207a7da8b6117fad90f303158b1ea66607a822556a"
+    },
+    {
+      "name": "src/fracture-maps.mjs",
+      "size": 3063,
+      "sha256": "2c4eea50713fd3df317d11d46bcdcf1cff8ac333449a1f2dac54545546eea09f"
+    },
+    {
+      "name": "src/fracture-sable-maps.mjs",
+      "size": 26848,
+      "sha256": "7debe4479367ee8379e29d20beff1423de5642d8940a8e85703f82c1a09128b7"
+    },
+    {
+      "name": "src/fracture-ui-copy.mjs",
+      "size": 477,
+      "sha256": "f2d9ad2b662a51fd83b77c384b7d4d013ff44490f35c040d0e06c0f8d8b41876"
+    },
+    {
+      "name": "src/fracture-ui.css",
+      "size": 19081,
+      "sha256": "8e6dc5755e1cd68268062733284f497e53ea7973e045df696362243f3ead0965"
+    },
+    {
+      "name": "src/fracture-weft-maps.mjs",
+      "size": 21142,
+      "sha256": "efbbdee3ab43890b7f4a8826e8de0660dab2d658fbdd2e3d91850da9d5ddd516"
+    },
+    {
+      "name": "src/glass-ai-v1.mjs",
+      "size": 10492,
+      "sha256": "949c486eba713c96f6849e0577e729a93598fad04753cddb0bd25671d2f7e940"
+    },
+    {
+      "name": "src/glass-core-v1.mjs",
+      "size": 21781,
+      "sha256": "7c0a464a8364dd92f057816533d6d672f27ffe7d2efeb32dca87aa61c8355a5a"
     },
     {
       "name": "src/late-campaign.mjs",
@@ -743,8 +853,8 @@
     },
     {
       "name": "src/opening-trial-app.mjs",
-      "size": 23312,
-      "sha256": "89a7b5fb32135a4916ec300dc1a1f4dee5b77be6b901d34f34378ceeb618891a"
+      "size": 23463,
+      "sha256": "42acb2707b68f5d887f456f17f7c9557e9c442b87f75b51c312797b2872a0a2e"
     },
     {
       "name": "src/opening-trial-store-v1.mjs",
@@ -760,6 +870,16 @@
       "name": "src/order-offer.mjs",
       "size": 2379,
       "sha256": "518593a594b4206cff5b336d288868e906156eb769eb41a19b4f73cb4f1b373b"
+    },
+    {
+      "name": "src/ordinary-active.mjs",
+      "size": 2150,
+      "sha256": "fb450d1ae47b1db9375f9f2692d3bda993392eec7751830f438d654ef2953b35"
+    },
+    {
+      "name": "src/ordinary-battle-engine.mjs",
+      "size": 2092,
+      "sha256": "c627bd0c2f2e4a3b629f9718efb961ee4677546954913564502d512dca387bca"
     },
     {
       "name": "src/persistence-lock.mjs",
@@ -793,8 +913,8 @@
     },
     {
       "name": "src/renderer.mjs",
-      "size": 28993,
-      "sha256": "c1e82a25ba7fa5a4f365567448a7130c652677e43be163b7741f57e86c073df0"
+      "size": 29024,
+      "sha256": "2d44556c755d8603c21299078372eef2df92f35224c795897c8967f1e53ee780"
     },
     {
       "name": "src/reward-spec.mjs",
@@ -803,8 +923,8 @@
     },
     {
       "name": "src/reward-trace.mjs",
-      "size": 4825,
-      "sha256": "13fc5e9f588af537b1cfbce830826820cdd1a1eb11eefcd3fbd2775b6eda0d4b"
+      "size": 4871,
+      "sha256": "9fefc2b5046a11d2422df8a7f6856fa5f1789469244df0d4289bd6ae1e8a6640"
     },
     {
       "name": "src/shell.css",
@@ -813,13 +933,13 @@
     },
     {
       "name": "src/shell.mjs",
-      "size": 28220,
-      "sha256": "53c63553e633342f2b9d16cd806c9f9c841b92d28fe385b34a9902b0b0bc9978"
+      "size": 31343,
+      "sha256": "63dbd463349a9b78ed0d4ced5f3276423fd44c96af2513cf1870800c52edbaac"
     },
     {
       "name": "src/siege-app.mjs",
-      "size": 18443,
-      "sha256": "fc3f23e9b0616136831564f7de699cf7ab9c4d7f38adef912a707115f1ddbfc3"
+      "size": 18574,
+      "sha256": "dcfb0b0317785d60e2972261b7814965a02c4e634c5053f8c99e6a4716097af4"
     },
     {
       "name": "src/siege-archive-qualified-data.mjs",
@@ -875,6 +995,11 @@
       "name": "src/storage.mjs",
       "size": 6863,
       "sha256": "9280d1e6e3cf9a213604e6be1a07d5cae0ebcb5b4dfcb1c249fe3d1c3766cadf"
+    },
+    {
+      "name": "src/tier-navigation.mjs",
+      "size": 659,
+      "sha256": "63ba84b30167c8512f8f683e2347e4761ac4a4c177744cd5fc722f9e6e0ca566"
     },
     {
       "name": "src/trial-suite.mjs",
@@ -1187,6 +1312,6 @@
       "sha256": "6b0258dbe3caae278134e43b08d69820a9723ab1ae82c4ac365d9b839ad3131c"
     }
   ],
-  "sw": "347b33c6aa175477c7ba92f87420ef2495d931c1af4dca9b1ab6b1932b9a58b0",
-  "totalBytes": 7562751
+  "sw": "23c2e822bec62a8152c20314a3346e0fcba5bbb6ccc66f29b087a7686850a0a4",
+  "totalBytes": 7871498
 }

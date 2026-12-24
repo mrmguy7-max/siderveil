@@ -50,7 +50,7 @@ export function createRenderer(surface,{Phaser=globalThis.Phaser,assetBase='./as
  function isOwn(id){return view?.nodes.find(n=>n.id===id)?.owner===view?.player;}
  function linked(a,b){return !!view?.edges.some(e=>e.from===a&&e.to===b||e.from===b&&e.to===a);}
  function pickAt(e,l=gestureLayout??layout){const r=surface.getBoundingClientRect();return nearestNode(l,e.clientX-r.left,e.clientY-r.top);}
- function showStatus(q,active){if(!active){status.hidden=true;return;}const valid=q?.ok;status.hidden=false;status.textContent=valid?`${pct}% · ${q.total??q.count} units · ETA ${Number((num(q.eta)/20).toFixed(2))}s`:quoteMessage(q?.reason);}
+ function showStatus(q,active){if(!active){status.hidden=true;return;}const valid=q?.ok;status.hidden=false;status.textContent=valid?`${pct}% · ${q.total??q.count} unit${(q.total??q.count)===1?'':'s'} · ETA ${Number((num(q.eta)/20).toFixed(2))}s`:quoteMessage(q?.reason);}
  function targetPreview(a,b){const q=currentQuote(a,b);return {source:a,target:b,quote:q};}
  function selectTap(id,keyboard=false){if(!id||!view)return;if(paused||view.result)return;
   if(selected&&!isOwn(selected)){selected=target=null;externalQuote=null;onClear();}

@@ -181,6 +181,50 @@ jobs:
       - name: Actual cold legacy large-save terminal quota and advance recovery
         if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'a' }}
         run: node tests/release-expansion-large-save-browser.mjs ${{ matrix.engine }}
+      - name: Actual Fracture normal-rate repeat selection clear and custody
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'a' }}
+        run: node tests/release-fracture-selection-browser.mjs ${{ matrix.engine }}
+      - name: Actual shared expansion singular paid transfer and reserve
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'b' }}
+        run: node tests/release-expansion-singular-browser.mjs ${{ matrix.engine }}
+      - name: Actual living Fracture Atlas, planning and paid save
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'b' }}
+        run: node tests/release-fracture-atlas-browser.mjs ${{ matrix.engine }}
+      - name: Actual adaptive Atlas layout fixture geometry
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'a' }}
+        run: node tests/release-fracture-atlas-layout-browser.mjs ${{ matrix.engine }}
+      - name: Actual Fracture ranked defeat and pinned retry
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'c' }}
+        run: node tests/release-fracture-atlas-ranked-browser.mjs ${{ matrix.engine }}
+      - name: Actual Chronicle reward discovery and direct navigation
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'a' }}
+        run: node tests/release-chronicle-browser.mjs ${{ matrix.engine }}
+      - name: Actual Echo archive replacement, quota and replay custody
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'c' }}
+        run: node tests/release-echo-archive-browser.mjs ${{ matrix.engine }}
+      - name: Actual optional Glass adaptive rival, offline and Echo custody
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'a' }}
+        env:
+          GLASS_TERMINAL: '1'
+        run: node tests/release-glass-adaptive-browser.mjs ${{ matrix.engine }}
+      - name: Actual Fracture Act I maps, branch and earned reward custody
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'c' }}
+        run: node tests/release-fracture-act-browser.mjs ${{ matrix.engine }}
+      - name: Actual Chronicle selected tier and singular capture reports
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'b' }}
+        run: node tests/release-minor-polish-browser.mjs ${{ matrix.engine }}
+      - name: Actual Chronicle offline document navigation and earned custody
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'a' }}
+        run: node tests/release-chronicle-offline-browser.mjs ${{ matrix.engine }}
+      - name: Actual Fracture Practice code first press and singular report
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'b' }}
+        run: node tests/release-fracture-practice-polish-browser.mjs ${{ matrix.engine }}
+      - name: Actual Chronicle all progression tiers and offline navigation
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'a' }}
+        run: node tests/release-chronicle-tier-browser.mjs ${{ matrix.engine }}
+      - name: Actual compact Fracture review alignment and focus custody
+        if: ${{ !cancelled() && steps.native_package.outcome == 'success' && matrix.shard == 'c' }}
+        run: node tests/release-fracture-review-scroll-browser.mjs ${{ matrix.engine }}
       - name: Preserve compact private native test evidence
         if: ${{ always() }}
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02

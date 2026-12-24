@@ -1,6 +1,6 @@
 // Rank evidence is derived only from accepted player commands and canonical core ticks.
 // The tracker has no effect on battle rules, AI, production or movement.
-import {init,step,quoteTransfer,submit,serialize,endReport,view} from './core.mjs';
+import {initForRules,step,quoteTransfer,submit,serialize,endReport,view} from './ordinary-battle-engine.mjs';
 const roles=['core','forge','relay','bastion','vault'];
 const unique=(list,value)=>{if(!list.includes(value))list.push(value);};
 export function makeRewardTrace(state){
@@ -30,7 +30,7 @@ export function observeRewardDispatch(t,evidence,accepted,state){
  observeRewardTick(t,state);return true;
 }
 export function rebuildRewardTrace(saved){
- const s=init(saved.map,saved.config),t=makeRewardTrace(s), commands=saved.commands.filter(c=>c.origin==='player');
+ const s=initForRules(saved.rules,saved.map,saved.config),t=makeRewardTrace(s), commands=saved.commands.filter(c=>c.origin==='player');
  const advance=target=>{while(s.tick<target&&!s.result){step(s,1);observeRewardTick(t,s);}if(s.tick!==target)throw Error('Reward trace ended early.');};
  for(const c of commands){advance(c.tick);if(s.result)throw Error('Reward trace received command after result.');if(c.type==='surrender'){if(!submit(s,c).ok)throw Error('Reward replay rejected surrender.');continue;}const q=quoteTransfer(s,c.owner,c.source,c.target,c.pct), e=dispatchEvidence(s,q), accepted=submit(s,{...c,expectedStamp:q.stamp});if(!observeRewardDispatch(t,e,accepted,s))throw Error('Reward replay rejected saved command.');}
  advance(saved.tick);

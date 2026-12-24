@@ -19,7 +19,7 @@ const icons={
 function fail(s){throw Error(s)}
 function checkPath(name){
  if(!/^[A-Za-z0-9_./-]+$/.test(name)||name.split('/').some(p=>!p||p.startsWith('.')||p==='..')||/(?:^|[\/_-])(?:secret|credentials|private|backup|evidence|journal|holdout|ledger|test-results|node_modules)(?:[\/_\.-]|$)/i.test(name))fail('Disallowed publish path: '+name);
- const ok=['index.html','expeditions.html','trials.html','custom.html','conclave.html','siege.html','ascendant.html','manifest.webmanifest'].includes(name)||/^src\/[a-z0-9_-]+\.(?:mjs|css)$/.test(name)||/^assets\/(?:[a-z0-9_-]+\.(?:png|webp|svg|json)|audio\/[a-z0-9_-]+\.mp3)$/.test(name)||Object.hasOwn(vendorPins,name)||Object.hasOwn(trialRuntimePins,name);
+ const ok=['index.html','expeditions.html','trials.html','custom.html','conclave.html','siege.html','ascendant.html','fracture.html','chronicle.html','manifest.webmanifest'].includes(name)||/^src\/[a-z0-9_-]+\.(?:mjs|css)$/.test(name)||/^assets\/(?:[a-z0-9_-]+\.(?:png|webp|svg|json)|audio\/[a-z0-9_-]+\.mp3)$/.test(name)||Object.hasOwn(vendorPins,name)||Object.hasOwn(trialRuntimePins,name);
  if(!ok||name.startsWith('assets/')&&name.endsWith('.json')&&!provenanceManifests.has(name))fail('Unexpected runtime extension/path: '+name)
 }
 async function walk(root,dir=root,{generated=false}={}){
@@ -35,7 +35,7 @@ export async function verifyRelease(root){
  root=resolve(root);const dist=join(root,'dist'),m=await json(root,'release-manifest.json');
  assert(Array.isArray(m.files)&&m.files.length,'Empty release');
  const expected=new Set(m.files.map(f=>f.name));assert.equal(expected.size,m.files.length,'Duplicate manifest entry');
- const sourceNames=['index.html','expeditions.html','trials.html','custom.html','conclave.html','siege.html','ascendant.html','manifest.webmanifest'];for(const d of ['src','assets','vendor'])for(const n of await walk(join(root,d)))sourceNames.push(d+'/'+n);same(expected,sourceNames,'Source/manifest file set mismatch');
+ const sourceNames=['index.html','expeditions.html','trials.html','custom.html','conclave.html','siege.html','ascendant.html','fracture.html','chronicle.html','manifest.webmanifest'];for(const d of ['src','assets','vendor'])for(const n of await walk(join(root,d)))sourceNames.push(d+'/'+n);same(expected,sourceNames,'Source/manifest file set mismatch');
  const actual=await walk(dist,dist,{generated:true});same(actual,[...expected,'sw.js','.nojekyll'],'Dist/manifest file set mismatch');
  let bytes=0;const actualHashes={};
  for(const f of m.files){checkPath(f.name);assert(Number.isSafeInteger(f.size)&&f.size>0,'Invalid manifest size');assert(/^[a-f0-9]{64}$/.test(f.sha256),'Invalid manifest hash');

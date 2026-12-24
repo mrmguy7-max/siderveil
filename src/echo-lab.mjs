@@ -1,5 +1,6 @@
-import {init,step,submit,quoteTransfer,serialize,restore,view,replay,endReport,hasForces} from "./core.mjs";
+import {initForRules,step,submit,quoteTransfer,serialize,restore,view,replay,endReport,hasForces} from "./ordinary-battle-engine.mjs";
 import {authoredMaps} from "./progression.mjs";
+import {parseEchoArchive} from "./echo-archive-envelope.mjs";
 
 export const RECORD_KEY="siderveil.echo.lab.v1";
 export const ECHO_SCHEMA=1;
@@ -34,12 +35,12 @@ export function saveRecording(store,record,{replace=false}={}){
  // The only persistent key ever touched by Echo Lab. Never remove/replace
  // ranked or ordinary practice. Prototype intentionally caps one opt-in record.
  loadRecord(record);const raw=JSON.stringify(record);if(bytes(raw)>maxBytes)throw Error("Recording exceeds the local Echo Lab storage budget.");
- const current=store.getItem(RECORD_KEY);if(current!==null&&current!==raw&&!replace)throw Error("One recording is already kept. Remove it or explicitly replace it.");store.setItem(RECORD_KEY,raw);if(store.getItem(RECORD_KEY)!==raw)throw Error("Unable to verify saved Echo Lab recording.");return bytes(raw);
+ const current=store.getItem(RECORD_KEY);let archive=false;try{archive=JSON.parse(current)?.kind==="echo-archive";}catch{}if(archive)throw Error("Use individual Echo archive controls.");if(current!==null&&current!==raw&&!replace)throw Error("One recording is already kept. Remove it or explicitly replace it.");store.setItem(RECORD_KEY,raw);if(store.getItem(RECORD_KEY)!==raw)throw Error("Unable to verify saved Echo Lab recording.");return bytes(raw);
 }
-export function deleteRecording(store){store.removeItem(RECORD_KEY);return store.getItem(RECORD_KEY)===null;}
-export function readRecording(store){
+export function deleteRecording(store){const current=store.getItem(RECORD_KEY);if(current!==null){let archive=false;try{archive=JSON.parse(current)?.kind==="echo-archive";}catch{}if(archive)throw Error("Use individual Echo archive controls.");}store.removeItem(RECORD_KEY);return store.getItem(RECORD_KEY)===null;}
+export function readRecording(store,{id=null}={}){
  const raw=store.getItem(RECORD_KEY);if(raw===null)return null;
- try{if(bytes(raw)>maxBytes)throw Error("Recording exceeds the local Echo Lab storage budget.");const r=JSON.parse(raw);loadRecord(r);return r;}catch(e){throw Error("Saved Echo Lab recording unavailable. Original bytes retained. "+e.message);}
+ try{const entries=parseEchoArchive(raw),candidates=id===null?[...entries].reverse():entries.filter(e=>e.id===id);for(const entry of candidates){try{const r=JSON.parse(entry.raw);loadRecord(r);return r;}catch{}}throw Error(id===null?'No compatible kept recording.':'The selected recording is unavailable.');}catch(e){throw Error("Saved Echo Lab recording unavailable. Original bytes retained. "+e.message);}
 }
 function summary(s){
  const rep=endReport(s),o=s.map.player;
@@ -54,7 +55,7 @@ export function createLab(record){
   // Only reuse a known-good earlier physical state and compatible player prefix.
   // At a single tick, before/after multiple decisions remain distinct.
   let nearest=null;for(const entry of cache.values())if(entry.tick<=tick&&entry.count<=count&&(!nearest||entry.tick>nearest.tick||entry.tick===nearest.tick&&entry.count>nearest.count))nearest=entry;
-  const s=nearest?restore(nearest.raw):init(completed.map,completed.config);
+  const s=nearest?restore(nearest.raw):initForRules(completed.rules,completed.map,completed.config);
   if(!s)throw Error("Cached checkpoint incompatible.");
   for(const c of commands.slice(nearest?.count??0,count)){
    if(c.tick>tick||c.tick<s.tick||s.result)throw Error("Invalid checkpoint command chronology.");
@@ -85,7 +86,7 @@ export function createLab(record){
  function compareCompleted(raw){
   if(!activeStart)throw Error("No active Echo Lab practice branch.");
   const start=restore(activeStart),played=checkBattle(raw);
-  if(!start||played.tick<start.tick||!eq(played.map,start.map)||!eq(played.config,start.config)||!eq(played.commands.slice(0,start.commands.length),start.commands)||played.commands.slice(start.commands.length).some(c=>c.tick<start.tick))throw Error("Completed battle did not descend from this Echo checkpoint.");
+  if(!start||played.rules!==start.rules||played.tick<start.tick||!eq(played.map,start.map)||!eq(played.config,start.config)||!eq(played.commands.slice(0,start.commands.length),start.commands)||played.commands.slice(start.commands.length).some(c=>c.tick<start.tick))throw Error("Completed battle did not descend from this Echo checkpoint.");
   return {recorded:summary(completed),fork:summary(played),recordingUnchanged:record.battle===original};
  }
  return {
@@ -96,7 +97,7 @@ export function createLab(record){
   inspectDecision:index=>{const s=beforeDecision(index);return {view:view(s),summary:summary(s),serialized:serialize(s)}},
   forkAtTick:tick=>branchFrom(checkpoint(tick)),
   forkBeforeDecision:i=>branchFrom(beforeDecision(i)),
-  restartExactSeed:()=>branchFrom(init(completed.map,completed.config)),
+  restartExactSeed:()=>branchFrom(initForRules(completed.rules,completed.map,completed.config)),
   cacheStats:()=>({count:cache.size,bytes:[...cache.values()].reduce((a,s)=>a+bytes(s.raw),0),limit:maxCache}),
   original:()=>original
  };
